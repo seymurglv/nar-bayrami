@@ -1,0 +1,278 @@
+---
+name: Nar Bayramı
+description: A painted Goychay street in low November sun where the fair is the interface.
+colors:
+  ink: "#3a1f17"
+  ink-2: "#6b3f2c"
+  cream: "#fbf1de"
+  paper: "#f6e6c8"
+  ruby: "#b3203a"
+  ruby-deep: "#7a1426"
+  ruby-hover: "#c22743"
+  apricot-page: "#e9a877"
+  sky-top: "#d98d6e"
+  sky-mid: "#eeb07f"
+  sky-horizon: "#f8e0ad"
+  hill-mauve: "#c7a3a8"
+  road-ochre: "#d6a472"
+  road-shadow: "#b97f55"
+  banner-red: "#9e2433"
+  saffron-trim: "#e4b04e"
+  awning-rose: "#c8455a"
+  awning-indigo: "#34466e"
+  awning-sage: "#66804a"
+  awning-saffron: "#d0902a"
+  awning-cream: "#f6e3c6"
+  wood: "#a77049"
+  wood-dark: "#5a3420"
+  pith: "#f1dcae"
+  bottle: "#3a1a12"
+  juice: "#c0102f"
+typography:
+  display:
+    fontFamily: "Calistoga, serif"
+    fontSize: "32px"
+    fontWeight: 400
+    lineHeight: 1.05
+    letterSpacing: "-0.01em"
+  headline:
+    fontFamily: "Calistoga, serif"
+    fontSize: "24px"
+    fontWeight: 400
+    lineHeight: 1.2
+  title:
+    fontFamily: "Calistoga, serif"
+    fontSize: "22px"
+    fontWeight: 400
+  body:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "15px"
+    fontWeight: 600
+    lineHeight: 1.4
+  hint:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "15px"
+    fontWeight: 700
+  label:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "13px"
+    fontWeight: 800
+rounded:
+  pill: "999px"
+  sheet: "22px"
+  bubble: "18px"
+  card: "16px"
+  button: "14px"
+spacing:
+  edge: "14px"
+  gap-xs: "6px"
+  gap-sm: "8px"
+  gap-md: "10px"
+  sheet-pad: "20px"
+components:
+  button-primary:
+    backgroundColor: "{colors.ruby}"
+    textColor: "{colors.cream}"
+    typography: "{typography.label}"
+    rounded: "{rounded.button}"
+    padding: "0 18px"
+    height: "48px"
+  button-primary-hover:
+    backgroundColor: "{colors.ruby-hover}"
+  button-ghost:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.button}"
+    padding: "0 18px"
+    height: "48px"
+  round-button:
+    backgroundColor: "{colors.cream}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.pill}"
+    size: "44px"
+  hint-pill:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.cream}"
+    typography: "{typography.hint}"
+    rounded: "{rounded.pill}"
+    padding: "9px 18px"
+  verb-chip-now:
+    backgroundColor: "{colors.ruby}"
+    textColor: "{colors.cream}"
+    typography: "{typography.label}"
+    rounded: "{rounded.pill}"
+    padding: "5px 11px"
+  sheet:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.sheet}"
+    padding: "20px 20px 18px"
+  speech-bubble:
+    backgroundColor: "{colors.cream}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.bubble}"
+    padding: "10px 14px"
+---
+
+# Design System: Nar Bayramı
+
+## Overview
+
+**Creative North Star: "The Fair Is the Interface"**
+
+A Goychay street in low November sun, painted in code on one 2D canvas: apricot-to-rose sky, mauve Caucasus foothills, golden poplars and pomegranate orchards, a dusty ochre road. Five stalls stand along it, each a hand-made object (scalloped striped awning, kilim backdrop, wooden table, crates, narşərab bottles, a grower behind the plate). Nothing is a screen or a menu; you squeeze, tear and pick at the fruit itself.
+
+The HTML layer is a thin cream-and-ink HUD that sits on top of the painting and gets out of the way: a progress pill, a mute button, one hint line, a speech bubble, and bottom sheets only when there is something to read (verdict, vote, share). Everything else is said by the world, by motion and by sound.
+
+The whole frame is warm. There is no cool neutral and no pure black or white anywhere; even shadows are brown-red (`rgba(58,31,23,…)`, `rgba(40,10,5,…)`).
+
+**Key Characteristics:**
+- Painterly, procedurally drawn world: radial "soft" blobs and seeded brush strokes, never flat vector fills.
+- One sun at upper left; light comes from the left, shadows fall right.
+- Ruby is the hero colour; it belongs to the fruit and to the one action that matters on a sheet.
+- Every touch answers with a spring, a sound and (where supported) a vibration.
+- Paper grain and a warm vignette over everything.
+
+## Colors
+
+A sunset palette of apricot, ochre and mauve, with ruby fruit as the only saturated note at full strength.
+
+### Primary
+- **Pomegranate Ruby** (#b3203a): primary buttons, the active verb chip, completed progress pips, the speech bubble's bold word. Hover lifts to **Ruby Hover** (#c22743).
+- **Ruby Deep** (#7a1426): pip crowns and strokes, the needle crown, the focus-ring halo.
+
+### Secondary (stall colours, canvas only)
+- **Banner Red** (#9e2433): the "Göyçay Nar Bayramı" banner, sign lettering, the winner's rosette.
+- **Saffron Trim** (#e4b04e): banner trim, bunting, rosette petals, earrings and scarves.
+- **Awning stripes**: Rose (#c8455a), Indigo (#34466e), Sage (#66804a), Deep Red (#9e2433), Saffron (#d0902a), each alternating with Awning Cream (#f6e3c6 family). Each stall owns one stripe colour and a three-colour kilim; the bunting cycles all five.
+
+### Neutral
+- **Ink** (#3a1f17): all HUD text, the hint pill background (at 82% alpha), every shadow tint.
+- **Ink 2** (#6b3f2c): secondary text (grower name, scale labels, sub-lines), empty pip strokes.
+- **Cream** (#fbf1de): round buttons and progress pill (92% alpha), speech bubble, text on ruby and on ink.
+- **Paper** (#f6e6c8): bottom sheets.
+- **Apricot Page** (#e9a877): `html` background and `theme-color`, so the browser chrome matches the sky.
+
+### The painted world
+- Sky gradient top to horizon: #d98d6e → #eeb07f → #f6cf98 → #f8e0ad, with a cream sun disc and additive god rays.
+- Hills: far ridge #c7a3a8 → #e3c0a6 with faint snow; near ridge #b98a82 → #d9ab8a.
+- Road: #e2b98c → #d6a472 → #b97f55, brushed with ochre strokes and pebbles.
+- Wood: #a77049 → #6b4029 gradients, dark wood #5a3420. Pith and membranes #f1dcae. Bottles #3a1a12.
+- Juice drops cycle #c0102f, #d81e44, #a80c28, #e2405e; screen splats are `rgba(140,8,40,.62)` with a rose inner layer and a white highlight.
+- Each variety has its own skin ramp (`hi / mid / base / deep`) and aril ramp (`hi / base / deep`) in `STALLS`; all stay in the ruby family with an ochre blush.
+
+### Named Rules
+**The Warm Shadow Rule.** Every shadow, overlay and dim is a brown-red tint (`rgba(58,31,23,a)`, `rgba(42,16,10,a)`, `rgba(30,8,5,a)`). Never grey, never black.
+
+**The Ruby Belongs to the Fruit Rule.** Ruby marks the fruit, progress made, and the single primary action on a sheet. A sheet carries at most one ruby button.
+
+## Typography
+
+**Display Font:** Calistoga (self-hosted woff2, latin + latin-ext, `font-display: block`)
+**Body Font:** Nunito variable 200–1000 (self-hosted woff2), fallback system-ui
+
+**Character:** Calistoga is the hand-painted sign voice of the fair; Nunito is the friendly, rounded voice of the HUD. Both carry the full Azerbaijani set (ə, ğ, ı, ş, ç, ö, ü); boot waits for both before drawing so canvas text never falls back.
+
+### Hierarchy
+- **Display** (Calistoga 400, 32px, 1.05, -0.01em; 28px under 560px): sheet headings (variety name, "Which one wins?").
+- **Headline** (Calistoga 400, 24px, 1.2): the share line.
+- **Title** (Calistoga 400, 22px): the verdict word in ruby.
+- **Canvas signs** (Calistoga 400): banner at 56% of banner height with each letter rotated along the sag; stall sign up to 31·S px in Banner Red, shrunk to fit.
+- **Body** (Nunito 600, 15–16px, 1.4, max 60ch): facts on the verdict sheet.
+- **Hint** (Nunito 700, 15px): the single instruction line.
+- **Label** (Nunito 800, 13–14px, tabular numbers on the counter): verb chips, progress count, meter scale, buttons at 16px.
+
+### Named Rules
+**The Sign Voice Rule.** Calistoga is only for things a person at the fair would paint: the banner, stall signs, sheet headings, the verdict word, variety names, the bold word in a speech bubble. UI instructions stay in Nunito.
+
+## Layout
+
+Full-bleed canvas, `position: fixed; inset: 0`, with the HUD as a second fixed layer that only takes pointer events on its children. The HUD respects safe areas: every edge is `max(14px, env(safe-area-inset-*))`.
+
+- **Fixed HUD slots:** progress pill top-left, round buttons (back, mute) top-right with a 10px gap, hint line bottom-centre (max `min(92vw, 560px)`), sheets bottom-centre.
+- **World scale:** one unit `S = min(W·k/560, H·0.62/540, 1.3)` with k = 0.88 in portrait and 0.8 in landscape. Stall pitch is `580·S`. Every canvas measurement is in multiples of `S`.
+- **Desktop (16:9):** horizon high, two to three stalls visible under the banner, a pomegranate tower at each end of the street.
+- **Phone (portrait, `H > 1.15W`):** the ground line sits at 77% of the height; one stall fills the width under the banner.
+- **Parallax:** hills 0.1, trees 0.32, banner 0.62, stalls 1. The camera snaps to a stall after each drag, flick or wheel.
+- **Sheets:** `min(94vw, 460px)` (vote: `min(96vw, 720px)`), 20px padding, rows of buttons with 10px gaps. The vote grid is five columns, three under 560px with the last two centred.
+- **Close-up:** the fruit centres at 46% of the height (30–34% during the taste so the sheet fits beneath); the grower moves into a cream-rimmed medallion top-left (radius 50px, 34px under 600px) with the bubble beside it.
+
+## Elevation & Depth
+
+Depth is painted, not stacked. The world uses a single light source (sun upper left) with soft brown-red cast shadows to the right and below: blurred ground shadows under stalls, ellipse shadows under fruit, `shadowBlur` on awnings, signs and table runners. During a close-up the fair behind is blurred (3px at quarter resolution) and dimmed with `rgba(42,16,10,.5)` plus a warm glow behind the fruit.
+
+The HUD has two shadow levels, both warm:
+- **Float** (`0 10px 30px -8px rgba(58,31,23,.45), 0 2px 6px rgba(58,31,23,.25)`, `--shadow`): pills, round buttons, bubble.
+- **Sheet** (`0 30px 60px -20px rgba(58,31,23,.6), 0 3px 10px rgba(58,31,23,.3)`): bottom sheets.
+- **Primary lift** (`0 6px 14px -4px rgba(122,20,38,.6)`): ruby buttons only.
+
+Over the whole frame, in order: warm radial vignette (`rgba(60,20,10,.42)` at the edges, plus a left-to-right sun wash), then juice splats, then flash, then a 220px noise tile in `overlay` blend at 18%.
+
+## Shapes
+
+Round and soft. HUD forms are pills (999px), circles (44px buttons) and generously rounded sheets (22px), bubble (18px), vote cards (16px) and buttons (14px). In the world, the fruit outline is a circle perturbed by three low sine harmonics with a six-sepal dried crown; arils are six-point rounded hexagons; awnings end in a scalloped edge; table runners end in a zigzag fringe; bunting is downward triangles on a sagging string. There are no sharp rectangles in the HUD and no hard strokes around world objects.
+
+## Components
+
+### Buttons
+- **Shape:** 14px radius, min-height 48px, padding 0 18px, Nunito 800 16px, optional 18px stroke icon.
+- **Primary:** Ruby on Cream text with the primary lift shadow; hover #c22743.
+- **Ghost:** transparent, Ink text, inset 2px ring at `rgba(58,31,23,.3)`; hover ring becomes solid Ink.
+- **Press:** `scale(.95)` with the spring curve. Every button plays `A.tick()`.
+- **Focus:** 3px Cream outline, 3px offset, with a 6px Ruby Deep halo (`box-shadow: 0 0 0 6px`), visible on both the painting and the sheets.
+
+### Round buttons (back, mute)
+44px cream circles at 92% alpha with the float shadow and a 22px stroke icon in Ink. Hover `scale(1.08)`, press `scale(.92)`.
+
+### Progress pill
+Cream pill with five outline pomegranate pips (crown + body, Ink 2 strokes) and "n of 5 tasted". A tasted pip fills Ruby with a Ruby Deep crown and pops (`scale(1.45) rotate(-12deg)`, 0.5s spring). The pill slides up and fades during a close-up and the vote.
+
+### Hint line and verb chips
+One Ink pill (82% alpha) with Cream text, bottom centre. During a close-up a cream chip row above it shows Squeeze · Crack · Eat · Taste; the current verb is a Ruby chip scaled 1.06, finished verbs gain a check and turn Ink.
+
+### Speech bubble
+Cream, 18px radius, Nunito 800 15px, max 240px, a rotated-square tail toward the grower. Appears with a 0.5s spring scale from 0.4 at the tail corner and a two-note pluck.
+
+### Sheets (verdict, vote, share)
+Paper background, 22px radius, slide up from below the fold on the spring curve (0.6s) and leave on `--out` (0.45s). The verdict sheet holds the sweet–sour meter: a 14px gradient track (#e7b347 → #e59a5a → #d4604f → #a5a43a) with a centre tick and a pomegranate needle driven by an underdamped spring that ticks as it crosses each tenth.
+
+### Signature: the stall
+Built once per layout into two cached sprites (back and front) so the grower sits between them: kilim backdrop with diamond bands, two wooden posts, a scalloped awning in the stall's stripe colour over cream, a wooden sign (Calistoga variety name in Banner Red, grower name in Nunito), a table with a kilim runner and zigzag fringe, two crates with 5-4-3 fruit pyramids, two narşərab bottles, a cream plate with an indigo ring for the featured fruit, a wicker basket on the ground. All randomness is seeded (`mulberry`), so the stall is identical on every load.
+
+### Signature: the fruit
+Sprites are rendered per variety at a reference radius: a radial skin gradient from the upper-left highlight, ochre blush blobs, deep-tone shading, pores, a back-light rim, a sheen ellipse and one hard white specular dot, then the crown. The cut face is cream pith with seven to nine curved membranes and up to 150 packed arils that avoid the membranes and the core. Arils are translucent ruby with a hard specular glint.
+
+### Signature: the grower
+Drawn live in vector at design scale: coat, hands on the table, a head that breathes and sways, one of five looks (white kalağayı, papaq, flat cap, headscarf, braid). Moods (idle, happy, proud, laugh, cheer) change eyes, brows and mouth; each mood change kicks a bob spring.
+
+## Motion, juice and sound
+
+These are the system's rules, all in the shipped code.
+
+- **Springs:** a semi-implicit spring (`k`, `d`) sub-stepped at 4ms drives the camera (90/19), fruit position (120/18), squash and stretch (420/11), crack gap (320/15), half flip (170/12), half separation (140/11), grower bob (220/10), needle (90/6) and the sour pucker (260/9). CSS uses `--spring: cubic-bezier(.34,1.56,.64,1)` for arrivals and `--out: cubic-bezier(.16,1,.3,1)` for exits.
+- **Squeeze:** hold to build pressure (×1.5/s); the fruit squashes to 1.27 × 0.77 and jitters above 80%; creaks speed up with pressure; release springs it back with a squelch. The juicy variety leaks drops and squirts above 55%.
+- **Crack (the money shot):** dragging opens a seeded jagged seam whose gap and creak rate follow the pull; a thick skin needs a longer pull. At full pull: hitstop 0.09s (time runs at 4%), screen shake (trauma 0.75, squared, up to 22px and 0.025rad), a warm flash at 0.55, a layered crack sound, vibration `[40,30,80]`, 70+ juice drops and two or more screen splats, then the halves flip open.
+- **Eat:** each aril flies toward the viewer and grows as it fades, sprays nine drops, flashes a glint, adds a little trauma (+0.08) and pops at a pitch that climbs a semitone-ish step (×1.06) per combo hit inside 1.2s. About one in three bites splats the screen.
+- **Taste:** the needle swings on a loose spring. Sweet plays a major plucked chord and sprinkles glints; sour plays a diminished chord, a falling vibrato "pucker", a sour green flash and squeezes the whole frame (1 − 0.07, 1 + 0.05).
+- **Splats** are placed away from the fruit and the medallion, grow in 0.09s, drip, live 4.5s (cut to 1.3s on leaving), max 14.
+- **Sound:** everything is synthesised with Web Audio through one compressor: tick (UI), swoosh (stroll), creak, squelch, splash, crack, thunk (failed pull), pop, bubble pluck, chords, needle tick, firework whoosh and boom, fanfare. Ambience is a three-band crowd murmur and a slow Karplus-Strong tune in a Shur-like mode with delay. Mute persists in `localStorage`.
+- **Haptics:** `navigator.vibrate` on open (8), press (10), squelch (15), crack, bite (8), taste and fireworks.
+- **Reduced motion:** no hitstop, shake, flash, pucker or drifting motes; CSS animations collapse and transitions shorten to 0.12s. Sound and haptics remain.
+
+## Do's and Don'ts
+
+### Do:
+- **Do** draw new world objects with the same means: seeded `mulberry` randomness, `soft()` radial blobs, `brush()` strokes, sizes in multiples of `S`, light from the upper left.
+- **Do** keep every shadow and dim in the warm ink family (`rgba(58,31,23,a)` and darker brown-reds).
+- **Do** answer every touch with motion, a synthesised sound and a vibration, and give reduced motion a calm path that keeps the sound.
+- **Do** use Calistoga for painted words and Nunito for instructions, and keep Azerbaijani diacritics intact.
+- **Do** give each new stall its own stripe colour and kilim drawn from the existing awning family.
+- **Do** keep the HUD to its slots: progress top-left, round buttons top-right, one hint line bottom-centre, sheets only when there is something to read.
+
+### Don't:
+- **Don't** use flat vector fills, outlines or a "fruit ninja" look for fruit or props.
+- **Don't** add menus, panels or a start screen; the visitor is in the fair from the first frame.
+- **Don't** introduce cool greys, pure black or pure white surfaces.
+- **Don't** put more than one ruby button on a sheet.
+- **Don't** add timers, scores or fail states.
+- **Don't** use emoji or text glyphs as icons; HUD icons are inline stroke SVGs.
