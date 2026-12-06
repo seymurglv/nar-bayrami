@@ -178,30 +178,35 @@ const STALLS = [
     taste: .5, skin: .72, juicy: 1.3, size: 1, rind: .05,
     skinC: { hi: '#ffdcc2', mid: '#f47e78', base: '#da4c56', deep: '#8c2232' }, arilC: { hi: '#ffc4d2', base: '#ee4a76', deep: '#9c1e48' },
     form: { w: 1.05, h: .95, lobe: .03, crown: .9, sepals: 6, gloss: 1, tex: 'rose' }, fx: 'rose', chord: [0, 4, 7, 11], pitch: 1.05,
+    inner: { ar: .084, shape: 'round', pack: .56, cap: 240, chambers: [6, 6], branch: 2, wallW: .75, wallC: '#f2dcb4', ring: ['#f4cdb8', '#fbe3d4', '#e9a690'], bed: null, seed: .5, seedS: .5, clear: .6, wet: 1, bite: 'pop', mark: 'stain' },
     coat: '#5a6b3c', greet: 'Buyurun, bala! Taste my Gülöyşə.', after: 'Nuş olsun! My jam is made from these.',
     fact: 'Thin skin, very juicy, sweet-sour. Goychay’s best seller, and the one nardança jam is made from.' },
   { variety: 'Şah nar', grower: 'Tofiq dayı', look: 'papaq', awning: ['#34466e', '#f3e2c4'], kilim: ['#7a1a24', '#d9a441', '#f0e0c0'],
     taste: .9, skin: 1, juicy: 1, size: 1, rind: .065,
-    skinC: { hi: '#c9707a', mid: '#7e1428', base: '#5e0c1e', deep: '#2a040c' }, arilC: { hi: '#ff7c8e', base: '#a00a28', deep: '#4c0410' },
+    skinC: { hi: '#c9707a', mid: '#7e1428', base: '#5e0c1e', deep: '#2a040c' }, arilC: { hi: '#d8566a', base: '#5c0616', deep: '#220106' },
     form: { w: .94, h: 1.07, lobe: .015, facet: .055, crown: 1.45, tube: 1.35, sepals: 8, flare: 1.25, gloss: .4, tex: 'bloom' }, fx: 'shah', chord: [0, 3, 6, 10], pitch: .9,
+    inner: { ar: .056, shape: 'angular', pack: .52, cap: 620, chambers: [8, 9], branch: 7, wallW: 1.9, wallC: '#ecc76c', ring: ['#8c3444', '#b05a66', '#4e0e1c'], bed: ['#24020a', '#12010a'], seed: 0, seedS: 0, clear: .12, wet: 0, bite: 'crackle', mark: 'pit' },
     coat: '#3b2f2a', greet: 'Buyurun! The Shah is sour. Are you brave?', after: 'Ha! Look at your face. That’s the Shah!',
     fact: 'Sour, with nearly 3% acid. The sharpest pomegranate on this street.' },
   { variety: 'Bala Mürsəl', grower: 'Əli dayı', look: 'cap', awning: ['#66804a', '#f4e6c8'], kilim: ['#a63a2a', '#2e4a5a', '#e9c879'],
     taste: .36, skin: 1.7, juicy: .9, size: .98, rind: .115,
-    skinC: { hi: '#fdf0c0', mid: '#ecc874', base: '#cc9a4c', deep: '#74481e' }, blush: '#cc2e36', arilC: { hi: '#ffdcdc', base: '#f2808e', deep: '#b23c52' },
+    skinC: { hi: '#fdf0c0', mid: '#ecc874', base: '#cc9a4c', deep: '#74481e' }, blush: '#cc2e36', arilC: { hi: '#ffe2d6', base: '#f6927e', deep: '#c2544e' },
     form: { w: 1.03, h: .99, lobe: .02, knob: .06, crown: 1.1, sepals: 6, dry: true, gloss: .3, tex: 'russet' }, fx: 'thick', chord: [0, 5, 7, 12], pitch: .75,
+    inner: { ar: .098, shape: 'chunky', pack: .68, cap: 150, chambers: [5, 5], branch: 1, wallW: 1.25, wallC: '#f6e8cc', ring: ['#f3e8d0', '#fffaf0', '#e8d8b6'], bed: ['#f0d6a6', '#d4a874'], seed: .85, seedS: .36, clear: .45, wet: 0, bite: 'thup', mark: 'dent' },
     coat: '#3f4b68', greet: 'Buyurun! Thick skin, gentle heart.', after: 'Gentle, yes? Hardly sour at all.',
     fact: 'Thick skin and low acidity, so it tastes mild. It ripens early, in October.' },
   { variety: 'Qırmızı qabıq', grower: 'Səbinə xala', look: 'scarf', awning: ['#9e2433', '#f6e3c6'], kilim: ['#2f5a4e', '#e4b04e', '#9e2433'],
     taste: .55, skin: .9, juicy: 2.2, size: .94, rind: .045,
     skinC: { hi: '#ffb49a', mid: '#f2362c', base: '#c8141a', deep: '#5e060c' }, arilC: { hi: '#ff9c9c', base: '#e8162a', deep: '#760612' },
     form: { w: 1, h: 1, lobe: .008, crown: .78, sepals: 5, gloss: 1.8, tex: 'lacquer' }, fx: 'juice', chord: [0, 4, 7, 12, 16], pitch: 1.15,
+    inner: { ar: .108, shape: 'plump', pack: .64, cap: 170, chambers: [6, 6], branch: 2, wallW: .6, wallC: '#f0d4b0', ring: ['#f0caa8', '#f8e2c8', '#e4a882'], bed: ['#d01a28', '#7a0612'], seed: .35, seedS: .45, clear: .85, wet: 2, bite: 'squelch', mark: 'pool' },
     coat: '#7b3b52', greet: 'Buyurun! Mind your shirt, it’s juicy.', after: 'Told you! Juiciest on the street. Nuş olsun!',
     fact: '“Red peel”. A thin rind and the highest juice yield of the lot, about 61%.' },
   { variety: 'Şirin nar', grower: 'Leyla', look: 'braid', awning: ['#d0902a', '#fbeed2'], kilim: ['#3d4f7a', '#c8455a', '#f2dfb5'],
     taste: .12, skin: 1, juicy: 1.1, size: 1.16, rind: .06,
     skinC: { hi: '#fffbee', mid: '#ffe8c4', base: '#f9c99c', deep: '#c47656' }, blush: '#f25a74', arilC: { hi: '#ffe8ec', base: '#f8a6b6', deep: '#c45c76' },
     form: { w: 1.1, h: .92, lobe: .025, crown: 1, sepals: 6, gloss: .6, tex: 'velvet' }, fx: 'sweet', chord: [0, 4, 7, 12, 19], pitch: .95,
+    inner: { ar: .1, shape: 'long', pack: .64, cap: 160, chambers: [6, 6], branch: 2, wallW: .8, wallC: '#f6e6c8', ring: ['#f8eedc', '#fffbf2', '#eedcc0'], bed: ['#f0c4c0', '#c4848e'], core: '#f0c776', seed: 0, seedS: 0, clear: .95, wet: .6, sugar: true, bite: 'plink', mark: 'honey' },
     coat: '#2f5a4e', greet: 'Buyurun! The sweet one is here.', after: 'Şirin, just like the name says!',
     fact: 'Şirin means sweet. A big fruit, and the sweetest one here.' },
 ];
@@ -292,8 +297,12 @@ const A = {
     for (let i = 0; i < 6; i++) this.tone(rnd(1300, 2400), rnd(500, 900), .035, .07, 'sine', .08 + i * rnd(.03, .09));
   },
   thunk() { this.tone(180, 90, .12, .2); this.grain(500, 2, .05, .1); },
-  pop(combo, pitch = 1) {
+  pop(combo, pitch = 1, kind = 'pop') {
     const f = 520 * pitch * Math.pow(1.06, Math.min(combo, 14)) * rnd(.96, 1.04);
+    if (kind === 'crackle') { for (let i = 0; i < 4; i++) this.grain(rnd(4200, 7200), 4, .01, .17 - i * .03, 'bandpass', i * rnd(.01, .022)); this.tone(f * 2.4, f * 1.6, .025, .08, 'triangle'); return; }
+    if (kind === 'thup') { this.tone(f * .5, f * .26, .11, .34); this.grain(700, 1.2, .06, .12, 'lowpass'); return; }
+    if (kind === 'squelch') { this.sweep(1300, 260, 2.5, .13, .18); this.tone(f * .9, f * .4, .1, .2); this.sweep(2600, 5200, 5, .07, .08, .06); return; }
+    if (kind === 'plink') { this.tone(f * 2, f * 1.97, .2, .2, 'triangle'); this.tone(f * 4, f * 4.02, .08, .05, 'sine', .02); for (let i = 0; i < 3; i++) this.tone(rnd(3800, 6200), rnd(3800, 6200), .03, .035, 'sine', .05 + i * rnd(.03, .06)); return; }
     this.tone(f * 1.6, f * .7, .08, .26); this.grain(3800, 2.5, .03, .14); this.grain(1500, 3, .05, .07, 'bandpass', .015);
   },
   bubble() { this.pluck(880, .1, 0, .5); this.pluck(1320, .06, .05, .5); },
@@ -670,108 +679,160 @@ function renderFruit(st, R, seed) {
 }
 
 function renderAril(st, A, seed) {
-  const r = mulberry(seed), size = A * 2.6, [c, x] = spriteCanvas(size, size), C = st.arilC;
+  const I = st.inner, sh = I.shape, cl = I.clear, r = mulberry(seed), size = A * (sh === 'long' ? 3.3 : sh === 'chunky' ? 2.9 : 2.6), [c, x] = spriteCanvas(size, size), C = st.arilC;
   x.translate(size / 2, size / 2);
-  const n = 6, pts = [];
-  for (let i = 0; i < n; i++) { const a = i / n * TAU + r() * .4; pts.push([Math.cos(a) * A * (.9 + r() * .2), Math.sin(a) * A * (.7 + r() * .14)]); }
-  const path = () => { x.beginPath(); for (let i = 0; i < n; i++) { const p = pts[i], q = pts[(i + 1) % n], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; i ? x.quadraticCurveTo(p[0], p[1], m[0], m[1]) : x.moveTo(m[0], m[1]); } const p = pts[0], q = pts[1]; x.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); x.closePath(); };
+  // each variety grows its own aril: round, faceted, chunky, plump or a long teardrop
+  const n = { round: 7, angular: 5 + (r() * 2 | 0), chunky: 6, plump: 8, long: 12 }[sh], pts = [];
+  for (let i = 0; i < n; i++) {
+    const a = i / n * TAU + (sh === 'long' ? 0 : r() * (sh === 'angular' ? .5 : .35));
+    let rx, ry;
+    if (sh === 'round') { rx = A * (.9 + r() * .1); ry = A * (.82 + r() * .1); }
+    else if (sh === 'angular') { const m = .8 + r() * .28; rx = A * m; ry = A * m * .92; }
+    else if (sh === 'chunky') { rx = A * (.74 + r() * .4); ry = A * (.62 + r() * .34); }
+    else if (sh === 'plump') { rx = A * (.98 + r() * .06); ry = A * (.9 + r() * .06); }
+    else { rx = A * 1.34; ry = A * .7 * (.28 + .72 * Math.pow((1 + Math.cos(a)) / 2, .6)); }
+    pts.push([Math.cos(a) * rx, Math.sin(a) * ry]);
+  }
+  const path = () => { x.beginPath();
+    if (sh === 'angular') { pts.forEach((p, i) => i ? x.lineTo(p[0], p[1]) : x.moveTo(p[0], p[1])); x.closePath(); return; }
+    for (let i = 0; i < n; i++) { const p = pts[i], q = pts[(i + 1) % n], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; i ? x.quadraticCurveTo(p[0], p[1], m[0], m[1]) : x.moveTo(m[0], m[1]); } const p = pts[0], q = pts[1]; x.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); x.closePath(); };
   x.save(); x.shadowColor = 'rgba(50,0,12,.6)'; x.shadowBlur = A * .45; x.shadowOffsetY = A * .18;
-  const g = x.createRadialGradient(-A * .25, -A * .3, A * .05, 0, 0, A * 1.1); g.addColorStop(0, C.hi); g.addColorStop(.4, C.base); g.addColorStop(1, C.deep);
+  const g = x.createRadialGradient(-A * .25, -A * .3, A * .05, 0, 0, A * (sh === 'long' ? 1.4 : 1.1)); g.addColorStop(0, C.hi); g.addColorStop(.16 + cl * .3, C.base); g.addColorStop(1, C.deep);
   path(); x.fillStyle = g; x.fill(); x.restore();
   x.save(); path(); x.clip();
-  // light passing through the flesh pools on the far side, the seed shows as a pale shadow inside
-  soft(x, A * .3, A * .32, A * .6, C.hi, .4);
-  x.save(); x.translate(A * .12, A * .08); x.rotate(.5); x.scale(1, .42); soft(x, 0, 0, A * .55, 'rgba(255,236,224,.28)'); x.restore();
-  x.save(); x.translate(A * .1, A * .06); x.rotate(.5); x.scale(1, .3); soft(x, 0, 0, A * .32, 'rgba(255,248,240,.25)'); x.restore();
-  // glassy dark rim
-  path(); x.strokeStyle = C.deep; x.globalAlpha = .7; x.lineWidth = A * .32; x.stroke(); x.globalAlpha = 1;
-  soft(x, A * .6, A * .55, A * .5, 'rgba(60,0,18,.45)');
+  // clear flesh lets light pool on the far side; opaque flesh does not
+  soft(x, A * .3, A * .32, A * .6, C.hi, .05 + cl * .45);
+  if (cl > .8) soft(x, 0, 0, A * .8, 'rgba(255,244,246,.4)');
+  if (I.seed) { // the seed as a pale shadow inside
+    x.save(); x.translate(A * .12, A * .08); x.rotate(.5); x.scale(1, .42); soft(x, 0, 0, A * I.seedS * 1.15, `rgba(255,236,224,${.34 * I.seed})`); x.restore();
+    x.save(); x.translate(A * .1, A * .06); x.rotate(.5); x.scale(1, .36); soft(x, 0, 0, A * I.seedS * .7, `rgba(255,248,238,${.55 * I.seed})`); x.restore();
+  }
+  if (I.sugar) for (let k = 0; k < 4; k++) { const sx2 = (r() - .5) * A * .9, sy2 = (r() - .5) * A * .6, sr = A * (.05 + r() * .04);
+    x.fillStyle = '#f2b640'; x.beginPath(); x.arc(sx2, sy2, sr, 0, TAU); x.fill(); x.fillStyle = '#fff6d0'; x.beginPath(); x.arc(sx2 - sr * .3, sy2 - sr * .3, sr * .45, 0, TAU); x.fill(); }
+  // the rim: dark and glassy on opaque arils, barely there on clear ones
+  path(); x.strokeStyle = C.deep; x.globalAlpha = .25 + .55 * (1 - cl); x.lineWidth = A * (sh === 'angular' ? .22 : .32); x.stroke(); x.globalAlpha = 1;
+  soft(x, A * .6, A * .55, A * .5, `rgba(60,0,18,${.45 * (1 - cl * .5)})`);
   x.restore();
-  // a crisp window highlight and a small secondary glint
-  x.save(); x.translate(-A * .34, -A * .32); x.rotate(-.6); x.scale(1, .42); soft(x, 0, 0, A * .4, 'rgba(255,255,255,1)'); x.restore();
-  x.fillStyle = 'rgba(255,255,255,.95)'; x.beginPath(); x.ellipse(-A * .36, -A * .34, A * .13, A * .06, -.6, 0, TAU); x.fill();
+  // highlights: big and wet on plump arils, small and sharp on dry faceted ones
+  const hs = { round: 1, angular: .62, chunky: .78, plump: 1.3, long: 1.05 }[sh], ha = I.wet ? 1 : .75;
+  x.save(); x.translate(-A * .34, -A * .3); x.rotate(-.6); x.scale(1, .42); soft(x, 0, 0, A * .4 * hs, `rgba(255,255,255,${ha})`); x.restore();
+  x.fillStyle = `rgba(255,255,255,${.95 * ha})`; x.beginPath(); x.ellipse(-A * .36, -A * .32, A * .13 * hs, A * .06 * hs, -.6, 0, TAU); x.fill();
   soft(x, A * .42, A * .26, A * .12, 'rgba(255,240,240,.65)');
   return { c, size };
 }
 
 function renderFace(st, R, seed) {
-  const r = mulberry(seed), size = R * 2 + 8, [c, x] = spriteCanvas(size, size), C = st.skinC;
+  const I = st.inner, r = mulberry(seed), size = R * 2 + 8, [c, x] = spriteCanvas(size, size), C = st.skinC;
   x.translate(size / 2, size / 2);
   const rim = R * .03, Ri = R * (1 - st.rind - .03);
   const ph = [r() * TAU, r() * TAU], ol = []; for (let j = 0; j < 90; j++) { const a = j / 90 * TAU; ol.push([a, 1 + .022 * Math.sin(3 * a + ph[0]) + .014 * Math.sin(5 * a + ph[1]) + (r() - .5) * .022]); }
   const outline = (c2, k) => { c2.beginPath(); ol.forEach(([a, m], j) => { const px = Math.cos(a) * k * m, py = Math.sin(a) * k * m; j ? c2.lineTo(px, py) : c2.moveTo(px, py); }); c2.closePath(); };
-  // cut skin with a bevel, then the spongy pith ring
+  // cut skin with a bevel, then the pith ring in this variety's colour; wider rings are spongier
   const sk = x.createRadialGradient(0, 0, R - rim * 2, 0, 0, R); sk.addColorStop(0, C.mid); sk.addColorStop(1, C.deep);
   outline(x, R); x.fillStyle = sk; x.fill();
-  const rg = x.createRadialGradient(0, 0, Ri, 0, 0, R - rim); rg.addColorStop(0, '#f2d6a8'); rg.addColorStop(.55, '#f8e7c6'); rg.addColorStop(1, '#e8bd8a');
+  const rg = x.createRadialGradient(0, 0, Ri, 0, 0, R - rim); rg.addColorStop(0, I.ring[0]); rg.addColorStop(.55, I.ring[1]); rg.addColorStop(1, I.ring[2]);
   outline(x, R - rim); x.fillStyle = rg; x.fill();
   x.save(); outline(x, R - rim); x.clip();
-  for (let i = 0; i < 320; i++) { const a = r() * TAU, d = Ri + r() * (R - rim - Ri); x.fillStyle = r() < .6 ? 'rgba(196,140,84,.3)' : 'rgba(255,251,238,.7)'; x.beginPath(); x.ellipse(Math.cos(a) * d, Math.sin(a) * d, R * (.004 + r() * .007), R * (.003 + r() * .004), a, 0, TAU); x.fill(); }
+  const sp = st.rind / .06;
+  for (let i = 0; i < 320 * sp; i++) { const a = r() * TAU, d = Ri + r() * (R - rim - Ri); x.fillStyle = r() < .6 ? rgba(I.ring[2], .45) : 'rgba(255,251,238,.6)'; x.beginPath(); x.ellipse(Math.cos(a) * d, Math.sin(a) * d, R * (.004 + r() * .007) * Math.sqrt(sp), R * (.003 + r() * .004) * Math.sqrt(sp), a, 0, TAU); x.fill(); }
   x.restore();
   // the chamber bed
-  const bed = x.createRadialGradient(0, 0, R * .1, 0, 0, Ri); bed.addColorStop(0, st.arilC.deep); bed.addColorStop(1, '#3e0410');
+  const bc = I.bed || [st.arilC.deep, '#3e0410'], bed = x.createRadialGradient(0, 0, R * .1, 0, 0, Ri); bed.addColorStop(0, bc[0]); bed.addColorStop(1, bc[1]);
   outline(x, Ri); x.fillStyle = bed; x.fill();
+  if (st.fx === 'thick') { // loose packing shows a dry, fibrous membrane
+    x.save(); outline(x, Ri); x.clip(); x.lineCap = 'round';
+    for (let i = 0; i < 260; i++) { const a = r() * TAU, d = r() * Ri, l = R * (.03 + r() * .06), ta = a + Math.PI / 2 + (r() - .5) * .8, px = Math.cos(a) * d, py = Math.sin(a) * d;
+      x.strokeStyle = r() < .5 ? 'rgba(255,248,230,.5)' : 'rgba(170,112,60,.3)'; x.lineWidth = R * (.003 + r() * .004); x.beginPath(); x.moveTo(px, py); x.quadraticCurveTo(px + Math.cos(ta) * l * .5 + (r() - .5) * l * .3, py + Math.sin(ta) * l * .5, px + Math.cos(ta) * l, py + Math.sin(ta) * l); x.stroke(); }
+    x.restore();
+  }
   // membranes: wobbly walls of pith from an irregular core to the rim, some of them branching
-  const walls = [], k = 6 + (r() * 3 | 0), off = r() * TAU, r0 = R * (.08 + r() * .05);
+  const walls = [], ch = I.chambers, k = ch[0] + (r() * (ch[1] - ch[0] + 1) | 0), ww = I.wallW, off = r() * TAU, r0 = R * (.08 + r() * .05);
   const wall = (pt, w0, w1, w2) => { const p = []; for (let j = 0; j <= 28; j++) { const t = j / 28, [px, py] = pt(t), w = t < .5 ? lerp(w0, w1, t * 2) : lerp(w1, w2, (t - .5) * 2); p.push([px, py, w * (1 + .25 * Math.sin(t * 17 + px))]); } walls.push(p); return p; };
   const prim = [];
   for (let i = 0; i < k; i++) {
     const a = off + i / k * TAU + (r() - .5) * .5, bend = (r() - .5) * .8, wob = r() * TAU, end = Ri * 1.01;
     const pt = t => { const an = a + bend * Math.sin(Math.PI * t) * .8 + .05 * Math.sin(t * 9 + wob), d = lerp(r0, end, t); return [Math.cos(an) * d, Math.sin(an) * d]; };
-    prim.push(wall(pt, R * .03, R * (.009 + r() * .008), R * .04));
+    prim.push(wall(pt, R * .03 * ww, R * (.009 + r() * .008) * ww, R * .04 * ww));
   }
-  for (let i = 0; i < 3 + (r() * 3 | 0); i++) {
+  for (let i = 0; i < I.branch + (r() * 2 | 0); i++) {
     const p = prim[(r() * prim.length) | 0], s = p[8 + (r() * 12 | 0)], a0 = Math.atan2(s[1], s[0]), d0 = Math.hypot(s[0], s[1]), turn = (r() < .5 ? -1 : 1) * (.25 + r() * .3), wob = r() * TAU;
-    wall(t => { const an = a0 + turn * t + .04 * Math.sin(t * 8 + wob), d = lerp(d0, Ri * 1.01, t); return [Math.cos(an) * d, Math.sin(an) * d]; }, R * .012, R * .01, R * .03);
+    wall(t => { const an = a0 + turn * t + .04 * Math.sin(t * 8 + wob), d = lerp(d0, Ri * 1.01, t); return [Math.cos(an) * d, Math.sin(an) * d]; }, R * .012 * ww, R * .01 * ww, R * .03 * ww);
   }
   const strip = (c2, p, grow, sc = 1) => { c2.beginPath(); const n = p.length, L2 = [], R2 = [];
     for (let j = 0; j < n; j++) { const a = p[Math.max(0, j - 1)], b = p[Math.min(n - 1, j + 1)], tx = b[0] - a[0], ty = b[1] - a[1], tl = Math.hypot(tx, ty) || 1, nx = -ty / tl, ny = tx / tl, w = p[j][2] / 2 * sc + grow; L2.push([p[j][0] + nx * w, p[j][1] + ny * w]); R2.push([p[j][0] - nx * w, p[j][1] - ny * w]); }
     L2.forEach((q, j) => j ? c2.lineTo(q[0], q[1]) : c2.moveTo(q[0], q[1])); for (let j = n - 1; j >= 0; j--) c2.lineTo(R2[j][0], R2[j][1]); c2.closePath(); };
   const corePts = []; for (let j = 0; j < 12; j++) { const a = j / 12 * TAU, d = r0 * (1.1 + r() * .7); corePts.push([Math.cos(a) * d, Math.sin(a) * d]); }
+  const core = (c2, m = 1) => { c2.beginPath(); corePts.forEach((q, j) => j ? c2.lineTo(q[0] * m, q[1] * m) : c2.moveTo(q[0] * m, q[1] * m)); c2.closePath(); };
   x.save(); outline(x, Ri * 1.005); x.clip();
   x.shadowColor = 'rgba(40,0,10,.5)'; x.shadowBlur = R * .025;
-  for (const p of walls) { strip(x, p, 0); x.fillStyle = '#efd3a2'; x.fill(); }
-  x.beginPath(); corePts.forEach((q, j) => j ? x.lineTo(q[0], q[1]) : x.moveTo(q[0], q[1])); x.closePath(); x.fill();
+  for (const p of walls) { strip(x, p, 0); x.fillStyle = I.wallC; x.fill(); }
+  core(x); x.fill();
   x.shadowColor = 'transparent';
   for (const p of walls) { strip(x, p, 0, .35); x.fillStyle = 'rgba(255,248,230,.55)'; x.fill(); }
+  if (I.core) { const hg = x.createRadialGradient(0, 0, 0, 0, 0, r0 * 2); hg.addColorStop(0, '#fff0c0'); hg.addColorStop(.5, I.core); hg.addColorStop(1, rgba(I.core, .6)); core(x); x.fillStyle = hg; x.fill(); soft(x, 0, 0, r0 * 3.2, rgba(I.core, .45)); }
   soft(x, -r0 * .3, -r0 * .3, r0 * .9, 'rgba(255,246,226,.35)');
+  if (st.fx === 'juice') { // walls half drowned in juice, glossy pools in every gap
+    for (const p of walls) for (let j = 4; j < p.length; j += 3) if (r() < .6) { x.fillStyle = 'rgba(190,14,30,.6)'; x.beginPath(); x.ellipse(p[j][0], p[j][1], R * (.02 + r() * .025), R * (.014 + r() * .016), r() * TAU, 0, TAU); x.fill(); }
+    for (let i = 0; i < 260; i++) { const a = r() * TAU, d = Math.sqrt(r()) * Ri * .96, px = Math.cos(a) * d, py = Math.sin(a) * d;
+      x.fillStyle = 'rgba(255,224,224,.75)'; x.beginPath(); x.ellipse(px, py, R * (.01 + r() * .016), R * (.005 + r() * .006), -.6 + (r() - .5) * .5, 0, TAU); x.fill(); }
+  }
   x.restore();
-  // aril layout: a mask of everything an aril may not sit on, then tight packing
-  const Ar = R * .084, M = Math.ceil(size), mc = mkCanvas(M, M), mx = mc.getContext('2d');
+  // aril layout: a mask of everything an aril may not sit on, then packing as tight as the variety grows
+  const Ar = R * I.ar, M = Math.ceil(size), mc = mkCanvas(M, M), mx = mc.getContext('2d');
   mx.translate(M / 2, M / 2); mx.fillStyle = '#000';
   for (const p of walls) { strip(mx, p, Ar * .5); mx.fill(); }
-  mx.beginPath(); corePts.forEach((q, j) => j ? mx.lineTo(q[0] * 1.3, q[1] * 1.3) : mx.moveTo(q[0] * 1.3, q[1] * 1.3)); mx.closePath(); mx.fill();
+  core(mx, 1.3); mx.fill();
   mx.beginPath(); mx.rect(-M / 2, -M / 2, M, M); ol.forEach(([a, m], j) => { const d = (Ri - Ar * .55) * m; j ? mx.lineTo(Math.cos(a) * d, Math.sin(a) * d) : mx.moveTo(Math.cos(a) * d, Math.sin(a) * d); }); mx.closePath(); mx.fill('evenodd');
   const md = mx.getImageData(0, 0, M, M).data, blocked = (px, py) => md[(clamp(Math.round(py + M / 2), 0, M - 1) * M + clamp(Math.round(px + M / 2), 0, M - 1)) * 4 + 3] > 0;
-  const arils = [];
-  for (let i = 0; i < 16000 && arils.length < 230; i++) {
-    const a = r() * TAU, d = Math.sqrt(r()) * Ri, px = Math.cos(a) * d, py = Math.sin(a) * d, s = .82 + r() * .3;
+  const arils = [], chunky = I.shape === 'chunky';
+  for (let i = 0; i < 26000 && arils.length < I.cap; i++) {
+    const a = r() * TAU, d = Math.sqrt(r()) * Ri, px = Math.cos(a) * d, py = Math.sin(a) * d, s = chunky ? .72 + r() * .5 : .84 + r() * .26;
     if (blocked(px, py)) continue;
-    if (arils.some(q => (q.x - px) ** 2 + (q.y - py) ** 2 < (Ar * (q.s + s) * .57) ** 2)) continue;
-    arils.push({ x: px, y: py, rot: Math.atan2(py, px) + (r() - .5) * 1.2, k: (r() * 4) | 0, s });
+    if (arils.some(q => (q.x - px) ** 2 + (q.y - py) ** 2 < (Ar * (q.s + s) * I.pack) ** 2)) continue;
+    arils.push({ x: px, y: py, rot: Math.atan2(py, px) + (r() - .5) * (I.shape === 'long' ? .5 : 1.2), k: (r() * 4) | 0, s });
   }
-  // over the arils: a soft inner shadow at the rim, the pith edge, a wet sheen and a few beads of juice
+  // over the arils: a soft inner shadow at the rim, the pith edge, then the variety's wetness
   const [ov, ox] = spriteCanvas(size, size); ox.translate(size / 2, size / 2);
   ox.save(); outline(ox, Ri); ox.clip();
-  const ish = ox.createRadialGradient(0, 0, Ri * .72, 0, 0, Ri * 1.02); ish.addColorStop(0, 'rgba(40,0,10,0)'); ish.addColorStop(1, 'rgba(40,0,10,.55)'); ox.fillStyle = ish; ox.fillRect(-R, -R, 2 * R, 2 * R); ox.restore();
+  const pale = st.fx === 'thick' || st.fx === 'sweet', ish = ox.createRadialGradient(0, 0, Ri * .72, 0, 0, Ri * 1.02); ish.addColorStop(0, 'rgba(40,0,10,0)'); ish.addColorStop(1, `rgba(40,0,10,${pale ? .3 : .55})`); ox.fillStyle = ish; ox.fillRect(-R, -R, 2 * R, 2 * R); ox.restore();
   ox.strokeStyle = 'rgba(255,240,215,.6)'; ox.lineWidth = R * .012; outline(ox, Ri); ox.stroke();
-  ox.save(); ox.globalCompositeOperation = 'lighter'; ox.translate(-R * .28, -R * .34); ox.rotate(-.6); ox.scale(1, .6); soft(ox, 0, 0, R * .62, 'rgba(255,226,214,.13)'); ox.restore();
-  for (let i = 0; i < 9; i++) { const a = r() * TAU, d = lerp(Ri, R - rim, .25 + r() * .5), bx = Math.cos(a) * d, by = Math.sin(a) * d, br = R * (.012 + r() * .014);
-    ox.fillStyle = 'rgba(150,10,36,.85)'; ox.beginPath(); ox.ellipse(bx, by, br * 1.2, br, a, 0, TAU); ox.fill(); ox.fillStyle = 'rgba(255,230,230,.85)'; ox.beginPath(); ox.arc(bx - br * .35, by - br * .35, br * .32, 0, TAU); ox.fill(); }
+  const wet = I.wet;
+  if (wet) {
+    ox.save(); ox.globalCompositeOperation = 'lighter'; ox.translate(-R * .28, -R * .34); ox.rotate(-.6); ox.scale(1, .6); soft(ox, 0, 0, R * .62, `rgba(255,226,214,${.12 * wet})`); ox.restore();
+    if (wet >= 1) { ox.save(); outline(ox, Ri); ox.clip(); ox.globalCompositeOperation = 'lighter'; ox.translate(-R * .3, -R * .3); ox.rotate(-.7); ox.scale(1, .16); soft(ox, 0, 0, R * .5, `rgba(255,236,236,${.16 * wet})`); ox.restore(); }
+    for (let i = 0; i < Math.round(8 * wet); i++) { const a = r() * TAU, d = lerp(Ri, R - rim, .25 + r() * .5), bx = Math.cos(a) * d, by = Math.sin(a) * d, br = R * (.012 + r() * .014);
+      ox.fillStyle = rgba(wet > .9 ? st.arilC.deep : st.arilC.base, .85); ox.beginPath(); ox.ellipse(bx, by, br * 1.2, br, a, 0, TAU); ox.fill(); ox.fillStyle = 'rgba(255,230,230,.85)'; ox.beginPath(); ox.arc(bx - br * .35, by - br * .35, br * .32, 0, TAU); ox.fill(); }
+  }
+  if (wet > 1) for (let i = 0; i < 7; i++) { // juice runs over the rim and down the skin
+    const a = Math.PI * (.12 + r() * .76), bx = Math.cos(a) * Ri * .98, by = Math.sin(a) * Ri * .98, L = (R - Ri) * (.9 + r() * 1.1), w = R * (.012 + r() * .008);
+    ox.strokeStyle = 'rgba(196,16,32,.85)'; ox.lineCap = 'round'; ox.lineWidth = w; ox.beginPath(); ox.moveTo(bx, by); ox.quadraticCurveTo(bx + (r() - .5) * w * 3, by + L * .5, bx, by + L); ox.stroke();
+    ox.fillStyle = 'rgba(176,10,26,.95)'; ox.beginPath(); ox.ellipse(bx, by + L + w * .6, w * 1.1, w * 1.4, 0, 0, TAU); ox.fill();
+    ox.fillStyle = 'rgba(255,232,232,.9)'; ox.beginPath(); ox.arc(bx - w * .35, by + L + w * .2, w * .38, 0, TAU); ox.fill();
+  }
   const shade = ox.createRadialGradient(-R * .2, -R * .25, R * .3, 0, 0, R); shade.addColorStop(0, 'rgba(255,240,220,0)'); shade.addColorStop(1, 'rgba(60,10,10,.22)');
   outline(ox, R); ox.fillStyle = shade; ox.fill();
   return { c, ov, size, R, Ar, arils };
 }
 
-/* a cut half: draw its face with arils; arr = live aril states */
-function drawFace(c, i, cx, cy, R, sxs, arr) {
-  const F = SPR.face[i], k = R / F.R;
-  c.save(); c.translate(cx, cy); c.scale(sxs, 1);
+/* what an eaten aril leaves behind, per variety */
+function eatenMark(c, st, x, y, e, rot) {
+  const m = st.inner.mark, E = (col, rx, ry, ox = 0, oy = 0, ro = rot) => { c.fillStyle = col; c.beginPath(); c.ellipse(x + ox, y + oy, rx, ry, ro, 0, TAU); c.fill(); };
+  if (m === 'stain') { E('rgba(246,222,202,.92)', e * .8, e * .62); E(rgba(st.arilC.base, .5), e * .5, e * .36, e * .1, e * .08); E('rgba(255,250,242,.6)', e * .28, e * .1, -e * .24, -e * .24, -.6); }
+  else if (m === 'pit') { E('rgba(236,140,150,.5)', e * 1.02, e * .88, 0, e * .1); E('rgba(6,0,2,.95)', e * .94, e * .8); }
+  else if (m === 'dent') { E('#ecd6ac', e * .84, e * .66); E('rgba(168,118,64,.6)', e * .3, e * .15, e * .08, e * .06); E('rgba(255,252,238,.75)', e * .24, e * .07, e * .02, -e * .04); }
+  else if (m === 'pool') { E(st.arilC.deep, e * .82, e * .66); E(st.arilC.base, e * .66, e * .5, -e * .04, -e * .04); E('rgba(255,238,238,.9)', e * .26, e * .09, -e * .24, -e * .22, -.6); }
+  else { E('rgba(214,150,80,.95)', e * .8, e * .64); E('rgba(250,212,132,.95)', e * .58, e * .44, -e * .05, -e * .05); E('rgba(255,250,226,.85)', e * .22, e * .08, -e * .22, -e * .2, -.6); }
+}
+
+/* a cut half: draw its face with arils; arr = live aril states, mir = -1 for the mirrored right half */
+function drawFace(c, i, cx, cy, R, sxs, arr, mir = 1) {
+  const F = SPR.face[i], k = R / F.R, st = STALLS[i];
+  c.save(); c.translate(cx, cy); c.scale(sxs * mir, 1);
   c.drawImage(F.c, -F.size / 2 * k, -F.size / 2 * k, F.size * k, F.size * k);
   const as = SPR.aril[i];
   for (let j = 0; j < F.arils.length; j++) {
-    const a = F.arils[j], st = arr ? arr[j] : 0, px = a.x * k, py = a.y * k;
-    if (st === 1) { c.fillStyle = 'rgba(70,6,20,.55)'; c.beginPath(); c.ellipse(px, py, F.Ar * k * .8, F.Ar * k * .62, a.rot, 0, TAU); c.fill(); c.fillStyle = 'rgba(245,214,180,.35)'; c.beginPath(); c.ellipse(px + F.Ar * k * .15, py + F.Ar * k * .2, F.Ar * k * .45, F.Ar * k * .3, a.rot, 0, TAU); c.fill(); continue; }
+    const a = F.arils[j], px = a.x * k, py = a.y * k;
+    if (arr && arr[j] === 1) { eatenMark(c, st, px, py, F.Ar * k * a.s, a.rot); continue; }
     const sp = as[a.k], d = sp.size * k * a.s;
     c.save(); c.translate(px, py); c.rotate(a.rot); c.drawImage(sp.c, -d / 2, -d / 2, d, d); c.restore();
   }
@@ -913,7 +974,7 @@ function renderStall(i) {
     x.fillStyle = 'rgba(60,20,10,.3)'; x.beginPath(); x.ellipse(X + 3 * u, Y + 1 * u, 24 * u, 4.5 * u, 0, 0, TAU); x.fill();
     const bg2 = x.createLinearGradient(X - 22 * u, 0, X + 22 * u, 0); bg2.addColorStop(0, '#e2a066'); bg2.addColorStop(.35, '#b8682f'); bg2.addColorStop(1, '#5e2e14');
     x.fillStyle = bg2; x.beginPath(); x.moveTo(X - 23 * u, Y - 15 * u); x.quadraticCurveTo(X - 21 * u, Y + 1 * u, X, Y); x.quadraticCurveTo(X + 21 * u, Y + 1 * u, X + 23 * u, Y - 15 * u); x.closePath(); x.fill();
-    for (let k = 0; k < 26; k++) { const a = r() * TAU, d = Math.sqrt(r()), ax = X + Math.cos(a) * d * 19 * u, ay = Y - 16 * u + Math.sin(a) * d * 4 * u - (1 - d) * 5 * u, sp = as[(r() * 4) | 0], dd = sp.size * (7.5 * u / Fr.Ar) * .5;
+    for (let k = 0; k < 26; k++) { const a = r() * TAU, d = Math.sqrt(r()), ax = X + Math.cos(a) * d * 19 * u, ay = Y - 16 * u + Math.sin(a) * d * 4 * u - (1 - d) * 5 * u, sp = as[(r() * 4) | 0], dd = sp.size * (7.5 * u / Fr.Ar) * .5 * (st.inner.ar / .084);
       x.save(); x.translate(ax, ay); x.rotate(r() * TAU); x.drawImage(sp.c, -dd / 2, -dd / 2, dd, dd); x.restore(); }
     x.strokeStyle = '#f0b77a'; x.lineWidth = 2 * u; x.beginPath(); x.ellipse(X, Y - 15 * u, 23 * u, 4 * u, 0, Math.PI * .05, Math.PI * .95); x.stroke();
     soft(x, X - 12 * u, Y - 8 * u, 6 * u, 'rgba(255,236,200,.6)'); }
@@ -1428,7 +1489,7 @@ function snapOpen() {
 }
 function halfGeo(h) {
   const sep = CU.sep.v, r = CU.R * CU.rr.v, th = clamp(CU.theta.v, 0, 1.3) * Math.PI / 2;
-  return { x: CU.cx.v + (h ? sep : -sep), y: CU.cy.v, r, s: Math.max(.02, Math.sin(th)) };
+  return { x: CU.cx.v + (h ? sep : -sep), y: CU.cy.v, r, s: Math.max(.02, Math.sin(th)), m: h ? -1 : 1 };
 }
 function tryEat(x, y) {
   if (CU.phase !== 'eat' && CU.phase !== 'opening') return false;
@@ -1437,14 +1498,14 @@ function tryEat(x, y) {
     const g = halfGeo(h), dx = (x - g.x) / (g.r * g.s), dy = (y - g.y) / g.r;
     if (dx * dx + dy * dy > 1.15) continue;
     const k = g.r / F.R; let best = -1, bd = 1e9;
-    F.arils.forEach((a, j) => { if (CU.arils[h][j]) return; const d = (g.x + a.x * k * g.s - x) ** 2 + (g.y + a.y * k - y) ** 2; if (d < bd) { bd = d; best = j; } });
+    F.arils.forEach((a, j) => { if (CU.arils[h][j]) return; const d = (g.x + a.x * k * g.s * g.m - x) ** 2 + (g.y + a.y * k - y) ** 2; if (d < bd) { bd = d; best = j; } });
     if (best < 0) return false;
     eatAril(h, best, g, k); return true;
   }
   return false;
 }
 function eatAril(h, j, g, k) {
-  const st = STALLS[CU.i], z = Math.max(.8, S), F = SPR.face[CU.i], a = F.arils[j], ax = g.x + a.x * k * g.s, ay = g.y + a.y * k;
+  const st = STALLS[CU.i], z = Math.max(.8, S), F = SPR.face[CU.i], a = F.arils[j], ax = g.x + a.x * k * g.s * g.m, ay = g.y + a.y * k;
   CU.arils[h][j] = 1; CU.eaten++;
   CU.combo = G.t - CU.lastEat < 1.2 ? CU.combo + 1 : 0; CU.lastEat = G.t;
   P.bits.push({ x: ax, y: ay, vx: (W / 2 - ax) * .9 + rnd(-60, 60), vy: rnd(-420, -260), rot: a.rot, vr: rnd(-6, 6), s: k * a.s, life: .55, max: .55, i: CU.i, k: a.k });
@@ -1456,7 +1517,7 @@ function eatAril(h, j, g, k) {
   if (st.fx === 'juice') drops(ax, ay, 16, 760, -Math.PI / 2, Math.PI * 1.2, .95);
   if (st.fx === 'sweet') for (let q = 0; q < 6; q++) flake('sugar', ax, ay, rnd(-170, 170), rnd(-440, -180), rnd(3.5, 6.5) * z, 1.7);
   if (Math.random() < .38 || CU.combo % 5 === 4) splatAt(clamp(ax + rnd(-W * .25, W * .25), 30, W - 30), clamp(ay + rnd(-H * .3, H * .1), 30, H * .8), rnd(.6, 1.1));
-  A.pop(CU.combo, st.pitch); buzz(8); G.trauma = Math.min(1, G.trauma + .08);
+  A.pop(CU.combo, st.pitch, st.inner.bite); buzz(8); G.trauma = Math.min(1, G.trauma + .08);
   if (CU.phase === 'eat') setPhase('eat');
   if (CU.eaten === 4) say(CU.i, 'Eat, eat! There is plenty.', 'close');
   if (CU.eaten >= NEED) setTimeout(taste, 380);
@@ -1534,7 +1595,7 @@ function updateClose(dt) {
   }
   if (CU.phase === 'eat' || CU.phase === 'opening' || CU.phase === 'taste') {
     CU.glintAcc += dt * 7; const F = SPR.face[CU.i];
-    while (CU.glintAcc > 1) { CU.glintAcc--; const h = Math.random() < .5 ? 0 : 1, g = halfGeo(h), a = F.arils[(Math.random() * F.arils.length) | 0], k = g.r / F.R; glint(g.x + (a.x - F.Ar * .3) * k * g.s, g.y + (a.y - F.Ar * .3) * k, .8); }
+    while (CU.glintAcc > 1) { CU.glintAcc--; const h = Math.random() < .5 ? 0 : 1, g = halfGeo(h), a = F.arils[(Math.random() * F.arils.length) | 0], k = g.r / F.R; glint(g.x + (a.x * g.m - F.Ar * .3) * k * g.s, g.y + (a.y - F.Ar * .3) * k, .8); }
   }
   if (CU.phase === 'taste') {
     const v = clamp(CU.needle.v, 0, 1); ui.needle.style.left = (v * 100).toFixed(2) + '%';
@@ -1564,7 +1625,7 @@ function drawClose(c) {
   }
   if (CU.phase === 'leave') {
     const tp = easeInOut(CU.fly), fp = featPos(i), fx = sx(fp.x);
-    for (let h = 0; h < 2; h++) { const g = halfGeo(h); const x = lerp(fx + (h ? fp.r * .9 : -fp.r * .9), g.x, tp), y = lerp(fp.y + fp.r * .3, g.y, tp), r = lerp(fp.r * .85, g.r, tp); drawFace(c, i, x, y, r, lerp(.55, g.s, tp), CU.arils[h]); }
+    for (let h = 0; h < 2; h++) { const g = halfGeo(h); const x = lerp(fx + (h ? fp.r * .9 : -fp.r * .9), g.x, tp), y = lerp(fp.y + fp.r * .3, g.y, tp), r = lerp(fp.r * .85, g.r, tp); drawFace(c, i, x, y, r, lerp(.55, g.s, tp), CU.arils[h], g.m); }
     return;
   }
   const jit = CU.phase === 'squeeze' && CU.press > .8 ? (CU.press - .8) * 12 : CU.phase === 'crack' ? Math.min(CU.pull, 1) * 3.5 : 0;
@@ -1587,7 +1648,7 @@ function drawClose(c) {
       const side = h ? 1 : -1, off = side * g.r * (.11 + .55 * (1 - g.s));
       c.save(); c.beginPath(); c.rect(side < 0 ? x + off - g.r * 3 : x + off, y - g.r * 3, g.r * 3, g.r * 6); c.clip(); // the skin cup behind the face
       drawFruit(c, i, x + off, y, g.r * .99, 1, 1, 0); c.restore();
-      drawFace(c, i, x, y, g.r, g.s, CU.arils[h]);
+      drawFace(c, i, x, y, g.r, g.s, CU.arils[h], g.m);
     }
   }
 }
@@ -1598,17 +1659,15 @@ function seamPath(c, cx, cy, R, side, off) {
   c.lineTo(cx + off + side * R * 2, bot); c.lineTo(cx + off + side * R * 2, top); c.closePath();
 }
 function drawCracking(c, i, cx, cy, R, gap) {
-  const st = STALLS[i], F = SPR.face[i], as = SPR.aril[i], n = CU.seam.length - 1, top = cy - R * 1.2, bot = cy + R * 1.05;
+  const st = STALLS[i], n = CU.seam.length - 1, top = cy - R * 1.2, bot = cy + R * 1.05;
   const ex = (k, side) => cx + side * (gap / 2 + 3) + CU.seam[k] * R, ey = k => lerp(top, bot, k / n);
-  if (gap > .5) { // the aril bed showing through the tear
+  if (gap > .5) { // the variety's real inside shows through the tear
     c.save(); c.beginPath(); c.ellipse(cx, cy, R * 1.03, R * .97, 0, 0, TAU); c.clip();
-    c.beginPath(); for (let k = 0; k <= n; k++) k ? c.lineTo(ex(k, -1), ey(k)) : c.moveTo(ex(k, -1), ey(k)); for (let k = n; k >= 0; k--) c.lineTo(ex(k, 1), ey(k));
-    const bg = c.createLinearGradient(cx - gap, 0, cx + gap, 0); bg.addColorStop(0, st.arilC.deep); bg.addColorStop(.5, '#3a030e'); bg.addColorStop(1, st.arilC.deep); c.fillStyle = bg; c.fill();
-    const bs = Math.min(1, gap / (R * .14)) * (R / F.R);
-    for (let k = 2; k < n - 1; k++) for (const side of [-1, 1]) {
-      const a = F.arils[(k * 7 + (side > 0 ? 3 : 0)) % F.arils.length], sp = as[a.k], d = sp.size * bs * a.s, px = cx + CU.seam[k] * R + side * gap * (.22 + (k % 3) * .06);
-      c.save(); c.translate(px, ey(k)); c.rotate(a.rot); c.drawImage(sp.c, -d / 2, -d / 2, d, d); c.restore();
-    }
+    c.beginPath(); for (let k = 0; k <= n; k++) k ? c.lineTo(ex(k, -1), ey(k)) : c.moveTo(ex(k, -1), ey(k)); for (let k = n; k >= 0; k--) c.lineTo(ex(k, 1), ey(k)); c.clip();
+    c.fillStyle = st.inner.bed ? st.inner.bed[1] : '#3a030e'; c.fillRect(cx - gap - R * .2, top, gap * 2 + R * .4, bot - top);
+    drawFace(c, i, cx, cy, R * .98, 1, null);
+    const dg = c.createLinearGradient(cx - gap / 2 - R * .12, 0, cx + gap / 2 + R * .12, 0); dg.addColorStop(0, 'rgba(30,0,8,.6)'); dg.addColorStop(.4, 'rgba(30,0,8,0)'); dg.addColorStop(.6, 'rgba(30,0,8,0)'); dg.addColorStop(1, 'rgba(30,0,8,.6)');
+    c.fillStyle = dg; c.fillRect(cx - gap - R * .2, top, gap * 2 + R * .4, bot - top);
     c.restore();
   }
   const band = R * (st.rind + .035) * Math.min(1, gap / (R * .08));
@@ -1619,7 +1678,7 @@ function drawCracking(c, i, cx, cy, R, gap) {
     if (gap > .5) {
       c.save(); c.beginPath(); c.ellipse(cx + side * gap / 2, cy, R * 1.02, R * .96, 0, 0, TAU); c.clip();
       const line = () => { c.beginPath(); for (let k = 0; k <= n; k++) { const x = cx + side * gap / 2 + CU.seam[k] * R; k ? c.lineTo(x, ey(k)) : c.moveTo(x, ey(k)); } };
-      line(); c.lineJoin = 'round'; c.strokeStyle = '#efd5a6'; c.lineWidth = band * 2; c.stroke();
+      line(); c.lineJoin = 'round'; c.strokeStyle = st.inner.ring[1]; c.lineWidth = band * 2; c.stroke();
       line(); c.strokeStyle = 'rgba(255,245,225,.45)'; c.lineWidth = band * .5; c.stroke();
       line(); c.strokeStyle = 'rgba(110,10,28,.75)'; c.lineWidth = 2.5; c.stroke();
       c.restore();
@@ -1680,7 +1739,7 @@ function drawStalls(c, t) {
     if (G.mode === 'close' && CU.i === i) continue;
     const fp = featPos(i);
     if (G.tasted[i]) {
-      if (!SPR.plate[i]) { const pw = fp.r * 4.2, ph = fp.r * 2.4, [pc, px] = spriteCanvas(pw, ph), pl = G.plate[i] || [null, null]; drawFace(px, i, pw / 2 - fp.r * .9, ph / 2, fp.r * .85, .55, pl[0]); drawFace(px, i, pw / 2 + fp.r * .9, ph / 2, fp.r * .85, .55, pl[1]); SPR.plate[i] = { c: pc, w: pw, h: ph }; }
+      if (!SPR.plate[i]) { const pw = fp.r * 4.2, ph = fp.r * 2.4, [pc, px] = spriteCanvas(pw, ph), pl = G.plate[i] || [null, null]; drawFace(px, i, pw / 2 - fp.r * .9, ph / 2, fp.r * .85, .55, pl[0]); drawFace(px, i, pw / 2 + fp.r * .9, ph / 2, fp.r * .85, .55, pl[1], -1); SPR.plate[i] = { c: pc, w: pw, h: ph }; }
       const pt = SPR.plate[i]; c.drawImage(pt.c, X - pt.w / 2, fp.y + fp.r * .3 - pt.h / 2, pt.w, pt.h);
     }
     else {
@@ -1775,9 +1834,14 @@ function showVote() {
 }
 function thumb(i) {
   if (SPR.thumbs[i]) return SPR.thumbs[i];
-  const c = mkCanvas(160, 160), x = c.getContext('2d'), r = 50 * STALLS[i].size;
-  x.fillStyle = 'rgba(58,31,23,.18)'; x.beginPath(); x.ellipse(84, 146, r * .8, 7, 0, 0, TAU); x.fill();
-  drawFruit(x, i, 80, 146 - r * .97, r); return (SPR.thumbs[i] = c.toDataURL());
+  const c = mkCanvas(160, 160), x = c.getContext('2d'), z = STALLS[i].size, r = 44 * z, hr = 33 * z, hx = 104, hy = 150 - hr;
+  x.fillStyle = 'rgba(58,31,23,.18)'; x.beginPath(); x.ellipse(60, 140, r * .8, 6, 0, 0, TAU); x.fill();
+  drawFruit(x, i, 56, 140 - r * .97, r);
+  x.fillStyle = 'rgba(58,31,23,.22)'; x.beginPath(); x.ellipse(hx + 8, 151, hr * .8, 5, 0, 0, TAU); x.fill();
+  x.save(); x.translate(hx, hy); x.rotate(.16);
+  x.save(); x.beginPath(); x.rect(hr * .2, -hr * .98, hr * 3, hr * 3); x.clip(); drawFruit(x, i, hr * .2, 0, hr * .99); x.restore();
+  drawFace(x, i, 0, 0, hr, .74, null); x.restore();
+  return (SPR.thumbs[i] = c.toDataURL());
 }
 function pick(i) {
   G.winner = i; G.mode = 'end'; ui.vote.hidden = true; G.focus = i; cam.x.t = i * SP;
