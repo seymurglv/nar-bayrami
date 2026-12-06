@@ -678,47 +678,78 @@ function renderFruit(st, R, seed) {
   return { c, size, pad, R, pts, oy: R * .1 };
 }
 
-function renderAril(st, A, seed) {
-  const I = st.inner, sh = I.shape, cl = I.clear, r = mulberry(seed), size = A * (sh === 'long' ? 3.3 : sh === 'chunky' ? 2.9 : 2.6), [c, x] = spriteCanvas(size, size), C = st.arilC;
-  x.translate(size / 2, size / 2);
-  // each variety grows its own aril: round, faceted, chunky, plump or a long teardrop
-  const n = { round: 7, angular: 5 + (r() * 2 | 0), chunky: 6, plump: 8, long: 12 }[sh], pts = [];
+function renderAril(st, A, seed, cut) {
+  const I = st.inner, sh = I.shape, cl = I.clear, r = mulberry(seed), size = A * (sh === 'long' ? 3.9 : sh === 'chunky' ? 3.1 : 2.9), C = st.arilC;
+  const [bc, x] = spriteCanvas(size, size); x.translate(size / 2, size / 2);
+  // each variety grows its own aril: round, faceted, chunky, plump or a long teardrop; a cut aril is its cross-section
+  const n = { round: 7, angular: 5 + (r() * 2 | 0), chunky: 6, plump: 8, long: 12 }[sh], pts = [], q = cut ? .92 : 1;
   for (let i = 0; i < n; i++) {
     const a = i / n * TAU + (sh === 'long' ? 0 : r() * (sh === 'angular' ? .5 : .35));
     let rx, ry;
-    if (sh === 'round') { rx = A * (.9 + r() * .1); ry = A * (.82 + r() * .1); }
+    if (sh === 'round') { rx = A * (.92 + r() * .1); ry = A * (.74 + r() * .1); }
     else if (sh === 'angular') { const m = .8 + r() * .28; rx = A * m; ry = A * m * .92; }
     else if (sh === 'chunky') { rx = A * (.74 + r() * .4); ry = A * (.62 + r() * .34); }
     else if (sh === 'plump') { rx = A * (.98 + r() * .06); ry = A * (.9 + r() * .06); }
     else { rx = A * 1.34; ry = A * .7 * (.28 + .72 * Math.pow((1 + Math.cos(a)) / 2, .6)); }
-    pts.push([Math.cos(a) * rx, Math.sin(a) * ry]);
+    pts.push([Math.cos(a) * rx * q, Math.sin(a) * ry * q]);
   }
   const path = () => { x.beginPath();
-    if (sh === 'angular') { pts.forEach((p, i) => i ? x.lineTo(p[0], p[1]) : x.moveTo(p[0], p[1])); x.closePath(); return; }
+    if (sh === 'angular') { const mid = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], m0 = mid(pts[n - 1], pts[0]); x.moveTo(m0[0], m0[1]); for (let i = 0; i < n; i++) { const p = pts[i], m = mid(p, pts[(i + 1) % n]); x.arcTo(p[0], p[1], m[0], m[1], A * .22); } x.closePath(); return; }
     for (let i = 0; i < n; i++) { const p = pts[i], q = pts[(i + 1) % n], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; i ? x.quadraticCurveTo(p[0], p[1], m[0], m[1]) : x.moveTo(m[0], m[1]); } const p = pts[0], q = pts[1]; x.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); x.closePath(); };
-  x.save(); x.shadowColor = 'rgba(50,0,12,.6)'; x.shadowBlur = A * .45; x.shadowOffsetY = A * .18;
-  const g = x.createRadialGradient(-A * .25, -A * .3, A * .05, 0, 0, A * (sh === 'long' ? 1.4 : 1.1)); g.addColorStop(0, C.hi); g.addColorStop(.16 + cl * .3, C.base); g.addColorStop(1, C.deep);
-  path(); x.fillStyle = g; x.fill(); x.restore();
-  x.save(); path(); x.clip();
-  // clear flesh lets light pool on the far side; opaque flesh does not
-  soft(x, A * .3, A * .32, A * .6, C.hi, .05 + cl * .45);
-  if (cl > .8) soft(x, 0, 0, A * .8, 'rgba(255,244,246,.4)');
-  if (I.seed) { // the seed as a pale shadow inside
-    x.save(); x.translate(A * .12, A * .08); x.rotate(.5); x.scale(1, .42); soft(x, 0, 0, A * I.seedS * 1.15, `rgba(255,236,224,${.34 * I.seed})`); x.restore();
-    x.save(); x.translate(A * .1, A * .06); x.rotate(.5); x.scale(1, .36); soft(x, 0, 0, A * I.seedS * .7, `rgba(255,248,238,${.55 * I.seed})`); x.restore();
-  }
-  if (I.sugar) for (let k = 0; k < 4; k++) { const sx2 = (r() - .5) * A * .9, sy2 = (r() - .5) * A * .6, sr = A * (.05 + r() * .04);
-    x.fillStyle = '#f2b640'; x.beginPath(); x.arc(sx2, sy2, sr, 0, TAU); x.fill(); x.fillStyle = '#fff6d0'; x.beginPath(); x.arc(sx2 - sr * .3, sy2 - sr * .3, sr * .45, 0, TAU); x.fill(); }
-  // the rim: dark and glassy on opaque arils, barely there on clear ones
-  path(); x.strokeStyle = C.deep; x.globalAlpha = .25 + .55 * (1 - cl); x.lineWidth = A * (sh === 'angular' ? .22 : .32); x.stroke(); x.globalAlpha = 1;
-  soft(x, A * .6, A * .55, A * .5, `rgba(60,0,18,${.45 * (1 - cl * .5)})`);
+  // 1. the body in its own frame: colour, juice cells, seed and skin; the light comes later
+  const g = x.createRadialGradient(-A * .1, 0, A * .04, 0, 0, A * (sh === 'long' ? 1.4 : 1.1)); g.addColorStop(0, cut ? C.hi : C.base); g.addColorStop(cut ? .45 : .5, C.base); g.addColorStop(1, C.deep);
+  path(); x.fillStyle = g; x.fill();
+  x.save(); path(); x.clip(); x.lineCap = 'round';
+  // juice cells: tiny elongated vesicles, along the aril's length, or round the seed on a cut
+  for (let i = 0; i < (cut ? 70 : 50); i++) { const px = (r() - .5) * 2.2 * A, py = (r() - .5) * 1.8 * A, an = cut ? Math.atan2(py, px) : Math.atan2(py, px + A * 1.6) * .8;
+    x.fillStyle = r() < .55 ? `rgba(255,248,248,${.05 + cl * .08})` : rgba(C.deep, .16);
+    x.beginPath(); x.ellipse(px, py, A * (.12 + r() * .16), A * (.035 + r() * .03), an, 0, TAU); x.fill(); }
+  if (I.seed && cut) { // the sliced seed: a pale oval with its kernel
+    const sr = A * I.seedS * .8, sa = I.seed;
+    soft(x, 0, 0, sr * 1.6, `rgba(255,236,230,${.3 * sa})`);
+    x.save(); x.rotate((r() - .5) * .6); x.fillStyle = `rgba(255,248,236,${.35 + .6 * sa})`; x.beginPath(); x.ellipse(0, 0, sr, sr * .62, 0, 0, TAU); x.fill();
+    x.strokeStyle = `rgba(214,182,150,${.5 * sa})`; x.lineWidth = A * .035; x.stroke();
+    x.fillStyle = `rgba(226,196,160,${.55 * sa})`; x.beginPath(); x.ellipse(0, 0, sr * .5, sr * .14, 0, 0, TAU); x.fill(); x.restore();
+  } else if (I.seed) { // the seed seen through the flesh
+    x.save(); x.translate(A * .06, A * .02); x.scale(1, .38); const sR = A * I.seedS, sg = x.createRadialGradient(0, 0, 0, 0, 0, sR);
+    sg.addColorStop(0, `rgba(255,250,242,${.75 * I.seed})`); sg.addColorStop(.6, `rgba(255,240,230,${.42 * I.seed})`); sg.addColorStop(1, 'rgba(255,240,230,0)');
+    x.fillStyle = sg; x.beginPath(); x.arc(0, 0, sR, 0, TAU); x.fill(); x.restore();
+  } else if (cut) soft(x, 0, 0, A * .4, rgba(C.hi, .35 + cl * .3)); // seedless flesh, lighter at the heart
+  if (I.sugar) for (let k = 0; k < 5; k++) { const sx2 = (r() - .5) * A * .9, sy2 = (r() - .5) * A * .6, sr = A * (.025 + r() * .025);
+    soft(x, sx2, sy2, sr * 3.5, 'rgba(255,214,120,.35)'); x.fillStyle = '#f2b640'; x.beginPath(); x.arc(sx2, sy2, sr, 0, TAU); x.fill(); x.fillStyle = '#fff6d0'; x.beginPath(); x.arc(sx2 - sr * .3, sy2 - sr * .3, sr * .45, 0, TAU); x.fill(); }
+  path();
+  if (cut) { x.strokeStyle = rgba(C.deep, .55); x.lineWidth = A * .16; x.stroke(); x.strokeStyle = 'rgba(255,236,240,.35)'; x.lineWidth = A * .05; x.stroke(); }
+  else { x.strokeStyle = C.deep; x.globalAlpha = .25 + .55 * (1 - cl); x.lineWidth = A * (sh === 'angular' ? .22 : .3); x.stroke(); x.globalAlpha = 1; }
   x.restore();
-  // highlights: big and wet on plump arils, small and sharp on dry faceted ones
-  const hs = { round: 1, angular: .62, chunky: .78, plump: 1.3, long: 1.05 }[sh], ha = I.wet ? 1 : .75;
-  x.save(); x.translate(-A * .34, -A * .3); x.rotate(-.6); x.scale(1, .42); soft(x, 0, 0, A * .4 * hs, `rgba(255,255,255,${ha})`); x.restore();
-  x.fillStyle = `rgba(255,255,255,${.95 * ha})`; x.beginPath(); x.ellipse(-A * .36, -A * .32, A * .13 * hs, A * .06 * hs, -.6, 0, TAU); x.fill();
-  soft(x, A * .42, A * .26, A * .12, 'rgba(255,240,240,.65)');
-  return { c, size };
+  // 2. pre-rotated copies, lit from the upper left whatever way the aril points
+  const NB = 8, [L, lx] = spriteCanvas(size, size), [T, tx] = spriteCanvas(size, size), rots = [], hs = { round: 1, angular: .62, chunky: .78, plump: 1.3, long: 1.05 }[sh], wa = I.wet ? 1 : .75;
+  const put = (c2, th, ox = 0, oy = 0) => { c2.save(); c2.translate(size / 2 + ox, size / 2 + oy); c2.rotate(th); c2.drawImage(bc, -size / 2, -size / 2, size, size); c2.restore(); };
+  const crescent = (th, d, col) => { tx.setTransform(DPR, 0, 0, DPR, 0, 0); tx.globalCompositeOperation = 'source-over'; tx.clearRect(0, 0, size, size); put(tx, th);
+    tx.globalCompositeOperation = 'source-in'; tx.fillStyle = col; tx.fillRect(0, 0, size, size); tx.globalCompositeOperation = 'destination-out'; put(tx, th, d, d); tx.globalCompositeOperation = 'source-over'; return T; };
+  for (let b = 0; b < NB; b++) {
+    const th = b / NB * TAU;
+    lx.setTransform(DPR, 0, 0, DPR, 0, 0); lx.globalCompositeOperation = 'source-over'; lx.globalAlpha = 1; lx.clearRect(0, 0, size, size);
+    put(lx, th); lx.globalCompositeOperation = 'source-atop';
+    // clear flesh lets light pool on the far side; the shadow side darkens; a bright rim on the lit edge
+    lx.translate(size / 2, size / 2); soft(lx, A * .32, A * .34, A * .62, C.hi, cut ? .15 : .1 + cl * .5); lx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    lx.globalAlpha = (cut ? .25 : .4) * (1 - cl * .4); lx.drawImage(crescent(th, -A * .13, C.deep), 0, 0, size, size);
+    lx.globalAlpha = cut || sh === 'angular' ? .28 : .45; lx.drawImage(crescent(th, A * .12, '#fff4f4'), 0, 0, size, size); lx.globalAlpha = 1;
+    lx.translate(size / 2, size / 2);
+    if (cut) { // a flat, wet cut: one broad sheen and a couple of juice beads
+      lx.save(); lx.translate(-A * .2, -A * .25); lx.rotate(-.6); lx.scale(1, .55); soft(lx, 0, 0, A * .7, `rgba(255,255,255,${.28 * wa})`); lx.restore();
+      for (let k = 0; k < 2; k++) { lx.fillStyle = 'rgba(255,255,255,.85)'; lx.beginPath(); lx.arc((r() - .5) * A, (r() - .5) * A * .7, A * .045, 0, TAU); lx.fill(); }
+    } else { // a round glossy sac: a window highlight and a small caustic
+      lx.save(); lx.translate(-A * .34, -A * .3); lx.rotate(-.6); lx.scale(1, .42); soft(lx, 0, 0, A * .36 * hs, `rgba(255,255,255,${.45 * wa})`); lx.restore();
+      lx.fillStyle = `rgba(255,255,255,${.95 * wa})`; lx.beginPath(); lx.ellipse(-A * .36, -A * .32, A * .13 * hs, A * .06 * hs, -.6, 0, TAU); lx.fill();
+      soft(lx, A * .4, A * .3, A * .12, 'rgba(255,240,240,.6)');
+      lx.fillStyle = `rgba(255,255,255,${.85 * wa})`; for (const [sx2, sy2] of [[-.08, -.6], [-.62, .02]]) { lx.beginPath(); lx.arc(A * sx2, A * sy2, A * .045, 0, TAU); lx.fill(); }
+    }
+    // set it on its own shadow, which always falls down and to the right
+    const [c, y] = spriteCanvas(size, size);
+    y.shadowColor = 'rgba(50,0,12,.55)'; y.shadowBlur = A * (cut ? .2 : .4) * DPR; y.shadowOffsetX = A * (cut ? .04 : .08) * DPR; y.shadowOffsetY = A * (cut ? .08 : .16) * DPR;
+    y.drawImage(L, 0, 0, size, size); rots.push(c);
+  }
+  return { c: rots[0], size, rots };
 }
 
 function renderFace(st, R, seed) {
@@ -769,6 +800,7 @@ function renderFace(st, R, seed) {
   core(x); x.fill();
   x.shadowColor = 'transparent';
   for (const p of walls) { strip(x, p, 0, .35); x.fillStyle = 'rgba(255,248,230,.55)'; x.fill(); }
+  x.strokeStyle = 'rgba(150,100,50,.22)'; x.lineWidth = R * .003; for (const p of walls) { strip(x, p, 0, .62); x.stroke(); } // membrane fibres
   if (I.core) { const hg = x.createRadialGradient(0, 0, 0, 0, 0, r0 * 2); hg.addColorStop(0, '#fff0c0'); hg.addColorStop(.5, I.core); hg.addColorStop(1, rgba(I.core, .6)); core(x); x.fillStyle = hg; x.fill(); soft(x, 0, 0, r0 * 3.2, rgba(I.core, .45)); }
   soft(x, -r0 * .3, -r0 * .3, r0 * .9, 'rgba(255,246,226,.35)');
   if (st.fx === 'juice') { // walls half drowned in juice, glossy pools in every gap
@@ -791,6 +823,8 @@ function renderFace(st, R, seed) {
     if (arils.some(q => (q.x - px) ** 2 + (q.y - py) ** 2 < (Ar * (q.s + s) * I.pack) ** 2)) continue;
     arils.push({ x: px, y: py, rot: Math.atan2(py, px) + (r() - .5) * (I.shape === 'long' ? .5 : 1.2), k: (r() * 4) | 0, s });
   }
+  for (const a of arils) if (r() < .38) a.k = 4 + (r() * 2 | 0);
+  arils.sort((p, q) => (p.k > 3) - (q.k > 3) || q.y - p.y);
   // over the arils: a soft inner shadow at the rim, the pith edge, then the variety's wetness
   const [ov, ox] = spriteCanvas(size, size); ox.translate(size / 2, size / 2);
   ox.save(); outline(ox, Ri); ox.clip();
@@ -827,16 +861,17 @@ function eatenMark(c, st, x, y, e, rot) {
 /* a cut half: draw its face with arils; arr = live aril states, mir = -1 for the mirrored right half */
 function drawFace(c, i, cx, cy, R, sxs, arr, mir = 1) {
   const F = SPR.face[i], k = R / F.R, st = STALLS[i];
-  c.save(); c.translate(cx, cy); c.scale(sxs * mir, 1);
-  c.drawImage(F.c, -F.size / 2 * k, -F.size / 2 * k, F.size * k, F.size * k);
-  const as = SPR.aril[i];
+  c.save(); c.translate(cx, cy); c.scale(sxs, 1);
+  const lay = img => { c.save(); c.scale(mir, 1); c.drawImage(img, -F.size / 2 * k, -F.size / 2 * k, F.size * k, F.size * k); c.restore(); };
+  lay(F.c);
+  const as = SPR.aril[i], NB = as[0].rots.length;
   for (let j = 0; j < F.arils.length; j++) {
-    const a = F.arils[j], px = a.x * k, py = a.y * k;
-    if (arr && arr[j] === 1) { eatenMark(c, st, px, py, F.Ar * k * a.s, a.rot); continue; }
-    const sp = as[a.k], d = sp.size * k * a.s;
-    c.save(); c.translate(px, py); c.rotate(a.rot); c.drawImage(sp.c, -d / 2, -d / 2, d, d); c.restore();
+    const a = F.arils[j], px = a.x * k * mir, py = a.y * k, rot = mir < 0 ? Math.PI - a.rot : a.rot;
+    if (arr && arr[j] === 1) { eatenMark(c, st, px, py, F.Ar * k * a.s, rot); continue; }
+    const sp = as[a.k], d = sp.size * k * a.s, b = Math.round((rot % TAU + TAU) % TAU / TAU * NB) % NB;
+    c.drawImage(sp.rots[b], px - d / 2, py - d / 2, d, d);
   }
-  c.drawImage(F.ov, -F.size / 2 * k, -F.size / 2 * k, F.size * k, F.size * k);
+  lay(F.ov);
   if (sxs < .999) { c.fillStyle = `rgba(60,10,15,${(1 - sxs) * .45})`; c.beginPath(); c.arc(0, 0, R, 0, TAU); c.fill(); }
   c.restore();
 }
@@ -1033,7 +1068,7 @@ function buildSprites() {
   FRUIT_R = Math.max(60, Math.min(W * .34, H * .25, 240));
   SPR.fruit = STALLS.map((st, i) => renderFruit(st, FRUIT_R * st.size, 300 + i));
   SPR.face = STALLS.map((st, i) => renderFace(st, FRUIT_R * st.size, 500 + i));
-  SPR.aril = STALLS.map((st, i) => [0, 1, 2, 3].map(k => renderAril(st, SPR.face[i].Ar, 700 + i * 10 + k)));
+  SPR.aril = STALLS.map((st, i) => [0, 1, 2, 3, 4, 5].map(k => renderAril(st, SPR.face[i].Ar, 700 + i * 10 + k, k > 3))); // 0-3 whole, 4-5 sliced
   SPR.stall = STALLS.map((_, i) => renderStall(i));
   SPR.street = [0, 1].map(renderStreet); SPR.plate = [];
   GSPR.length = 0; STALLS.forEach((_, i) => GSPR.push(renderGrower(i)));
@@ -1508,7 +1543,7 @@ function eatAril(h, j, g, k) {
   const st = STALLS[CU.i], z = Math.max(.8, S), F = SPR.face[CU.i], a = F.arils[j], ax = g.x + a.x * k * g.s * g.m, ay = g.y + a.y * k;
   CU.arils[h][j] = 1; CU.eaten++;
   CU.combo = G.t - CU.lastEat < 1.2 ? CU.combo + 1 : 0; CU.lastEat = G.t;
-  P.bits.push({ x: ax, y: ay, vx: (W / 2 - ax) * .9 + rnd(-60, 60), vy: rnd(-420, -260), rot: a.rot, vr: rnd(-6, 6), s: k * a.s, life: .55, max: .55, i: CU.i, k: a.k });
+  P.bits.push({ x: ax, y: ay, vx: (W / 2 - ax) * .9 + rnd(-60, 60), vy: rnd(-420, -260), rot: a.rot, vr: rnd(-6, 6), s: k * a.s, life: .55, max: .55, i: CU.i, k: a.k % 4 });
   drops(ax, ay, 9, 520, -Math.PI / 2, Math.PI * 1.8, .7);
   glint(ax, ay, 1.2);
   if (st.fx === 'rose' && Math.random() < .5) flake('petal', ax, ay, rnd(-140, 140), rnd(-420, -220), rnd(6, 10) * z, 3);
