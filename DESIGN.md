@@ -10,9 +10,9 @@ colors:
   ruby-deep: "#7a1426"
   ruby-hover: "#c22743"
   apricot-page: "#e9a877"
-  sky-top: "#d98d6e"
-  sky-mid: "#eeb07f"
-  sky-horizon: "#f8e0ad"
+  sky-top: "#c97566"
+  sky-mid: "#e3946f"
+  sky-horizon: "#fbe6b8"
   hill-mauve: "#c7a3a8"
   road-ochre: "#d6a472"
   road-shadow: "#b97f55"
@@ -154,12 +154,12 @@ A sunset palette of apricot, ochre and mauve, with ruby fruit as the only satura
 - **Apricot Page** (#e9a877): `html` background and `theme-color`, so the browser chrome matches the sky.
 
 ### The painted world
-- Sky gradient top to horizon: #d98d6e → #eeb07f → #f6cf98 → #f8e0ad, with a cream sun disc and additive god rays.
+- Sky gradient top to horizon: #c97566 → #e3946f → #f2bd86 → #f8d9a4 → #fbe6b8, with a cream sun disc, additive god rays, five painted cloud banks (rose bodies, gold flat undersides, lit from the left) and a few drifting birds.
 - Hills: far ridge #c7a3a8 → #e3c0a6 with faint snow; near ridge #b98a82 → #d9ab8a.
-- Road: #e2b98c → #d6a472 → #b97f55, brushed with ochre strokes and pebbles.
+- Road: #e6bd8a → #d59f6b → #b77a4f → #9a6441 (darker toward the viewer), with wheel ruts along the street and a scrolling ground tile of fallen leaves, pebbles, straw, lost arils and curls of peel.
 - Wood: #a77049 → #6b4029 gradients, dark wood #5a3420. Pith and membranes #f1dcae. Bottles #3a1a12.
 - Juice drops cycle #c0102f, #d81e44, #a80c28, #e2405e; screen splats are `rgba(140,8,40,.62)` with a rose inner layer and a white highlight.
-- Each variety has its own skin ramp (`hi / mid / base / deep`) and aril ramp (`hi / base / deep`) in `STALLS`; all stay in the ruby family with an ochre blush.
+- Each variety has its own skin ramp (`hi / mid / base / deep`), optional `blush`, and aril ramp (`hi / base / deep`) in `STALLS`. They are deliberately far apart so a fruit is recognisable from its colour alone: coral rose (Gülöyşə), near-black wine (Şah nar), ochre with a brick blush (Bala Mürsəl), lacquered scarlet (Qırmızı qabıq), ivory with a pink blush (Şirin nar). Juice, drops and splats take the variety's aril ramp.
 
 ### Named Rules
 **The Warm Shadow Rule.** Every shadow, overlay and dim is a brown-red tint (`rgba(58,31,23,a)`, `rgba(42,16,10,a)`, `rgba(30,8,5,a)`). Never grey, never black.
@@ -194,19 +194,19 @@ Full-bleed canvas, `position: fixed; inset: 0`, with the HUD as a second fixed l
 - **Desktop (16:9):** horizon high, two to three stalls visible under the banner, a pomegranate tower at each end of the street.
 - **Phone (portrait, `H > 1.15W`):** the ground line sits at 77% of the height; one stall fills the width under the banner.
 - **Parallax:** hills 0.1, trees 0.32, banner 0.62, stalls 1. The camera snaps to a stall after each drag, flick or wheel.
-- **Sheets:** `min(94vw, 460px)` (vote: `min(96vw, 720px)`), 20px padding, rows of buttons with 10px gaps. The vote grid is five columns, three under 560px with the last two centred.
+- **Sheets:** `min(94vw, 460px)` (vote: `min(96vw, 720px)`), 20px padding, rows of buttons with 10px gaps. The vote grid is five columns; under 560px it is a six-column grid where every card spans two, so the last two sit centred at full width (columns 2–3 and 4–5).
 - **Close-up:** the fruit centres at 46% of the height (30–34% during the taste so the sheet fits beneath); the grower moves into a cream-rimmed medallion top-left (radius 50px, 34px under 600px) with the bubble beside it.
 
 ## Elevation & Depth
 
-Depth is painted, not stacked. The world uses a single light source (sun upper left) with soft brown-red cast shadows to the right and below: blurred ground shadows under stalls, ellipse shadows under fruit, `shadowBlur` on awnings, signs and table runners. During a close-up the fair behind is blurred (3px at quarter resolution) and dimmed with `rgba(42,16,10,.5)` plus a warm glow behind the fruit.
+Depth is painted, not stacked. The world uses a single light source (sun upper left) with soft brown-red cast shadows to the right and below: blurred ground shadows under stalls, ellipse shadows under fruit, `shadowBlur` on awnings, signs and table runners. During a close-up the fair behind is blurred (5px at quarter resolution) and sunk into a radial warm dark (`rgba(58,22,14,.28)` at the fruit to `rgba(26,8,6,.78)` at the edges), with 26 drifting fairy-light bokeh discs, a warm glow behind the fruit and a light pool under it.
 
 The HUD has two shadow levels, both warm:
 - **Float** (`0 10px 30px -8px rgba(58,31,23,.45), 0 2px 6px rgba(58,31,23,.25)`, `--shadow`): pills, round buttons, bubble.
 - **Sheet** (`0 30px 60px -20px rgba(58,31,23,.6), 0 3px 10px rgba(58,31,23,.3)`): bottom sheets.
 - **Primary lift** (`0 6px 14px -4px rgba(122,20,38,.6)`): ruby buttons only.
 
-Over the whole frame, in order: warm radial vignette (`rgba(60,20,10,.42)` at the edges, plus a left-to-right sun wash), then juice splats, then flash, then a 220px noise tile in `overlay` blend at 18%.
+After the world and before the vignette, a soft-light grade (gold from the sun side to mauve in the far corner) widens the value range. Over the whole frame, in order: warm radial vignette (`rgba(60,20,10,.42)` at the edges, plus a left-to-right sun wash), then juice splats, then flash, then a 220px noise tile in `overlay` blend at 18%.
 
 ## Shapes
 
@@ -237,26 +237,40 @@ Cream, 18px radius, Nunito 800 15px, max 240px, a rotated-square tail toward the
 Paper background, 22px radius, slide up from below the fold on the spring curve (0.6s) and leave on `--out` (0.45s). The verdict sheet holds the sweet–sour meter: a 14px gradient track (#e7b347 → #e59a5a → #d4604f → #a5a43a) with a centre tick and a pomegranate needle driven by an underdamped spring that ticks as it crosses each tenth.
 
 ### Signature: the stall
-Built once per layout into two cached sprites (back and front) so the grower sits between them: kilim backdrop with diamond bands, two wooden posts, a scalloped awning in the stall's stripe colour over cream, a wooden sign (Calistoga variety name in Banner Red, grower name in Nunito), a table with a kilim runner and zigzag fringe, two crates with 5-4-3 fruit pyramids, two narşərab bottles, a cream plate with an indigo ring for the featured fruit, a wicker basket on the ground. All randomness is seeded (`mulberry`), so the stall is identical on every load.
+Built once per layout into two cached sprites (back and front) so the grower sits between them: a woven kilim backdrop (rows of stepped göl medallions, hooked bands, side borders, weft texture, the awning's shade across the top), two bulbs on cords that throw warm pools on it, posts with a sun rim and rope lashing, two wooden posts, a scalloped awning in the stall's stripe colour over cream with fabric folds, a hem and a tassel under every scallop, a wooden sign (Calistoga variety name in Banner Red, grower name in Nunito), a table with a kilim runner and zigzag fringe, two crates with 5-4-3 fruit pyramids, two narşərab bottles, a copper bowl of loose arils, leaves tucked into the pyramids, a cream plate with an indigo ring for the featured fruit, a wicker basket on the ground with a cut half leaning on it, and a long blurred shadow falling toward the viewer. The table front is shaded because it faces away from the low sun. Live on top: two strings of fruit hung by the stem that sway, and bulb glows that brighten at dusk. String lights run along the bunting and glow brighter at dusk. All randomness is seeded (`mulberry`), so the stall is identical on every load.
 
 ### Signature: the fruit
-Sprites are rendered per variety at a reference radius: a radial skin gradient from the upper-left highlight, ochre blush blobs, deep-tone shading, pores, a back-light rim, a sheen ellipse and one hard white specular dot, then the crown. The cut face is cream pith with seven to nine curved membranes and up to 150 packed arils that avoid the membranes and the core. Arils are translucent ruby with a hard specular glint.
+No two varieties share a silhouette, skin or crown; `form` in `STALLS` sets width and height, lobing, lumps (`knob`), six soft corners (`facet`), crown size, tube length, sepal count and flare, dry sepals, gloss and a texture recipe:
+
+| Variety | Body | Skin (`tex`) | Crown |
+|---|---|---|---|
+| Gülöyşə | round, a little squat | `rose`: cream-gold shoulder, rose streaks from crown to base, satin | short and neat |
+| Şah nar | tall with six angular shoulders | `bloom`: dark wine, long streaks, lit ridges, dusty matte bloom | tall tube, eight flared sepals like a crown |
+| Bala Mürsəl | lumpy, uneven | `russet`: ochre with one streaky brick blush, corky russet patches with fine cracks, leathery | dry brown sepals |
+| Qırmızı qabıq | a perfect sphere | `lacquer`: clean scarlet, a crisp four-pane window reflection, a red rim reflection, dew beads of juice | small, five sepals |
+| Şirin nar | big and wide | `velvet`: ivory skin, a soft pink blush, golden freckles, a broad sheen and a peach-fuzz rim | standard |
+
+On top of the recipe, sprites are rendered per variety at a reference radius: a radial skin gradient from the upper-left highlight, ochre blush blobs, hundreds of small tone shifts for a leathery skin, fine scratches, one weathered scuff, pale lenticels, a multiplied core shadow, warm bounce light from below, a sun rim on the upper-left edge, a sheen, a faint window reflection and a hard white specular dot. The crown is a flared calyx tube with a dark throat of stamens between back and front sepals. The cut face has a bevelled skin edge, a spongy cream pith ring with juice beads, six to eight wobbly pith walls from an irregular core plus a few branches, and up to 230 tightly packed arils placed with a mask so they never sit on a wall; a wet sheen lies over the top. Arils are translucent ruby with light pooling on the far side, a faint seed inside, a glassy dark rim and a crisp window highlight.
 
 ### Signature: the grower
 Drawn live in vector at design scale: coat, hands on the table, a head that breathes and sways, one of five looks (white kalağayı, papaq, flat cap, headscarf, braid). Moods (idle, happy, proud, laugh, cheer) change eyes, brows and mouth; each mood change kicks a bob spring.
+
+The still parts are painted once per layout into two sprites (`renderGrower`): the coat with brushed texture, a light-to-shadow gradient, fold strokes, a sun rim on the left and a patterned collar per look (kalağayı ends with buta, a silk scarf, a shirt with lapels and buttons, an embroidered blouse); the head with a shaped jaw, warm form shadow, blush, nose shading, age lines for the elders, ears, earrings, and textured headwear (buta-printed silk, herringbone cap with a brim shadow, astrakhan curls on the papaq, hair strands on the braid). Eyes with catchlights, hair-stroke brows, lips, teeth when laughing and a combed moustache stay live. In the fair each grower casts a soft shadow down-right onto the kilim.
 
 ## Motion, juice and sound
 
 These are the system's rules, all in the shipped code.
 
 - **Springs:** a semi-implicit spring (`k`, `d`) sub-stepped at 4ms drives the camera (90/19), fruit position (120/18), squash and stretch (420/11), crack gap (320/15), half flip (170/12), half separation (140/11), grower bob (220/10), needle (90/6) and the sour pucker (260/9). CSS uses `--spring: cubic-bezier(.34,1.56,.64,1)` for arrivals and `--out: cubic-bezier(.16,1,.3,1)` for exits.
-- **Squeeze:** hold to build pressure (×1.5/s); the fruit squashes to 1.27 × 0.77 and jitters above 80%; creaks speed up with pressure; release springs it back with a squelch. The juicy variety leaks drops and squirts above 55%.
+- **Squeeze:** hold to build pressure (×1.5/s); the fruit squashes up to 1.27 × 0.77, less the thicker the skin (Bala Mürsəl barely gives, Qırmızı qabıq squashes most), and jitters above 80%; creaks speed up with pressure; release springs it back with a squelch. The juicy variety leaks drops and squirts above 55%.
 - **Crack (the money shot):** dragging opens a seeded jagged seam whose gap and creak rate follow the pull; a thick skin needs a longer pull. At full pull: hitstop 0.09s (time runs at 4%), screen shake (trauma 0.75, squared, up to 22px and 0.025rad), a warm flash at 0.55, a layered crack sound, vibration `[40,30,80]`, 70+ juice drops and two or more screen splats, then the halves flip open.
+- **Each variety's own effect:** the crack, every bite and the taste carry one signature: Gülöyşə throws rose petals that flutter down (a petal shower on taste); Şah nar fires lime zigzag "zings" (with the sour pucker on taste); Bala Mürsəl knocks off thick chunks of rind with full shake, and warm motes rise on taste; Qırmızı qabıq bursts into a juice storm, squirts on every bite and rains juice on taste; Şirin nar sprays twinkling gold sugar crystals and a sugar rain on taste. Each also has its own taste chord (maj7, diminished, a low sus4, an open major with a high third, major with a high 12th) and bite pitch.
 - **Eat:** each aril flies toward the viewer and grows as it fades, sprays nine drops, flashes a glint, adds a little trauma (+0.08) and pops at a pitch that climbs a semitone-ish step (×1.06) per combo hit inside 1.2s. About one in three bites splats the screen.
 - **Taste:** the needle swings on a loose spring. Sweet plays a major plucked chord and sprinkles glints; sour plays a diminished chord, a falling vibrato "pucker", a sour green flash and squeezes the whole frame (1 − 0.07, 1 + 0.05).
 - **Splats** are placed away from the fruit and the medallion, grow in 0.09s, drip, live 4.5s (cut to 1.3s on leaving), max 14.
 - **Sound:** everything is synthesised with Web Audio through one compressor: tick (UI), swoosh (stroll), creak, squelch, splash, crack, thunk (failed pull), pop, bubble pluck, chords, needle tick, firework whoosh and boom, fanfare. Ambience is a three-band crowd murmur and a slow Karplus-Strong tune in a Shur-like mode with delay. Mute persists in `localStorage`.
 - **Haptics:** `navigator.vibrate` on open (8), press (10), squelch (15), crack, bite (8), taste and fireworks.
+- **Finale (the last frame of the loop):** after a pick, dusk falls over 2.6s, but only on the backdrop: sky, hills, banner and orchards take the cool violet multiply, the road takes a warm brick one, and the stalls only a light warm one. Warm `lighter` pools from the bulbs then light each kilim, table and the road in front, and the string lights glow, so the stalls become the brightest thing on screen as the sky darkens. Fireworks are ruby, rose and gold, with a big rose bloom, a red flicker on the street and a shower of the winning variety's arils. The share sheet waits 3.2s (4.8s on phones) so the winner cheers through the first bursts.
 - **Reduced motion:** no hitstop, shake, flash, pucker or drifting motes; CSS animations collapse and transitions shorten to 0.12s. Sound and haptics remain.
 
 ## Do's and Don'ts
