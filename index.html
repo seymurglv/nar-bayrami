@@ -117,7 +117,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--cream);outline-offs
     <div id="verbs" hidden>
       <span data-v="squeeze"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5l2.5 2.5L10 3"/></svg>Squeeze</span>
       <span data-v="crack"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5l2.5 2.5L10 3"/></svg>Crack</span>
-      <span data-v="eat"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5l2.5 2.5L10 3"/></svg>Eat</span>
+      <span data-v="spoon"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5l2.5 2.5L10 3"/></svg>Spoon</span>
       <span data-v="taste"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5l2.5 2.5L10 3"/></svg>Taste</span>
     </div>
     <div id="hintText">Drag to stroll the fair · tap a pomegranate</div>
@@ -179,35 +179,35 @@ const STALLS = [
     skinC: { hi: '#ffdcc2', mid: '#f47e78', base: '#da4c56', deep: '#8c2232' }, arilC: { hi: '#ffc4d2', base: '#ee4a76', deep: '#9c1e48' },
     form: { w: 1.05, h: .95, lobe: .03, crown: .9, sepals: 6, gloss: 1, tex: 'rose' }, fx: 'rose', chord: [0, 4, 7, 11], pitch: 1.05,
     inner: { ar: .084, shape: 'round', pack: .56, cap: 240, chambers: [6, 6], branch: 2, wallW: .75, wallC: '#f2dcb4', ring: ['#f4cdb8', '#fbe3d4', '#e9a690'], bed: null, seed: .5, seedS: .5, clear: .6, wet: 1, bite: 'pop', mark: 'stain' },
-    coat: '#5a6b3c', greet: 'Buyurun, bala! Taste my Gülöyşə.', after: 'Nuş olsun! My jam is made from these.',
+    coat: '#5a6b3c', greet: 'Buyurun, bala! Taste my Gülöyşə.', fast: 'Like my mother taught me!', full: 'Look at that bowl! Maşallah!', after: 'Nuş olsun! My jam is made from these.',
     fact: 'Thin skin, very juicy, sweet-sour. Goychay’s best seller, and the one nardança jam is made from.' },
   { variety: 'Şah nar', grower: 'Tofiq dayı', look: 'papaq', awning: ['#34466e', '#f3e2c4'], kilim: ['#7a1a24', '#d9a441', '#f0e0c0'],
     taste: .9, skin: 1, juicy: 1, size: 1, rind: .065,
     skinC: { hi: '#c9707a', mid: '#7e1428', base: '#5e0c1e', deep: '#2a040c' }, arilC: { hi: '#d8566a', base: '#5c0616', deep: '#220106' },
     form: { w: .94, h: 1.07, lobe: .015, facet: .055, crown: 1.45, tube: 1.35, sepals: 8, flare: 1.25, gloss: .4, tex: 'bloom' }, fx: 'shah', chord: [0, 3, 6, 10], pitch: .9,
     inner: { ar: .056, shape: 'angular', pack: .52, cap: 620, chambers: [8, 9], branch: 7, wallW: 1.9, wallC: '#ecc76c', ring: ['#8c3444', '#b05a66', '#4e0e1c'], bed: ['#24020a', '#12010a'], seed: 0, seedS: 0, clear: .12, wet: 0, bite: 'crackle', mark: 'pit' },
-    coat: '#3b2f2a', greet: 'Buyurun! The Shah is sour. Are you brave?', after: 'Ha! Look at your face. That’s the Shah!',
+    coat: '#3b2f2a', greet: 'Buyurun! The Shah is sour. Are you brave?', fast: 'Ha! Strong hands, like a Shah!', full: 'Full! Now, are you brave enough?', after: 'Ha! Look at your face. That’s the Shah!',
     fact: 'Sour, with nearly 3% acid. The sharpest pomegranate on this street.' },
   { variety: 'Bala Mürsəl', grower: 'Əli dayı', look: 'cap', awning: ['#66804a', '#f4e6c8'], kilim: ['#a63a2a', '#2e4a5a', '#e9c879'],
     taste: .36, skin: 1.7, juicy: .9, size: .98, rind: .115,
     skinC: { hi: '#fdf0c0', mid: '#ecc874', base: '#cc9a4c', deep: '#74481e' }, blush: '#cc2e36', arilC: { hi: '#ffe2d6', base: '#f6927e', deep: '#c2544e' },
     form: { w: 1.03, h: .99, lobe: .02, knob: .06, crown: 1.1, sepals: 6, dry: true, gloss: .3, tex: 'russet' }, fx: 'thick', chord: [0, 5, 7, 12], pitch: .75,
     inner: { ar: .098, shape: 'chunky', pack: .68, cap: 150, chambers: [5, 5], branch: 1, wallW: 1.25, wallC: '#f6e8cc', ring: ['#f3e8d0', '#fffaf0', '#e8d8b6'], bed: ['#f0d6a6', '#d4a874'], seed: .85, seedS: .36, clear: .45, wet: 0, bite: 'thup', mark: 'dent' },
-    coat: '#3f4b68', greet: 'Buyurun! Thick skin, gentle heart.', after: 'Gentle, yes? Hardly sour at all.',
+    coat: '#3f4b68', greet: 'Buyurun! Thick skin, gentle heart.', fast: 'Harder! That skin is thick!', full: 'A heavy bowl. Afərin, bala!', after: 'Gentle, yes? Hardly sour at all.',
     fact: 'Thick skin and low acidity, so it tastes mild. It ripens early, in October.' },
   { variety: 'Qırmızı qabıq', grower: 'Səbinə xala', look: 'scarf', awning: ['#9e2433', '#f6e3c6'], kilim: ['#2f5a4e', '#e4b04e', '#9e2433'],
     taste: .55, skin: .9, juicy: 2.2, size: .94, rind: .045,
     skinC: { hi: '#ffb49a', mid: '#f2362c', base: '#c8141a', deep: '#5e060c' }, arilC: { hi: '#ff9c9c', base: '#e8162a', deep: '#760612' },
     form: { w: 1, h: 1, lobe: .008, crown: .78, sepals: 5, gloss: 1.8, tex: 'lacquer' }, fx: 'juice', chord: [0, 4, 7, 12, 16], pitch: 1.15,
     inner: { ar: .108, shape: 'plump', pack: .64, cap: 170, chambers: [6, 6], branch: 2, wallW: .6, wallC: '#f0d4b0', ring: ['#f0caa8', '#f8e2c8', '#e4a882'], bed: ['#d01a28', '#7a0612'], seed: .35, seedS: .45, clear: .85, wet: 2, bite: 'squelch', mark: 'pool' },
-    coat: '#7b3b52', greet: 'Buyurun! Mind your shirt, it’s juicy.', after: 'Told you! Juiciest on the street. Nuş olsun!',
+    coat: '#7b3b52', greet: 'Buyurun! Mind your shirt, it’s juicy.', fast: 'Careful, you’ll paint the street red!', full: 'A sea of juice! Nuş olsun!', after: 'Told you! Juiciest on the street. Nuş olsun!',
     fact: '“Red peel”. A thin rind and the highest juice yield of the lot, about 61%.' },
   { variety: 'Şirin nar', grower: 'Leyla', look: 'braid', awning: ['#d0902a', '#fbeed2'], kilim: ['#3d4f7a', '#c8455a', '#f2dfb5'],
     taste: .12, skin: 1, juicy: 1.1, size: 1.16, rind: .06,
     skinC: { hi: '#fffbee', mid: '#ffe8c4', base: '#f9c99c', deep: '#c47656' }, blush: '#f25a74', arilC: { hi: '#ffe8ec', base: '#f8a6b6', deep: '#c45c76' },
     form: { w: 1.1, h: .92, lobe: .025, crown: 1, sepals: 6, gloss: .6, tex: 'velvet' }, fx: 'sweet', chord: [0, 4, 7, 12, 19], pitch: .95,
     inner: { ar: .1, shape: 'long', pack: .64, cap: 160, chambers: [6, 6], branch: 2, wallW: .8, wallC: '#f6e6c8', ring: ['#f8eedc', '#fffbf2', '#eedcc0'], bed: ['#f0c4c0', '#c4848e'], core: '#f0c776', seed: 0, seedS: 0, clear: .95, wet: .6, sugar: true, bite: 'plink', mark: 'honey' },
-    coat: '#2f5a4e', greet: 'Buyurun! The sweet one is here.', after: 'Şirin, just like the name says!',
+    coat: '#2f5a4e', greet: 'Buyurun! The sweet one is here.', fast: 'Faster, like rain on the roof!', full: 'Sweet as honey, the whole bowl!', after: 'Şirin, just like the name says!',
     fact: 'Şirin means sweet. A big fruit, and the sweetest one here.' },
 ];
 
@@ -216,6 +216,7 @@ const G = {
   mode: 'fair', t: 0, dusk: 0, hitstop: 0, trauma: 0, flash: 0, flashC: '255,236,200',
   tasted: [false, false, false, false, false], plate: [], winner: -1, focus: 0,
   pucker: new Spring(0, 260, 9), greeted: -1, idle: 0,
+  bowl: [], slow: 0, zoomV: 0, ft: 1 / 60, slowAcc: 0, lowQ: false, spooned: false, forceSurprise: null,
 };
 const cam = { x: new Spring(0, 90, 19), drag: null, vel: 0 };
 let W = 0, H = 0, DPR = 1, S = 1, SP = 1, baseY = 0, horizonY = 0;
@@ -297,13 +298,27 @@ const A = {
     for (let i = 0; i < 6; i++) this.tone(rnd(1300, 2400), rnd(500, 900), .035, .07, 'sine', .08 + i * rnd(.03, .09));
   },
   thunk() { this.tone(180, 90, .12, .2); this.grain(500, 2, .05, .1); },
-  pop(combo, pitch = 1, kind = 'pop') {
-    const f = 520 * pitch * Math.pow(1.06, Math.min(combo, 14)) * rnd(.96, 1.04);
-    if (kind === 'crackle') { for (let i = 0; i < 4; i++) this.grain(rnd(4200, 7200), 4, .01, .17 - i * .03, 'bandpass', i * rnd(.01, .022)); this.tone(f * 2.4, f * 1.6, .025, .08, 'triangle'); return; }
-    if (kind === 'thup') { this.tone(f * .5, f * .26, .11, .34); this.grain(700, 1.2, .06, .12, 'lowpass'); return; }
-    if (kind === 'squelch') { this.sweep(1300, 260, 2.5, .13, .18); this.tone(f * .9, f * .4, .1, .2); this.sweep(2600, 5200, 5, .07, .08, .06); return; }
-    if (kind === 'plink') { this.tone(f * 2, f * 1.97, .2, .2, 'triangle'); this.tone(f * 4, f * 4.02, .08, .05, 'sine', .02); for (let i = 0; i < 3; i++) this.tone(rnd(3800, 6200), rnd(3800, 6200), .03, .035, 'sine', .05 + i * rnd(.03, .06)); return; }
-    this.tone(f * 1.6, f * .7, .08, .26); this.grain(3800, 2.5, .03, .14); this.grain(1500, 3, .05, .07, 'bandpass', .015);
+  /* the spoon, close to the ear: wood on rind, arils rustling loose, landing on copper or on the heap */
+  knock(p = 1, thick = 1) { const f = 170 * p / thick; this.tone(f * 1.5, f * .7, .07, .3); this.grain(900 * p / thick, 2.4, .045, .24); this.grain(2800 * p, 6, .012, .09); },
+  rustle(n = 4, hi = 1) { for (let k = 0; k < n; k++) this.grain(rnd(2400, 5200) * hi, 3.5, .01 + rnd(.012), rnd(.03, .06), 'bandpass', .015 + k * rnd(.01, .028)); },
+  hiss(d = .3) { this.sweep(7800, 4200, .9, d, .09, .02); },
+  land(kind, copper, big = 1) {
+    if (copper && kind !== 'sand') { const f = rnd(2200, 3300) / Math.sqrt(big); this.tone(f, f * .996, .22, .045 * big); this.tone(f * 2.71, f * 2.7, .08, .018); }
+    if (kind === 'sand') this.grain(rnd(5200, 8200), 2, .008, .03);
+    else if (kind === 'rain') this.grain(rnd(2600, 4600), 4, .01, .05);
+    else if (kind === 'chunk') { this.tone(120 / big, 55 / big, .14, .2 * Math.min(big, 1.8)); this.grain(420, 1, .07, .1 * big, 'lowpass'); }
+    else if (kind === 'bounce') { this.tone(rnd(520, 760), 200, .07, .12); this.grain(1700, 1.6, .05, .07); }
+    else this.tone(rnd(3400, 5200), rnd(3400, 5200), .05, .03, 'triangle');
+  },
+  scrape() { this.sweep(1500, 520, 1.8, .3, .1); this.rustle(7, .8); },
+  crunch(kind) { // the spoonful: a close, juicy crunch in each variety's voice
+    for (let k = 0; k < 11; k++) this.grain(rnd(1700, 6800), 2.6, .018 + rnd(.02), .24 - k * .016, 'bandpass', k * rnd(.012, .028));
+    this.tone(150, 55, .18, .32); this.sweep(1500, 280, 2.2, .24, .18, .02);
+    if (kind === 'crackle') for (let k = 0; k < 8; k++) this.grain(rnd(5000, 8000), 4, .008, .12, 'bandpass', .02 + k * .02);
+    if (kind === 'squelch') { this.sweep(1300, 220, 2.5, .26, .26); this.splash(1); }
+    if (kind === 'thup') this.tone(95, 42, .24, .38);
+    if (kind === 'plink') for (let k = 0; k < 4; k++) this.tone(rnd(3600, 6400), rnd(3600, 6400), .06, .05, 'sine', .04 + k * .05);
+    if (kind === 'pop') for (let k = 0; k < 3; k++) this.tone(rnd(700, 1000), 300, .06, .14, 'sine', k * .05);
   },
   bubble() { this.pluck(880, .1, 0, .5); this.pluck(1320, .06, .05, .5); },
   chord(sour, iv = sour ? [0, 3, 6, 10] : [0, 4, 7, 12], base = 293.66) {
@@ -369,6 +384,29 @@ function brush(c, r, x, y, w, h, cols, n, len, ang, lw, a) {
     c.beginPath(); c.moveTo(px, py); c.quadraticCurveTo(px + Math.cos(an) * l * .5 + (r() - .5) * lw, py + Math.sin(an) * l * .5 + (r() - .5) * lw, px + Math.cos(an) * l, py + Math.sin(an) * l); c.stroke();
   }
   c.globalAlpha = 1;
+}
+function renderTable(w, h) { // a walnut tabletop at a low angle: far edge at y = 0, planks and grain widen toward the viewer
+  const [c, x] = layer(w, h), r = mulberry(77), u = Math.max(S, .6);
+  const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#94603a'); g.addColorStop(.3, '#6e3c20'); g.addColorStop(1, '#2c1207'); x.fillStyle = g; x.fillRect(0, 0, w, h);
+  x.lineCap = 'round';
+  for (let i = 0; i < 700; i++) { // grain: long wavy strokes along the planks, finer and fainter far away
+    const t = r() ** 1.25, y0 = h * t, len = w * (.12 + r() * .45), x0 = r() * (w + len) - len, amp = (1 + 5 * t) * u, ph = r() * TAU, dark = r() < .6;
+    x.strokeStyle = dark ? `rgba(36,14,5,${.07 + .14 * t})` : `rgba(255,214,160,${.03 + .07 * t})`; x.lineWidth = (.4 + 2.2 * t * r()) * u;
+    x.beginPath(); for (let k = 0; k <= 14; k++) { const px = x0 + len * k / 14, py = y0 + Math.sin(k * .6 + ph) * amp * .35; k ? x.lineTo(px, py) : x.moveTo(px, py); } x.stroke();
+  }
+  for (let i = 0; i < 4; i++) { // a few knots, squashed by the angle
+    const t = .2 + r() * .75, kx = r() * w, ky = h * t, kr = (10 + r() * 16) * u * (t + .3);
+    x.save(); x.translate(kx, ky); x.scale(1, .32); soft(x, 0, 0, kr * 1.6, 'rgba(36,12,4,.28)');
+    for (let q = 1; q <= 3; q++) { x.strokeStyle = `rgba(36,12,4,${.3 - q * .06})`; x.lineWidth = (.8 + t) * u; x.beginPath(); x.ellipse(0, 0, kr * q * .42, kr * q * .42, 0, 0, TAU); x.stroke(); }
+    x.restore();
+  }
+  for (const t of [.03, .08, .15, .245, .37, .53, .72, .95]) { // plank seams, each with a lit lip
+    const y = t * h, sw = (.8 + 2.6 * t) * u; x.fillStyle = `rgba(28,9,3,${.32 + .3 * t})`; x.fillRect(0, y, w, sw); x.fillStyle = `rgba(255,222,176,${.05 + .08 * t})`; x.fillRect(0, y + sw, w, sw * .6);
+  }
+  const sd = x.createLinearGradient(0, 0, w, 0); sd.addColorStop(0, 'rgba(26,8,4,.4)'); sd.addColorStop(.3, 'rgba(26,8,4,0)'); sd.addColorStop(.7, 'rgba(26,8,4,0)'); sd.addColorStop(1, 'rgba(26,8,4,.45)'); x.fillStyle = sd; x.fillRect(0, 0, w, h);
+  x.globalCompositeOperation = 'destination-in'; // the far edge falls out of focus into the fair
+  const fe = x.createLinearGradient(0, 0, 0, h * .1); fe.addColorStop(0, 'rgba(0,0,0,0)'); fe.addColorStop(1, '#000'); x.fillStyle = fe; x.fillRect(0, 0, w, h);
+  return c;
 }
 function layer(w, h) { const c = mkCanvas(w * DPR, h * DPR), x = c.getContext('2d'); x.setTransform(DPR, 0, 0, DPR, 0, 0); return [c, x]; }
 
@@ -521,6 +559,7 @@ function buildOverlays() {
   x.fillStyle = w; x.fillRect(0, 0, W, H);
   L.vig = c;
   { const [gc, gx] = layer(W, H), gg2 = gx.createLinearGradient(0, 0, W * .7, H); gg2.addColorStop(0, 'rgba(255,214,150,.6)'); gg2.addColorStop(.5, 'rgba(200,140,110,.2)'); gg2.addColorStop(1, 'rgba(110,52,70,.6)'); gx.fillStyle = gg2; gx.fillRect(0, 0, W, H); L.grade = gc; }
+  L.table = renderTable(W, H);
   const sprite = (s, stops) => { const b = mkCanvas(s, s), bx = b.getContext('2d'), g = bx.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2); stops.forEach(([o, col]) => g.addColorStop(o, col)); bx.fillStyle = g; bx.fillRect(0, 0, s, s); return b; };
   L.bokeh = ['255,196,120', '255,138,118', '255,232,190'].map(col => sprite(128, [[0, `rgba(${col},.5)`], [.8, `rgba(${col},.62)`], [.92, `rgba(${col},.9)`], [1, `rgba(${col},0)`]]));
   L.glow = sprite(96, [[0, 'rgba(255,244,214,1)'], [.16, 'rgba(255,214,150,.75)'], [.45, 'rgba(255,170,90,.2)'], [1, 'rgba(255,150,80,0)']]);
@@ -546,7 +585,7 @@ function drawBackdrop(c) {
   if (G.dusk > 0) { c.save(); c.globalCompositeOperation = 'multiply'; c.fillStyle = `rgba(150,110,170,${.5 * easeInOut(G.dusk)})`; c.fillRect(-50, -50, W + 100, H + 100); c.restore(); } // dusk falls on the backdrop only
 }
 /* ---------- sprites: fruit, cut face, arils, stalls ---------- */
-const SPR = { fruit: [], face: [], aril: [], stall: [], thumbs: [] };
+const SPR = { fruit: [], face: [], aril: [], stall: [], thumbs: [], cup: [] };
 let FRUIT_R = 100; // reference radius sprites are drawn at
 function spriteCanvas(w, h) { const c = mkCanvas(w * DPR, h * DPR), x = c.getContext('2d'); x.scale(DPR, DPR); return [c, x]; }
 function bodyPts(R, r, f = {}) {
@@ -848,26 +887,45 @@ function renderFace(st, R, seed) {
   return { c, ov, size, R, Ar, arils };
 }
 
-/* what an eaten aril leaves behind, per variety */
-function eatenMark(c, st, x, y, e, rot) {
-  const m = st.inner.mark, E = (col, rx, ry, ox = 0, oy = 0, ro = rot) => { c.fillStyle = col; c.beginPath(); c.ellipse(x + ox, y + oy, rx, ry, ro, 0, TAU); c.fill(); };
-  if (m === 'stain') { E('rgba(246,222,202,.92)', e * .8, e * .62); E(rgba(st.arilC.base, .5), e * .5, e * .36, e * .1, e * .08); E('rgba(255,250,242,.6)', e * .28, e * .1, -e * .24, -e * .24, -.6); }
-  else if (m === 'pit') { E('rgba(236,140,150,.5)', e * 1.02, e * .88, 0, e * .1); E('rgba(6,0,2,.95)', e * .94, e * .8); }
-  else if (m === 'dent') { E('#ecd6ac', e * .84, e * .66); E('rgba(168,118,64,.6)', e * .3, e * .15, e * .08, e * .06); E('rgba(255,252,238,.75)', e * .24, e * .07, e * .02, -e * .04); }
-  else if (m === 'pool') { E(st.arilC.deep, e * .82, e * .66); E(st.arilC.base, e * .66, e * .5, -e * .04, -e * .04); E('rgba(255,238,238,.9)', e * .26, e * .09, -e * .24, -e * .22, -.6); }
-  else { E('rgba(214,150,80,.95)', e * .8, e * .64); E('rgba(250,212,132,.95)', e * .58, e * .44, -e * .05, -e * .05); E('rgba(255,250,226,.85)', e * .22, e * .08, -e * .22, -e * .2, -.6); }
+/* an emptied socket: a small concave cup in the membrane, lit from the upper left, with what the variety leaves behind */
+const CUP = { stain: [.3, 0, .5], pit: [.5, 0, .15], dent: [.18, 0, 0], pool: [.3, .35, .9], honey: [.36, 0, .7] }; // juice wash, share of cups with juice left in the bottom, wet gloss
+function cupSprite(i, pool) {
+  const st = STALLS[i], I = st.inner, e = SPR.face[i].Ar, R = e * 1.25, s = Math.ceil(R * 2 + 2), [c, x] = spriteCanvas(s, s), [wash, , gloss] = CUP[I.mark];
+  const tint = I.mark === 'dent' ? '#b8864e' : I.mark === 'honey' ? '#dc9a36' : st.arilC.base;
+  x.translate(s / 2, s / 2);
+  x.fillStyle = I.wallC; x.beginPath(); x.arc(0, 0, R, 0, TAU); x.fill();
+  x.save(); x.clip();
+  x.fillStyle = rgba(tint, wash); x.fillRect(-R, -R, R * 2, R * 2);
+  soft(x, -e * .45, -e * .45, e * 1.05, 'rgba(70,22,12,.5)'); // the upper-left wall faces away from the light
+  soft(x, e * .36, e * .36, e * .72, tone(I.wallC, 1.25)); // the lower-right wall catches it
+  const seam = x.createRadialGradient(0, 0, e * .75, 0, 0, R); seam.addColorStop(0, 'rgba(70,22,12,0)'); seam.addColorStop(1, 'rgba(70,22,12,.34)'); x.fillStyle = seam; x.fillRect(-R, -R, R * 2, R * 2);
+  if (pool) { x.fillStyle = rgba(st.arilC.deep, .92); x.beginPath(); x.ellipse(e * .06, e * .14, e * .56, e * .44, 0, 0, TAU); x.fill(); x.fillStyle = rgba(st.arilC.base, .9); x.beginPath(); x.ellipse(e * .1, e * .2, e * .42, e * .3, 0, 0, TAU); x.fill(); }
+  if (gloss) { x.fillStyle = `rgba(255,252,246,${gloss * .75})`; x.beginPath(); x.ellipse(e * .34, e * .42, e * .2, e * .06, -.65, 0, TAU); x.fill(); }
+  x.restore();
+  x.globalCompositeOperation = 'destination-in'; const m = x.createRadialGradient(0, 0, R * .8, 0, 0, R); m.addColorStop(0, '#000'); m.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = m; x.fillRect(-R, -R, R * 2, R * 2); // soft rim so neighbours merge into a honeycomb
+  return { c, s };
 }
+const hashJ = (j, n) => (Math.imul(j + 1, 2654435761) >>> 0) % 997 / 997 * n;
 
 /* a cut half: draw its face with arils; arr = live aril states, mir = -1 for the mirrored right half */
 function drawFace(c, i, cx, cy, R, sxs, arr, mir = 1) {
-  const F = SPR.face[i], k = R / F.R, st = STALLS[i];
+  const F = SPR.face[i], k = R / F.R;
   c.save(); c.translate(cx, cy); c.scale(sxs, 1);
   const lay = img => { c.save(); c.scale(mir, 1); c.drawImage(img, -F.size / 2 * k, -F.size / 2 * k, F.size * k, F.size * k); c.restore(); };
   lay(F.c);
-  const as = SPR.aril[i], NB = as[0].rots.length;
+  const as = SPR.aril[i], NB = as[0].rots.length, gone = j => arr && arr[j] === 1 && hashJ(j, 1) > .07; // a few arils always cling on
+  if (arr) {
+    const cups = SPR.cup[i] || (SPR.cup[i] = [cupSprite(i, false), cupSprite(i, true)]), wetShare = CUP[STALLS[i].inner.mark][1];
+    for (let j = 0; j < F.arils.length; j++) if (gone(j)) { const a = F.arils[j], cup = cups[hashJ(j * 3, 1) < wetShare ? 1 : 0], d = cup.s * k * a.s; c.drawImage(cup.c, a.x * k * mir - d / 2, a.y * k - d / 2, d, d); }
+    c.lineCap = 'round'; c.strokeStyle = 'rgba(255,248,232,.7)'; c.lineWidth = F.Ar * k * .12;
+    for (let j = 0; j < F.arils.length; j++) if (gone(j) && hashJ(j * 7, 1) < .09) { // torn shreds of membrane
+      const a = F.arils[j], px = a.x * k * mir, py = a.y * k, t = hashJ(j * 13, TAU), L = F.Ar * k * 1.4;
+      c.beginPath(); c.moveTo(px, py); c.quadraticCurveTo(px + Math.cos(t + .6) * L * .6, py + Math.sin(t + .6) * L * .6, px + Math.cos(t) * L, py + Math.sin(t) * L); c.stroke();
+    }
+  }
   for (let j = 0; j < F.arils.length; j++) {
     const a = F.arils[j], px = a.x * k * mir, py = a.y * k, rot = mir < 0 ? Math.PI - a.rot : a.rot;
-    if (arr && arr[j] === 1) { eatenMark(c, st, px, py, F.Ar * k * a.s, rot); continue; }
+    if (gone(j)) continue;
     const sp = as[a.k], d = sp.size * k * a.s, b = Math.round((rot % TAU + TAU) % TAU / TAU * NB) % NB;
     c.drawImage(sp.rots[b], px - d / 2, py - d / 2, d, d);
   }
@@ -1070,7 +1128,7 @@ function buildSprites() {
   SPR.face = STALLS.map((st, i) => renderFace(st, FRUIT_R * st.size, 500 + i));
   SPR.aril = STALLS.map((st, i) => [0, 1, 2, 3, 4, 5].map(k => renderAril(st, SPR.face[i].Ar, 700 + i * 10 + k, k > 3))); // 0-3 whole, 4-5 sliced
   SPR.stall = STALLS.map((_, i) => renderStall(i));
-  SPR.street = [0, 1].map(renderStreet); SPR.plate = [];
+  SPR.street = [0, 1].map(renderStreet); SPR.plate = []; SPR.gold = null; SPR.cup = [];
   GSPR.length = 0; STALLS.forEach((_, i) => GSPR.push(renderGrower(i)));
 }
 /* ---------- growers ---------- */
@@ -1288,28 +1346,33 @@ const JC = STALLS.map(st => [st.arilC.base, st.arilC.deep, st.arilC.base, st.ari
 const BIRDS = (() => { const r = mulberry(41); return Array.from({ length: 7 }, () => ({ x: r(), y: .22 + r() * .35, s: .6 + r() * .6, ph: r() * TAU, v: 12 + r() * 14 })); })();
 const BOKEH = (() => { const r = mulberry(77); return Array.from({ length: 26 }, () => ({ x: r(), y: r() * .92, r: 14 + r() * 56, a: .05 + r() * .13, k: (r() * 3) | 0, v: 1 + r() * 3, ph: r() * TAU })); })();
 function drops(x, y, n, spd, dir = -Math.PI / 2, spread = Math.PI, size = 1) {
+  n = Math.ceil(n * Q());
   for (let i = 0; i < n; i++) {
     const a = dir + (Math.random() - .5) * spread, v = spd * (.35 + Math.random() * .8);
     P.drops.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, r: (2 + Math.random() * 4.5) * size * Math.max(.7, S), life: 1.4, c: (G.mode === 'close' && CU.i >= 0 ? JC[CU.i] : JUICE)[(Math.random() * 4) | 0] });
   }
 }
-function splatAt(x, y, size) {
-  for (let t = 0; t < 12 && G.mode === 'close' && CU.i >= 0; t++) {
-    const onFruit = CU.open ? [0, 1].some(h => { const g = halfGeo(h); return Math.hypot(x - g.x, y - g.y) < g.r * 1.2; }) : Math.hypot(x - CU.cx.v, y - CU.cy.v) < CU.R * 1.4;
-    const m = medallionGeo(), onMed = x < m.x + m.r + 320 && y < m.y + m.r + 34;
-    if (!onFruit && !onMed) break;
-    x = rnd(W * .04, W * .96); y = rnd(H * .12, H * .88);
+function splatAt(x, y, size) { // juice hits the lens, never over the fruit, the bowl or the halves
+  if (G.mode !== 'close' || CU.i < 0) return splat(x, y, size);
+  const r = 40 * size * Math.max(.75, S);
+  for (let t = 0; t < 12; t++) {
+    let hit;
+    if (CU.sp) { const b = bowlNow(), bw = CU.sp.B * b.s; hit = Math.abs(x - b.x) < bw * 1.2 + r && y > b.y - bw * 1.1 - r && y < b.y + bw * .9 + r || [0, 1].some(h => { const q = poseNow(h); return Math.hypot(x - q.x, y - q.y) < q.r * 1.3 + r; }); }
+    else hit = CU.open ? [0, 1].some(h => { const g = halfGeo(h); return Math.hypot(x - g.x, y - g.y) < g.r * 1.2 + r * .5; }) : Math.hypot(x - CU.cx.v, y - CU.cy.v) < CU.R * 1.4;
+    const m = medallionGeo(); hit = hit || x < m.x + m.r + 320 && y < m.y + m.r + 34;
+    if (!hit) return splat(x, y, size);
+    x = rnd(W * .04, W * .96); y = rnd(H * .08, H * .92);
   }
-  splat(x, y, size);
 }
 function glint(x, y, s = 1) { P.glints.push({ x, y, life: .55, max: .55, s: s * (6 + Math.random() * 8) }); }
 function splat(x, y, size = 1) {
-  const r = (16 + Math.random() * 22) * size * Math.max(.75, S), blobs = [], drips = [];
-  blobs.push({ dx: 0, dy: 0, r });
-  for (let i = 0; i < 7; i++) { const a = Math.random() * TAU, d = r * (.7 + Math.random() * .9); blobs.push({ dx: Math.cos(a) * d, dy: Math.sin(a) * d * .8, r: r * (.12 + Math.random() * .3) }); }
-  for (let i = 0; i < 1 + (Math.random() * 2 | 0); i++) drips.push({ dx: (Math.random() - .5) * r * 1.1, len: 0, max: r * (.5 + Math.random() * 1.2), w: r * (.09 + Math.random() * .08), sp: 14 + Math.random() * 22 });
+  const r = (16 + Math.random() * 22) * size * Math.max(.75, S), blobs = [], drips = [], wob = n => Array.from({ length: n }, (_, k) => [k + 2, .13 / (k + 2) ** 1.1 * (.4 + Math.random()), Math.random() * TAU]);
+  blobs.push({ dx: 0, dy: 0, r, h: wob(5) });
+  const sa = Math.random() * TAU; // the spray flies out mostly one way
+  for (let i = 0; i < 5; i++) { const a = sa + (Math.random() - .5) * 2.4, d = r * (1.1 + Math.random() * 1.2); blobs.push({ dx: Math.cos(a) * d, dy: Math.sin(a) * d * .85, r: r * (.05 + Math.random() * .14), h: wob(2) }); }
+  for (let i = 0; i < 1 + (Math.random() * 2 | 0); i++) drips.push({ dx: (Math.random() - .5) * r, len: 0, max: r * (.5 + Math.random() * 1.4), w: r * (.14 + Math.random() * .1), sp: 14 + Math.random() * 22 });
   const st = G.mode === 'close' && CU.i >= 0 ? STALLS[CU.i] : null;
-  P.splats.push({ x, y, blobs, drips, life: 4.5, max: 4.5, born: 0, c1: st ? rgba(st.arilC.deep, .62) : 'rgba(140,8,40,.62)', c2: st ? rgba(st.arilC.base, .5) : 'rgba(236,60,96,.5)' });
+  P.splats.push({ x, y, blobs, drips, life: 4.5, max: 4.5, born: 0, deep: st ? st.arilC.deep : '#8c0828', base: st ? st.arilC.base : '#ec3c60' });
   if (P.splats.length > 14) P.splats.shift();
 }
 function firework(x, y) {
@@ -1421,17 +1484,34 @@ function drawGlints(c) {
   }
   c.restore();
 }
-function drawSplats(c) {
+function blobPath(c, x, y, r, h) { c.beginPath(); for (let q = 0; q <= 36; q++) { const a = q / 36 * TAU; let k = 1; for (const [n, am, ph] of h) k += am * Math.sin(n * a + ph); q ? c.lineTo(x + Math.cos(a) * r * k, y + Math.sin(a) * r * k) : c.moveTo(x + Math.cos(a) * r * k, y + Math.sin(a) * r * k); } c.closePath(); }
+function drawSplats(c) { // juice on the lens: each drop is a little lens of its own, showing the scene upside down through the juice
   for (const s of P.splats) {
-    const a = Math.min(1, s.life / 1.3) * Math.min(1, s.born / .05) * .82, grow = Math.min(1, s.born / .09);
+    const a = Math.min(1, s.life / 1.3) * Math.min(1, s.born / .05) * .9, grow = Math.min(1, s.born / .09), m = s.blobs[0], R0 = m.r * (.6 + .4 * grow);
     c.save(); c.globalAlpha = a; c.translate(s.x, s.y);
-    c.fillStyle = s.c1;
-    for (const b of s.blobs) { c.beginPath(); c.arc(b.dx * grow, b.dy * grow, b.r * (.6 + .4 * grow), 0, TAU); c.fill(); }
-    for (const d of s.drips) { c.beginPath(); c.roundRect(d.dx - d.w / 2, 0, d.w, d.len + s.blobs[0].r * .6, d.w / 2); c.fill(); c.beginPath(); c.arc(d.dx, d.len + s.blobs[0].r * .6, d.w * .85, 0, TAU); c.fill(); }
-    c.fillStyle = s.c2;
-    for (const b of s.blobs) { c.beginPath(); c.arc(b.dx * grow, b.dy * grow, Math.max(0, b.r * (.6 + .4 * grow) - b.r * .22), 0, TAU); c.fill(); }
-    c.fillStyle = 'rgba(255,170,180,.45)'; c.beginPath(); c.ellipse(-s.blobs[0].r * .35, -s.blobs[0].r * .35, s.blobs[0].r * .35, s.blobs[0].r * .18, -.6, 0, TAU); c.fill();
-    c.fillStyle = 'rgba(255,255,255,.6)'; c.beginPath(); c.arc(-s.blobs[0].r * .45, -s.blobs[0].r * .42, s.blobs[0].r * .08, 0, TAU); c.fill();
+    c.fillStyle = rgba(s.deep, .78);
+    for (const d of s.drips) { // a run that thins as it slides, ending in a hanging bead
+      const y0 = R0 * .4, y1 = R0 * .62 + d.len, w0 = d.w, w1 = d.w * .45;
+      c.beginPath(); c.moveTo(d.dx - w0, y0); c.quadraticCurveTo(d.dx - w1 * 1.1, (y0 + y1) / 2, d.dx - w1, y1); c.lineTo(d.dx + w1, y1); c.quadraticCurveTo(d.dx + w1 * 1.1, (y0 + y1) / 2, d.dx + w0, y0); c.closePath(); c.fill();
+      c.beginPath(); c.arc(d.dx, y1 + d.w * .2, d.w * .8, 0, TAU); c.fill();
+      c.fillStyle = 'rgba(255,238,238,.7)'; c.beginPath(); c.arc(d.dx - d.w * .3, y1, d.w * .2, 0, TAU); c.fill(); c.fillStyle = rgba(s.deep, .78);
+    }
+    for (let q = 1; q < s.blobs.length; q++) { // the spray: small beads with a dark rim and a lit dot
+      const b = s.blobs[q], br = b.r * (.6 + .4 * grow), bx = b.dx * grow, by = b.dy * grow;
+      blobPath(c, bx, by, br, b.h); c.fillStyle = rgba(s.deep, .75); c.fill();
+      c.fillStyle = rgba(tone(s.base, 1.3), .7); c.beginPath(); c.arc(bx + br * .14, by + br * .16, br * .6, 0, TAU); c.fill();
+      c.fillStyle = 'rgba(255,246,246,.85)'; c.beginPath(); c.arc(bx - br * .35, by - br * .35, Math.max(.6, br * .2), 0, TAU); c.fill();
+    }
+    blobPath(c, 0, 0, R0, m.h);
+    if (!G.lowQ) { // the lens: the scene behind, flipped and shrunk
+      c.save(); c.clip(); c.scale(-1, -1); c.drawImage(cv, (s.x - R0 * 2.4) * DPR, (s.y - R0 * 2.4) * DPR, R0 * 4.8 * DPR, R0 * 4.8 * DPR, -R0 * 1.15, -R0 * 1.15, R0 * 2.3, R0 * 2.3); c.restore();
+      c.fillStyle = rgba(s.base, .5); c.fill(); // tinted, the scene still showing through
+    } else { c.fillStyle = rgba(s.base, .55); c.fill(); }
+    const rim = c.createRadialGradient(-R0 * .12, -R0 * .12, R0 * .5, 0, 0, R0 * 1.2); rim.addColorStop(0, rgba(s.deep, 0)); rim.addColorStop(.78, rgba(s.deep, .22)); rim.addColorStop(1, rgba(s.deep, .9)); c.fillStyle = rim; c.fill(); // thick at the edge, so darker
+    c.save(); c.clip(); soft(c, -R0 * .35, -R0 * .3, R0 * .75, rgba(s.deep, .35)); // the side facing the lamp is the dark side inside a drop
+    c.globalCompositeOperation = 'screen'; soft(c, R0 * .32, R0 * .38, R0 * .55, rgba(tone(s.base, 1.9), .95)); c.restore(); // and the light it focuses glows low and right
+    c.fillStyle = 'rgba(255,250,248,.9)'; c.beginPath(); c.ellipse(-R0 * .36, -R0 * .38, R0 * .2, R0 * .1, -.65, 0, TAU); c.fill();
+    c.beginPath(); c.arc(-R0 * .12, -R0 * .55, R0 * .045, 0, TAU); c.fill();
     c.restore();
   }
 }
@@ -1450,20 +1530,39 @@ function drawMotes(c) {
 }
 /* ---------- the close-up: squeeze, crack, eat, taste ---------- */
 const CU = { i: -1, phase: '', pt: 0 };
-const NEED = 12;
+/* how each variety leaves the rind under the spoon: style of the pour, bounce, roll friction, how deep its juice pools, drips per whack */
+const POUR = {
+  rose: { style: 'rain', rest: .3, fric: .86, pool: .55, drip: 3, spread: 1, delay: .22 },
+  shah: { style: 'sand', rest: .12, fric: .8, pool: .06, drip: .25, spread: .45, delay: .18 },
+  thick: { style: 'chunk', rest: .07, fric: .72, pool: .3, drip: 1, spread: .7, delay: .05 },
+  juice: { style: 'bounce', rest: .5, fric: .9, pool: 1, drip: 6, spread: .9, delay: .1 },
+  sweet: { style: 'slide', rest: .14, fric: .965, pool: .42, drip: 2, spread: .8, delay: .12 },
+};
+const SURPRISE = { golden: 'A golden one! Make a wish.', fountain: 'A fountain! This one was thirsty.', heart: 'A heart inside! That means love.', split: 'Exactly in half! Like a jeweller.', cluster: 'The whole heart fell out! Ha!' };
+const Q = () => (RM || G.lowQ) ? .5 : 1; // particle budget: halved for reduced motion or a struggling phone
+const floorY = u => .08 + .45 * Math.pow(Math.max(0, 1 - u * u), .8); // the bowl's inside, in rim half-widths below the rim
+const moundY = u => -.44 * Math.max(0, 1 - u * u * 1.15); // the heaped-full surface
+const U0 = .82; // the heap spans this much of the rim's half-width
 function cuReset(i) {
-  const st = STALLS[i], R = FRUIT_R * st.size * .9;
+  const st = STALLS[i], R = FRUIT_R * st.size * .9, keys = Object.keys(SURPRISE);
+  const sur = G.forceSurprise || (Math.random() < 1 / 6 ? keys[(Math.random() * keys.length) | 0] : null); G.forceSurprise = null;
   Object.assign(CU, {
-    i, phase: 'lift', pt: 0, fly: 0, R, Rf: Math.min(R, W * .225),
+    i, phase: 'lift', pt: 0, fly: 0, R, Rf: Math.min(R, W * .225), surprise: sur,
     cx: new Spring(W / 2, 120, 18), cy: new Spring(H * .46, 120, 18),
     press: 0, pressing: false, maxPress: 0, sqDone: false, sx: new Spring(1, 420, 11), sy: new Spring(1, 420, 11), creakAcc: 0,
     pull: 0, pulling: false, auto: false, px0: 0, py0: 0, gap: new Spring(0, 320, 15), seam: null,
     open: false, theta: new Spring(0, 170, 12), sep: new Spring(0, 140, 11), rr: new Spring(1, 140, 14),
     arils: [new Array(SPR.face[i].arils.length).fill(0), new Array(SPR.face[i].arils.length).fill(0)],
-    eaten: 0, combo: 0, lastEat: -9, glintAcc: 0, leakAcc: 0, from: null, leaveT: 0, needle: new Spring(.5, 90, 6), lastTick: 5,
+    glintAcc: 0, leakAcc: 0, from: null, leaveT: 0, needle: new Spring(.5, 90, 6), lastTick: 5,
+    puddle: 0, pud: null, streaks: [], fount: 0, sp: null, pose: [null, null], bpose: null, fc: [null, null], plateA: 0, bit: false,
+    tab: new Spring(0, 90, 19), lp: null, spoon: new Spring(0, 300, 13), hsq: new Spring(0, 380, 9), bj: new Spring(0, 260, 7),
   });
   const fp = featPos(i); CU.from = { x: sx(fp.x), y: fp.y, r: fp.r };
-  const r = mulberry(900 + i); CU.seam = []; for (let k = 0; k <= 24; k++) CU.seam.push((k === 0 || k === 24) ? 0 : (r() - .5) * .09 + (k % 2 ? .018 : -.018) + Math.sin(k * .5) * .04);
+  const r = mulberry(900 + i), ph = [r() * TAU, r() * TAU]; CU.seam = []; // the tear wanders along the membranes: a slow curve with a little fine raggedness
+  for (let k = 0; k <= 48; k++) { const t = k / 48; CU.seam.push(sur === 'split' ? 0 : Math.sin(Math.PI * t) ** .6 * (.045 * Math.sin(t * 5 + ph[0]) + .02 * Math.sin(t * 13 + ph[1]) + (r() - .5) * .016)); }
+  CU.strings = [0, 1, 2].map(() => ({ k: 10 + ((r() * 28) | 0), sag: .3 + r() * .5, br: .1 + r() * .14 })); // membrane threads that stretch across the tear, then snap
+  const ns = Math.round(st.inner.wet * 1.5 + st.juicy - .9); // juice that will run down the rind when it tears
+  for (const side of [-1, 1]) for (let k = 0; k < ns; k++) CU.streaks.push({ side, k: 12 + ((r() * 24) | 0), out: r(), len: 0, sp: .6 + r() * .9, max: k ? .35 + r() * .65 : 1 }); // some runs stall halfway and hang as a bead
 }
 function openStall(i) {
   if (G.mode !== 'fair') return;
@@ -1474,16 +1573,17 @@ function openStall(i) {
 }
 function setPhase(p) {
   CU.phase = p; CU.pt = 0;
-  const order = ['squeeze', 'crack', 'eat', 'taste'], idx = order.indexOf(p === 'lift' ? 'squeeze' : p === 'opening' ? 'eat' : p);
+  const order = ['squeeze', 'crack', 'spoon', 'taste'], idx = order.indexOf({ lift: 'squeeze', reveal: 'spoon', scoop: 'taste' }[p] || p);
   ui.verbs.querySelectorAll('span').forEach((s, k) => { s.className = k < idx ? 'done' : k === idx ? 'now' : ''; });
   const st = STALLS[CU.i];
   const msg = {
     lift: 'Press and hold the pomegranate to squeeze it', squeeze: 'Press and hold the pomegranate to squeeze it',
     crack: st.skin > 1.3 ? 'Thick skin! Drag further across it to tear it open' : 'Drag across it to tear it open',
-    opening: 'Tap the arils to eat them', eat: `Tap the arils to eat them · ${NEED - CU.eaten} to go`,
+    spoon: 'Tap to knock the arils out',
   }[p];
   if (msg) ui.hintText.textContent = msg;
-  ui.hint.classList.toggle('off', p === 'taste' || p === 'leave');
+  ui.hintText.hidden = p === 'reveal' || (p === 'spoon' && G.spooned);
+  ui.hint.classList.toggle('off', p === 'taste' || p === 'leave' || p === 'scoop');
 }
 function fruitHit(x, y) { return Math.hypot(x - CU.cx.v, y - CU.cy.v) < CU.R * 1.5; }
 
@@ -1505,8 +1605,9 @@ function pullMove(x, y) {
 function pullEnd() { if (!CU.pulling) return; CU.pulling = false; if (CU.phase === 'crack' && CU.pull > .25) A.thunk(); CU.pull = 0; }
 function snapOpen() {
   const st = STALLS[CU.i];
-  CU.open = true; setPhase('opening');
+  CU.open = true; setPhase('reveal');
   G.hitstop = RM ? 0 : .09; G.trauma = Math.max(G.trauma, .75); G.flash = RM ? 0 : .55; G.flashC = '255,236,210';
+  G.slow = .6; // the moment hangs: arils and drops drift, the camera leans in
   A.crack(st.skin > 1.3 ? 1.25 : 1); buzz([40, 30, 80]);
   CU.theta.v = .06; CU.theta.t = 1; CU.theta.vel = 3;
   CU.sep.v = CU.gap.v / 2; CU.sep.t = CU.Rf * 1.1; CU.sep.vel = 900;
@@ -1519,53 +1620,204 @@ function snapOpen() {
   varietyBurst(st.fx, CU.cx.v, CU.cy.v, CU.R);
   G.flashC = { rose: '255,214,222', shah: '255,196,200', thick: '255,232,186', juice: '255,186,176', sweet: '255,238,190' }[st.fx];
   if (st.fx === 'thick') G.trauma = 1;
-  say(CU.i, 'Afərin!', 'close'); setMood(CU.i, 'happy', 1.6);
-  setTimeout(() => { if (CU.phase === 'opening') setPhase('eat'); }, 650);
+  CU.puddle = Math.min(1, CU.puddle + .35 * st.inner.wet);
+  if (CU.surprise === 'fountain') CU.fount = 1.3;
+  if (CU.surprise === 'split') { A.pluck(1568, .2, .08, 1.4, .8); A.pluck(2093, .14, .16, 1.4, .8); }
+  const line = { heart: 1, split: 1, fountain: 1 }[CU.surprise] ? SURPRISE[CU.surprise] : 'Afərin!';
+  say(CU.i, line, 'close', line.length > 10 ? 3.2 : 2.8); setMood(CU.i, 'happy', 1.6);
 }
 function halfGeo(h) {
   const sep = CU.sep.v, r = CU.R * CU.rr.v, th = clamp(CU.theta.v, 0, 1.3) * Math.PI / 2;
   return { x: CU.cx.v + (h ? sep : -sep), y: CU.cy.v, r, s: Math.max(.02, Math.sin(th)), m: h ? -1 : 1 };
 }
-function tryEat(x, y) {
-  if (CU.phase !== 'eat' && CU.phase !== 'opening') return false;
-  const F = SPR.face[CU.i];
-  for (let h = 0; h < 2; h++) {
-    const g = halfGeo(h), dx = (x - g.x) / (g.r * g.s), dy = (y - g.y) / g.r;
-    if (dx * dx + dy * dy > 1.15) continue;
-    const k = g.r / F.R; let best = -1, bd = 1e9;
-    F.arils.forEach((a, j) => { if (CU.arils[h][j]) return; const d = (g.x + a.x * k * g.s * g.m - x) ** 2 + (g.y + a.y * k - y) ** 2; if (d < bd) { bd = d; best = j; } });
-    if (best < 0) return false;
-    eatAril(h, best, g, k); return true;
+
+/* ---------- the spoon: halves knocked out over a copper bowl ---------- */
+function spoonLayout() { // the bowl low in the middle, the half over it, the waiting half on a plate in a corner (beside the bowl on wide screens)
+  const wide = W > H * 1.1, bw = wide ? Math.min(W * .3, H * .27) : Math.min(W * .3, H * .17);
+  const by = H - (wide ? 120 : 125) - bw * .76, bh = bw * .38, rA = Math.min(CU.Rf, bw * .72);
+  const rP = wide ? rA * .9 : Math.min(rA * .62, W * .13);
+  const px = wide ? Math.max(rP * 1.5 + 16, W / 2 - bw * 2.2) : rP * 1.5 + 12, py = wide ? by - bw * .05 : Math.max(H * .26, 150);
+  return { bx: W / 2, by, bw, bh, rA, rP, px, py, ax: W / 2, ay: by - bh * 1.1 - rA * .5 };
+}
+function poseOf(key, h) {
+  const L = spoonLayout();
+  if (key === 'bowl') return { x: L.ax, y: L.ay, r: L.rA, phi: 1.13 };
+  if (key === 'plate') return { x: L.px, y: L.py, r: L.rP, phi: -.85 };
+  if (key === 'plate2') return { x: L.px + (h ? 1 : -1) * L.rP * .62, y: L.py + (h ? .1 : -.04) * L.rP, r: L.rP * .8, phi: -.85 };
+  if (key === 'side') { const b = bowlOf('taste'), bs = L.bw * .8; return { x: b.x + (h ? 1 : -1) * bs * 1.5, y: b.y + bs * .2, r: Math.min(L.rP, bs * .5), phi: -.8 }; }
+  const g = halfGeo(h); return { x: g.x, y: g.y, r: g.r, phi: 0 };
+}
+function moveHalf(h, key, d = .55) { CU.pose[h] = { a: poseNow(h), key, t: 0, d }; }
+function poseNow(h) {
+  const p = CU.pose[h]; if (!p) return poseOf('reveal', h);
+  const b = poseOf(p.key, h), t = clamp(p.t / p.d, 0, 1), e = easeInOut(t), lift = Math.sin(t * Math.PI) * p.a.r * (h ? .35 : .55);
+  return { x: lerp(p.a.x, b.x, e), y: lerp(p.a.y, b.y, e) - lift, r: lerp(p.a.r, b.r, e), phi: lerp(p.a.phi, b.phi, e) };
+}
+function bowlOf(key) {
+  const L = spoonLayout(), s = L.bw / CU.sp.B;
+  if (key === 'off') return { x: W / 2, y: H + L.bw * 1.2, s };
+  if (key === 'taste') return { x: W / 2, y: H * (W < 700 ? .3 : .34), s: s * .8 };
+  return { x: L.bx, y: L.by, s };
+}
+function bowlNow() {
+  const p = CU.bpose, b = bowlOf(p.key), t = clamp(p.t / p.d, 0, 1), e = p.key === 'spoon' ? easeOutBack(t) : easeInOut(t);
+  return { x: lerp(p.a.x, b.x, e), y: lerp(p.a.y, b.y, e), s: lerp(p.a.s, b.s, e) };
+}
+function startSpoon() {
+  const st = STALLS[CU.i], F = SPR.face[CU.i], L = spoonLayout(), po = POUR[st.fx];
+  const B = L.bw, k = L.rA / F.R, arl = F.Ar * k, cols = 40, fl = new Float32Array(cols), mo = new Float32Array(cols);
+  let cap = 0; for (let c = 0; c < cols; c++) { const u = U0 * (2 * (c + .5) / cols - 1); fl[c] = floorY(u) * B; mo[c] = moundY(u) * B; cap += (fl[c] - mo[c]) * 2 * U0 * B / cols; }
+  const raw = cap / (Math.PI * arl * arl * .35), per = po.style === 'chunk' ? 3 : Math.max(1, Math.ceil(raw / 220)), N = Math.max(24, Math.round(raw / per)), h0 = N >> 1;
+  const [hc, hx] = spriteCanvas(B * 2, B * 1.6); hx.translate(B, B * .8);
+  CU.sp = { B, k, arl, per, N, nh: [h0, N - h0], n: [0, 0], hw: [0, 0], settled: 0, area: cap / N, cols, fl, mo, h: new Float32Array(cols), live: [], drips: [], rip: [],
+    heap: hc, hx, juice: 0, act: 0, busy: .6, combo: 0, lastW: -9, saidFast: false, endT: 0, age: 0, dripAcc: 0, lastSnd: 0, swapIn: 0, parkIn: 0, gold: null, goldW: 3 + ((Math.random() * 6) | 0), left: [F.arils.map((_, j) => j), F.arils.map((_, j) => j)] };
+  moveHalf(0, 'bowl'); moveHalf(1, 'plate'); CU.bpose = { a: bowlOf('off'), key: 'spoon', t: 0, d: .6 };
+  setPhase('spoon'); A.swoosh(true);
+}
+function colX(c) { const S_ = CU.sp; return U0 * (2 * (c + .5) / S_.cols - 1) * S_.B; }
+function surfAt(x) { const S_ = CU.sp, n = S_.cols, f = clamp((x / S_.B / U0 + 1) / 2 * n - .5, 0, n - 1), c = Math.min(n - 2, f | 0), t = f - c; return lerp(S_.fl[c] - S_.h[c], S_.fl[c + 1] - S_.h[c + 1], t); }
+function restCol(x, area) { // an aril rolls downhill until the pile is gentle enough, and roomy enough, to hold it
+  const S_ = CU.sp, n = S_.cols, cw = 2 * U0 * S_.B / n, mx = cw * .7, e = c => S_.h[c] - S_.fl[c], room = c => S_.fl[c] - S_.mo[c] - S_.h[c];
+  let c = clamp(Math.round((x / S_.B / U0 + 1) / 2 * n - .5), 0, n - 1);
+  for (let it = 0; it < n; it++) {
+    const l = c > 0 ? c - 1 : c, r = c < n - 1 ? c + 1 : c, q = e(l) === e(r) ? (Math.random() < .5 ? l : r) : e(l) < e(r) ? l : r;
+    if (q !== c && (e(c) - e(q) > mx || (room(c) < area / cw && room(q) > room(c)))) c = q; else break;
   }
-  return false;
+  return c;
 }
-function eatAril(h, j, g, k) {
-  const st = STALLS[CU.i], z = Math.max(.8, S), F = SPR.face[CU.i], a = F.arils[j], ax = g.x + a.x * k * g.s * g.m, ay = g.y + a.y * k;
-  CU.arils[h][j] = 1; CU.eaten++;
-  CU.combo = G.t - CU.lastEat < 1.2 ? CU.combo + 1 : 0; CU.lastEat = G.t;
-  P.bits.push({ x: ax, y: ay, vx: (W / 2 - ax) * .9 + rnd(-60, 60), vy: rnd(-420, -260), rot: a.rot, vr: rnd(-6, 6), s: k * a.s, life: .55, max: .55, i: CU.i, k: a.k % 4 });
-  drops(ax, ay, 9, 520, -Math.PI / 2, Math.PI * 1.8, .7);
-  glint(ax, ay, 1.2);
-  if (st.fx === 'rose' && Math.random() < .5) flake('petal', ax, ay, rnd(-140, 140), rnd(-420, -220), rnd(6, 10) * z, 3);
-  if (st.fx === 'shah') for (let q = 0; q < 5; q++) { const an = rnd(TAU), v = rnd(320, 640); flake('zing', ax, ay, Math.cos(an) * v, Math.sin(an) * v, rnd(7, 13) * z, .32); }
-  if (st.fx === 'thick') flake('mote', ax, ay, rnd(-30, 30), rnd(-80, -30), rnd(3, 5) * z, 2.2);
-  if (st.fx === 'juice') drops(ax, ay, 16, 760, -Math.PI / 2, Math.PI * 1.2, .95);
-  if (st.fx === 'sweet') for (let q = 0; q < 6; q++) flake('sugar', ax, ay, rnd(-170, 170), rnd(-440, -180), rnd(3.5, 6.5) * z, 1.7);
-  if (Math.random() < .38 || CU.combo % 5 === 4) splatAt(clamp(ax + rnd(-W * .25, W * .25), 30, W - 30), clamp(ay + rnd(-H * .3, H * .1), 30, H * .8), rnd(.6, 1.1));
-  A.pop(CU.combo, st.pitch, st.inner.bite); buzz(8); G.trauma = Math.min(1, G.trauma + .08);
-  if (CU.phase === 'eat') setPhase('eat');
-  if (CU.eaten === 4) say(CU.i, 'Eat, eat! There is plenty.', 'close');
-  if (CU.eaten >= NEED) setTimeout(taste, 380);
+function bump(c, area, r) { // the settled aril raises the heap where it rests; anything over the brim spills to the sides
+  const S_ = CU.sp, n = S_.cols, cw = 2 * U0 * S_.B / n, w = Math.max(1, r * 1.1 / cw), ws = []; let tot = 0;
+  for (let q = Math.floor(c - w); q <= Math.ceil(c + w); q++) { if (q < 0 || q >= n) continue; const v = Math.cos(Math.min(1, Math.abs(q - c) / (w + .5)) * Math.PI / 2) + .02; ws.push([q, v]); tot += v; }
+  for (const [q, v] of ws) S_.h[q] += area / cw * v / tot;
+  for (let it = 0; it < 3; it++) for (let q = 0; q < n; q++) { const top = S_.fl[q] - S_.mo[q]; if (S_.h[q] > top) { const ex = S_.h[q] - top; S_.h[q] = top; if (q > 0) S_.h[q - 1] += ex / 2; if (q < n - 1) S_.h[q + 1] += ex / 2; } }
 }
-function eatRandom() { if (CU.phase !== 'eat' && CU.phase !== 'opening') return; const h = Math.random() < .5 ? 0 : 1, F = SPR.face[CU.i]; const left = F.arils.map((_, j) => j).filter(j => !CU.arils[h][j]); if (!left.length) return; const g = halfGeo(h); eatAril(h, left[(Math.random() * left.length) | 0], g, g.r / F.R); }
+function goldSprite(i) {
+  if (SPR.gold && SPR.gold.i === i) return SPR.gold.s;
+  const base = SPR.aril[i][0], rots = base.rots.map(rc => { const c2 = mkCanvas(rc.width, rc.height), x2 = c2.getContext('2d'); x2.drawImage(rc, 0, 0); x2.globalCompositeOperation = 'source-atop'; x2.fillStyle = 'rgba(255,196,64,.66)'; x2.fillRect(0, 0, c2.width, c2.height); x2.globalCompositeOperation = 'lighter'; x2.globalAlpha = .4; x2.drawImage(rc, 0, 0); return c2; });
+  SPR.gold = { i, s: { size: base.size, rots, c: rots[0] } }; return SPR.gold.s;
+}
+function arilBin(sp, rot) { const NB = sp.rots.length; return sp.rots[Math.round(((rot % TAU) + TAU) % TAU / TAU * NB) % NB]; }
+function arilsOf(o) { // a falling object is one aril, a chunk of several, or the whole cluster
+  return o.mem ? o.mem.map(m => ({ x: o.x + m.dx, y: o.y + m.dy, k: m.k, rot: o.rot + m.rot })) : [{ x: o.x, y: o.y, k: o.k, rot: o.rot }];
+}
+function settleAt(q) {
+  const S_ = CU.sp, o = S_.live[q], x = S_.hx, sp = SPR.aril[CU.i]; S_.live.splice(q, 1);
+  const cw = 2 * U0 * S_.B / S_.cols, col = restCol(o.x, S_.area * o.m); o.x = colX(col) + rnd(-.5, .5) * cw;
+  const y0 = surfAt(o.x) - o.r * .4; o.y = Math.min(o.y, y0); const list = arilsOf(o);
+  if (!o.mem) for (let e = 1; e < S_.per; e++) list.push({ x: o.x + rnd(-1, 1) * S_.arl * 1.7, y: o.y + rnd(-.2, 1) * S_.arl, k: (Math.random() * 4) | 0, rot: rnd(TAU) }); // tiny arils come in handfuls
+  for (const a of list) {
+    a.y = Math.min(a.y, y0 + S_.arl * 1.2) + rnd(0, S_.arl * .6);
+    x.save(); x.globalCompositeOperation = 'source-atop'; soft(x, a.x + S_.arl * .3, a.y + S_.arl * .5, S_.arl * 1.9, rgba(STALLS[CU.i].arilC.deep, .32)); x.restore(); // it shades the arils it lands on, in its own juice colour
+    const s = sp[a.k], d = s.size * S_.k; if (!o.gold) x.drawImage(arilBin(s, a.rot), a.x - d / 2, a.y - d / 2, d, d);
+  }
+  bump(col, S_.area * o.m, o.r); S_.settled += o.m;
+  if (o.gold) { S_.gold = { x: o.x, y: Math.min(o.y, y0), rot: o.rot }; say(CU.i, SURPRISE.golden, 'close'); setMood(CU.i, 'happy', 2); A.pluck(1760, .16, 0, 1.4, .8); A.pluck(2637, .1, .08, 1.4, .8); }
+}
+function land(o) {
+  const S_ = CU.sp, st = STALLS[CU.i], po = POUR[st.fx], b = bowlNow(), wx = b.x + o.x * b.s, wy = b.y + o.y * b.s, z = Math.max(.8, S);
+  if (G.t - S_.lastSnd > .03 || o.big) { S_.lastSnd = G.t; A.land(o.big ? 'chunk' : po.style, S_.settled < S_.N * .1, o.big ? 2.4 : o.mem ? 1.4 : 1); }
+  if (po.style === 'bounce' && Math.random() < .5) drops(wx, wy, 3, 380, -Math.PI / 2, 1.6, .55);
+  if (po.style === 'slide' && Math.random() < .4 * Q()) flake('sugar', wx, wy, rnd(-60, 60), rnd(-160, -60), rnd(3, 5) * z, .9);
+  CU.bj.vel += o.big ? 7 : o.mem ? 1.8 : .3;
+  if (o.big) { G.trauma = Math.min(.6, G.trauma + .35); buzz(45); say(CU.i, SURPRISE.cluster, 'close'); drops(wx, wy, 24, 700, -Math.PI / 2, 2, .9); }
+}
+function spawnAril(p, cf, b, m, big, f) {
+  const S_ = CU.sp, po = POUR[STALLS[CU.i].fx], an = rnd(TAU), rad = Math.sqrt(Math.random()) * po.spread * .8;
+  const wx = p.x + Math.cos(an) * rad * p.r, wy = p.y + Math.sin(an) * rad * p.r * cf + p.r * cf * .25;
+  const o = { x: (wx - b.x) / b.s, y: (wy - b.y) / b.s, vx: rnd(-1, 1) * S_.B * .5 * po.spread, vy: rnd(0, S_.B * .8), rot: rnd(TAU), vr: rnd(-8, 8), k: (Math.random() * 4) | 0, delay: rnd(0, po.delay) + f * .05, m, roll: 0, hits: 0, r: S_.arl };
+  if (big) { o.big = true; o.x = (p.x - b.x) / b.s; o.vx = 0; o.delay = .05; o.r = S_.arl * 2.6; o.mem = Array.from({ length: 13 }, (_, q) => { const a = q * 2.4, d = q ? Math.sqrt(q / 13) * S_.arl * 2.3 : 0; return { dx: Math.cos(a) * d, dy: Math.sin(a) * d * .8, k: (Math.random() * 4) | 0, rot: rnd(TAU) }; }); }
+  else if (po.style === 'chunk') { o.r = S_.arl * 1.5; o.mem = Array.from({ length: S_.per }, (_, q) => ({ dx: q ? Math.cos(q * 2.1) * S_.arl * 1.15 : 0, dy: q ? Math.sin(q * 2.1) * S_.arl * .8 : 0, k: (Math.random() * 4) | 0, rot: rnd(TAU) })); }
+  if (S_.live.length >= (RM || G.lowQ ? 80 : 150)) settleAt(0); // the oldest freezes into the painted heap
+  S_.live.push(o); return o;
+}
+function addDrip() {
+  const S_ = CU.sp, p = poseNow(S_.act), cf = Math.cos(p.phi), b = bowlNow(), a = rnd(.15, .85) * Math.PI;
+  S_.drips.push({ x: (p.x + Math.cos(a) * p.r * .95 - b.x) / b.s, y: (p.y + Math.sin(a) * p.r * cf - b.y) / b.s, vy: 0, l: rnd(.7, 1.3) });
+}
+function poolY() { const S_ = CU.sp; return lerp(.53, .03, S_.juice) * S_.B; }
+function whack() {
+  const S_ = CU.sp; if (CU.phase !== 'spoon' || !S_ || S_.busy > 0) return;
+  const h = S_.act, st = STALLS[CU.i], po = POUR[st.fx], F = SPR.face[CU.i], left = S_.nh[h] - S_.n[h]; if (left <= 0) return;
+  S_.combo = G.t - S_.lastW < .3 ? S_.combo + 1 : 0; S_.lastW = G.t; S_.hw[h]++; // quicker than about three a second counts as fast
+  const boost = 1 + Math.min(S_.combo, 6) * .14, n0 = Math.max(1, Math.round(S_.nh[h] / 12 * boost * rnd(.8, 1.2))), last = left - n0 < S_.nh[h] / 28, take = last ? left : n0;
+  S_.n[h] += take;
+  const fl = S_.left[h], m = last ? fl.length : Math.min(fl.length, Math.round(F.arils.length * take / S_.nh[h])); // a patch of the face empties around one spot
+  if (m) { const s = F.arils[fl[(Math.random() * fl.length) | 0]], d2 = j => (F.arils[j].x - s.x) ** 2 + (F.arils[j].y - s.y) ** 2; fl.sort((a, b) => d2(a) - d2(b)); for (const j of fl.splice(0, m)) CU.arils[h][j] = 1; if (CU.fc[h]) CU.fc[h].dirty = true; }
+  const p = poseNow(h), cf = Math.cos(p.phi), b = bowlNow();
+  if (last && h === 1 && CU.surprise === 'cluster') spawnAril(p, cf, b, take, true, 0);
+  else { const gq = h === 1 && CU.surprise === 'golden' && !S_.goldOut && S_.hw[1] >= S_.goldW ? (Math.random() * take) | 0 : -1; for (let q = 0; q < take; q++) { const o = spawnAril(p, cf, b, 1, false, q / take); if (q === gq) { o.gold = true; S_.goldOut = true; o.mem = null; } } }
+  for (let q = Math.round(po.drip * rnd(.6, 1.3) * Q()); q > 0; q--) addDrip();
+  CU.spoon.v = 1; CU.spoon.vel = 0; CU.hsq.vel += 7; CU.bj.vel += 2.2;
+  G.trauma = Math.min(.4, G.trauma + .1); buzz(10 + Math.min(S_.combo, 6) * 2);
+  A.knock(st.pitch * (1 + .035 * Math.min(S_.combo, 8)), st.skin); A.rustle(po.style === 'sand' ? 3 : 5, po.style === 'chunk' ? .7 : 1); if (po.style === 'sand') A.hiss(.32);
+  if (!G.spooned) { G.spooned = true; ui.hintText.hidden = true; }
+  if (S_.combo >= 5 && !S_.saidFast) { S_.saidFast = true; say(CU.i, st.fast, 'close', 2.4); setMood(CU.i, 'laugh', 2); }
+  if (S_.n[h] >= S_.nh[h]) {
+    S_.busy = 1;
+    if (h === 0) S_.swapIn = .22; // let the last arils fall, then the halves trade places
+    else { S_.parkIn = .3; setTimeout(() => { if (CU.phase === 'spoon') { say(CU.i, st.full, 'close', 3); setMood(CU.i, 'happy', 2.6); } }, CU.surprise === 'cluster' ? 1300 : 350); }
+  }
+}
+function updateSpoon(dt) {
+  const S_ = CU.sp, st = STALLS[CU.i], po = POUR[st.fx];
+  S_.age += dt; if (S_.busy > 0 && CU.phase === 'spoon' && !S_.swapIn && !S_.parkIn && S_.n[S_.act] < S_.nh[S_.act]) S_.busy -= dt;
+  for (const p of CU.pose) if (p) p.t += dt; CU.bpose.t += dt;
+  if (S_.swapIn > 0 && (S_.swapIn -= dt) <= 0) { S_.swapIn = 0; moveHalf(0, 'plate'); moveHalf(1, 'bowl'); S_.act = 1; S_.busy = .58; A.swoosh(false); }
+  if (S_.parkIn > 0 && (S_.parkIn -= dt) <= 0) { S_.parkIn = 0; moveHalf(0, 'plate2', .5); moveHalf(1, 'plate2', .6); A.swoosh(false); }
+  CU.plateA += ((CU.phase === 'taste' || CU.phase === 'leave' ? 0 : 1) - CU.plateA) * Math.min(1, dt * 6);
+  const g = S_.B * 17;
+  for (let q = S_.live.length - 1; q >= 0; q--) {
+    const o = S_.live[q]; if (o.delay > 0) { o.delay -= dt; continue; }
+    o.vy += g * dt; o.x += o.vx * dt; o.y += o.vy * dt; o.rot += o.vr * dt;
+    const lim = S_.B * U0; if (Math.abs(o.x) > lim) { o.x = Math.sign(o.x) * lim; o.vx = -o.vx * .4; }
+    const s = surfAt(o.x) - o.r * .4;
+    if (o.y < s) continue;
+    o.y = s; if (!o.hits) land(o);
+    if (o.vy > S_.B * 1.3 && o.hits < 3 && !o.big) { o.hits++; o.vy = -o.vy * po.rest * rnd(.6, 1.1); o.vx = o.vx * .6 + rnd(-1, 1) * S_.B * .7 * po.rest; o.vr *= .6; }
+    else {
+      o.hits = Math.max(1, o.hits); o.vy = 0;
+      const sl = (surfAt(o.x + 2) - surfAt(o.x - 2)) / 4; o.vx += sl * g * .45 * dt; o.vx *= Math.pow(po.fric, dt * 60); o.vr = o.vx / o.r; o.roll += dt;
+      if ((Math.abs(o.vx) < S_.B * .12 && o.roll > .06) || o.roll > .6 || o.big) {
+        const tx = colX(restCol(o.x, S_.area * o.m)); // still a slope to roll down? keep rolling toward its rest
+        if (Math.abs(tx - o.x) > S_.B * .1 && o.roll < 1 && !o.big) o.vx = Math.sign(tx - o.x) * Math.max(Math.abs(o.vx), S_.B * .7); else settleAt(q);
+      }
+    }
+  }
+  if (CU.phase === 'spoon' && S_.busy <= 0) { S_.dripAcc += dt * po.drip * .7 * Q(); while (S_.dripAcc > 1) { S_.dripAcc--; addDrip(); } }
+  const py = poolY();
+  for (let q = S_.drips.length - 1; q >= 0; q--) { const d = S_.drips[q]; d.vy += g * dt; d.y += d.vy * dt; const end = S_.juice > .02 ? Math.min(py, surfAt(d.x)) : surfAt(d.x); if (d.y > end) { S_.drips.splice(q, 1); if (S_.juice > .02 && d.y > py - 1) S_.rip.push({ x: d.x, y: py, t: 0 }); } }
+  for (const r of S_.rip) r.t += dt; S_.rip = S_.rip.filter(r => r.t < .55);
+  const tgt = po.pool * Math.pow((S_.n[0] + S_.n[1]) / S_.N, .7); S_.juice += (tgt - S_.juice) * Math.min(1, dt * 1.5);
+  if (CU.phase === 'spoon' && S_.n[0] + S_.n[1] >= S_.N) { S_.endT += dt; if ((!S_.live.length && S_.endT > .9) || S_.endT > 2) { while (S_.live.length) settleAt(S_.live.length - 1); setPhase('scoop'); } }
+  if (CU.phase === 'scoop') {
+    if (CU.pt > .42 && !S_.scr) { S_.scr = true; A.scrape(); CU.bj.vel += 2; }
+    if (CU.pt > 1.05 && !CU.bit) { CU.bit = true; bite(); }
+    if (CU.pt > 1.3) taste();
+  }
+}
+function scoopState() { // the spoon digs in, lifts a heaped spoonful and brings it right up to the camera
+  const t = CU.pt, b = bowlNow(), B = CU.sp.B * b.s, L = spoonLayout(), r = L.rA;
+  const K = [[0, { x: L.ax + r * 1.1, y: L.ay - r * 1.25, a: -.9, s: 1 }], [.3, { x: b.x + B * .3, y: b.y - B * .8, a: -1.05, s: 1 }], [.5, { x: b.x + B * .12, y: b.y + B * .04, a: -1.15, s: 1 }], [.62, { x: b.x + B * .12, y: b.y + B * .06, a: -1.2, s: 1 }], [.95, { x: W / 2, y: H * .48, a: -1.45, s: 1.3 }], [1.2, { x: W / 2, y: H * .64, a: -1.56, s: 3.6 }]];
+  let k = 0; while (k < K.length - 2 && t > K[k + 1][0]) k++;
+  const [t0, P0] = K[k], [t1, P1] = K[k + 1], e = easeInOut(clamp((t - t0) / (t1 - t0), 0, 1));
+  return { x: lerp(P0.x, P1.x, e), y: lerp(P0.y, P1.y, e), a: lerp(P0.a, P1.a, e), r, sc: lerp(P0.s, P1.s, e), load: t > .55, inside: t > .34 && t < .66, alpha: clamp(1 - (t - 1.06) / .14, 0, 1) };
+}
+function bite() {
+  const st = STALLS[CU.i], F = SPR.face[CU.i], k = spoonLayout().rA / F.R;
+  A.crunch(st.inner.bite); buzz([30, 20, 60]); G.trauma = Math.max(G.trauma, .55); G.flash = RM ? 0 : .3; G.flashC = '255,226,214'; G.hitstop = RM ? 0 : .06;
+  for (let q = Math.round(18 * Q()); q > 0; q--) { const an = rnd(TAU), v = rnd(220, 720); P.bits.push({ x: W / 2 + rnd(-20, 20), y: H * .62, vx: Math.cos(an) * v, vy: Math.sin(an) * v - 220, rot: rnd(TAU), vr: rnd(-8, 8), s: k * rnd(2.4, 3.8), life: .6, max: .6, i: CU.i, k: (Math.random() * 4) | 0 }); }
+  drops(W / 2, H * .62, Math.round(50 * st.juicy), 1400, -Math.PI / 2, TAU, 1.5);
+  for (let q = 3 + Math.round(st.juicy * 2); q > 0; q--) splatAt(rnd(W * .08, W * .92), rnd(H * .1, H * .75), rnd(1, 1.8));
+  varietyBurst(st.fx, W / 2, H * .55, spoonLayout().rA * .8, .7);
+}
 
 function taste() {
-  if (CU.phase !== 'eat') return;
+  if (CU.phase !== 'scoop') return;
   const i = CU.i, st = STALLS[i];
   setPhase('taste');
-  CU.cy.t = H * (W < 700 ? .3 : .34);
-  const rt = Math.min(CU.Rf, H * .21); CU.rr.t = rt / CU.R; CU.sep.t = rt * 1.1;
-  const first = !G.tasted[i]; G.tasted[i] = true; G.plate[i] = CU.arils; SPR.plate[i] = null; updateProgress(first ? i : -1);
+  CU.bpose = { a: bowlNow(), key: 'taste', t: 0, d: .6 }; moveHalf(0, 'side', .6); moveHalf(1, 'side', .6);
+  CU.cy.t = bowlOf('taste').y;
+  const first = !G.tasted[i]; G.tasted[i] = true; G.plate[i] = CU.arils; G.bowl[i] = { B: CU.sp.B, arl: CU.sp.arl, h: CU.sp.h, fl: CU.sp.fl, cols: CU.sp.cols, heap: CU.sp.heap, juice: CU.sp.juice, gold: CU.sp.gold, i }; SPR.plate[i] = null; updateProgress(first ? i : -1);
   ui.vName.textContent = st.variety; ui.vWho.textContent = 'from ' + st.grower;
   ui.vWord.textContent = st.taste < .25 ? 'Şirin · sweet' : st.taste > .7 ? 'Turş · sour' : 'Şirin-turş · sweet-sour';
   ui.vFact.textContent = st.fact;
@@ -1597,8 +1849,8 @@ function leaveClose() {
   for (const sp of P.splats) sp.life = Math.min(sp.life, 1.3);
 }
 function finishLeave() {
-  const i = CU.i; G.mode = 'fair'; CU.i = -1; CU.phase = '';
-  ui.progress.classList.remove('off');
+  const i = CU.i; G.mode = 'fair'; CU.i = -1; CU.phase = ''; CU.sp = null;
+  ui.progress.classList.remove('off'); ui.hintText.hidden = false;
   ui.hintText.textContent = W < 700 ? 'Swipe to stroll the fair · tap a pomegranate' : 'Drag or use ← → to stroll · click a pomegranate';
   ui.hint.classList.remove('off');
   if (G.tasted.every(Boolean) && G.winner < 0) { showVote(); return; }
@@ -1607,9 +1859,21 @@ function finishLeave() {
   G.greeted = -1;
 }
 
+function tableEdge() { // the tabletop's far edge sits a little above whatever stands on it
+  if (!CU.sp) return CU.cy.v + CU.R * .15;
+  const L = spoonLayout();
+  if (CU.bpose && CU.bpose.key === 'taste') return bowlOf('taste').y - L.bw * .3;
+  return W > H * 1.1 ? L.by - L.bw * .25 : Math.min(L.py - L.rP * .55, L.by - L.bw * .25);
+}
+function focusPt() { // where the warm light pools on the table
+  if (!CU.sp || !CU.bpose) return { x: CU.cx.v + CU.R * .08, y: CU.cy.v + CU.R * 1.08 };
+  const b = bowlNow(); return { x: b.x, y: b.y + CU.sp.B * b.s * .62 };
+}
 function updateClose(dt) {
   const st = STALLS[CU.i]; CU.pt += dt;
-  for (const s of [CU.cx, CU.cy, CU.sx, CU.sy, CU.gap, CU.theta, CU.sep, CU.rr, CU.needle]) s.step(dt);
+  for (const s of [CU.cx, CU.cy, CU.sx, CU.sy, CU.gap, CU.theta, CU.sep, CU.rr, CU.needle, CU.spoon, CU.hsq, CU.bj]) s.step(dt);
+  CU.tab.t = tableEdge(); if (!CU.tab.v) CU.tab.set(CU.tab.t); CU.tab.step(dt);
+  const fo = focusPt(), q = 1 - Math.exp(-dt * 3); CU.lp = CU.lp ? { x: lerp(CU.lp.x, fo.x, q), y: lerp(CU.lp.y, fo.y, q) } : fo;
   if (CU.phase === 'lift') { CU.fly = Math.min(1, CU.fly + dt / .6); if (CU.fly >= 1) setPhase('squeeze'); }
   if (CU.phase === 'leave') { CU.fly = Math.max(0, CU.fly - dt / .45); if (CU.fly <= 0) finishLeave(); return; }
   if (CU.phase === 'squeeze') {
@@ -1625,12 +1889,27 @@ function updateClose(dt) {
     if (CU.auto) CU.pull += dt * 1.6 / st.skin;
     const p = Math.min(CU.pull, 1); CU.gap.t = (CU.pulling || CU.auto) ? CU.R * .32 * easeOut(p) : 0;
     if ((CU.pulling || CU.auto) && p > .05) { CU.creakAcc += dt * (6 + 40 * p) * (st.skin > 1.3 ? 1.5 : 1); while (CU.creakAcc > 1) { CU.creakAcc--; A.creak(.3 + p * .7); } }
-    if (p > .45) { CU.leakAcc += dt * 26 * p * st.juicy; while (CU.leakAcc > 1) { CU.leakAcc--; drops(CU.cx.v + rnd(-3, 3), CU.cy.v + rnd(-CU.R * .7, CU.R * .7), 1, 220, Math.PI / 2, 2, .7); } }
+    if (p > .45) {
+      CU.leakAcc += dt * 26 * p * st.juicy; while (CU.leakAcc > 1) { CU.leakAcc--; drops(CU.cx.v + rnd(-3, 3), CU.cy.v + rnd(-CU.R * .7, CU.R * .7), 1, 220, Math.PI / 2, 2, .7); }
+      for (const s of CU.streaks) s.len = Math.min(s.max, s.len + dt * s.sp * p * 1.4); // juice runs down the rind
+      CU.puddle = Math.min(1, CU.puddle + dt * .09 * CU.streaks.length * p);
+    }
     if (CU.pull >= 1) { CU.pulling = false; CU.auto = false; snapOpen(); }
   }
-  if (CU.phase === 'eat' || CU.phase === 'opening' || CU.phase === 'taste') {
-    CU.glintAcc += dt * 7; const F = SPR.face[CU.i];
+  if (CU.fount > 0) { // surprise: the fruit was so full it spouts
+    CU.fount -= dt; drops(CU.cx.v + rnd(-6, 6), CU.cy.v - CU.R * .3, 3, 1700, -Math.PI / 2, .22, 1.3);
+    if (Math.random() < dt * 6) splatAt(rnd(W * .1, W * .9), rnd(H * .05, H * .4), rnd(.9, 1.5)); if (Math.random() < dt * 8) A.splash(.5);
+  }
+  if (CU.phase === 'reveal') { CU.puddle = Math.min(1, CU.puddle + dt * .08 * st.inner.wet); if (CU.pt > 1.4) startSpoon(); }
+  if (CU.sp) updateSpoon(dt);
+  const F = SPR.face[CU.i];
+  if (CU.phase === 'reveal') {
+    CU.glintAcc += dt * 7 * Q();
     while (CU.glintAcc > 1) { CU.glintAcc--; const h = Math.random() < .5 ? 0 : 1, g = halfGeo(h), a = F.arils[(Math.random() * F.arils.length) | 0], k = g.r / F.R; glint(g.x + (a.x * g.m - F.Ar * .3) * k * g.s, g.y + (a.y - F.Ar * .3) * k, .8); }
+  } else if (CU.sp && CU.sp.settled > 0) { // light catches the wet heap
+    CU.glintAcc += dt * 3 * Q(); const S_ = CU.sp, b = bowlNow();
+    while (CU.glintAcc > 1) { CU.glintAcc--; const x = rnd(-.7, .7) * S_.B; glint(b.x + x * b.s, b.y + (surfAt(x) + rnd(0, S_.arl * 2)) * b.s, .7); }
+    if (S_.gold && Math.random() < dt * 2.5) glint(b.x + S_.gold.x * b.s, b.y + S_.gold.y * b.s, 1.3);
   }
   if (CU.phase === 'taste') {
     const v = clamp(CU.needle.v, 0, 1); ui.needle.style.left = (v * 100).toFixed(2) + '%';
@@ -1638,21 +1917,220 @@ function updateClose(dt) {
   }
 }
 
+/* ---------- drawing the close-up ---------- */
+function heartMark(c, i, x, y, r, sxs = 1) { // surprise: the pith walls meet in a heart
+  const st = STALLS[i], s = r * .42;
+  c.save(); c.translate(x, y); c.scale(sxs, 1);
+  const path = () => { c.beginPath(); c.moveTo(0, s * .9); c.bezierCurveTo(-s * 1.25, s * .1, -s * .95, -s * 1, 0, -s * .38); c.bezierCurveTo(s * .95, -s * 1, s * 1.25, s * .1, 0, s * .9); };
+  soft(c, 0, 0, s * 1.7, 'rgba(255,230,200,.35)');
+  path(); c.fillStyle = rgba(st.inner.wallC, .3); c.fill();
+  c.lineJoin = 'round'; c.strokeStyle = st.inner.wallC; c.lineWidth = r * .07; c.stroke();
+  path(); c.strokeStyle = 'rgba(255,250,236,.65)'; c.lineWidth = r * .014; c.stroke();
+  c.restore();
+}
+function faceSprite(i, r, arr, mir, heart, f) {
+  if (!f) { const [c, x] = spriteCanvas(r * 2 + 4, r * 2 + 4); f = { c, x, r }; } else f.x.clearRect(0, 0, f.c.width, f.c.height);
+  drawFace(f.x, i, r + 2, r + 2, r, 1, arr, mir); if (heart) heartMark(f.x, i, r + 2, r + 2, r); f.dirty = false; return f;
+}
+function faceImg(h) { const f = CU.fc[h]; if (!f || f.dirty) CU.fc[h] = faceSprite(CU.i, Math.ceil(CU.Rf), CU.arils[h], h ? -1 : 1, CU.surprise === 'heart', f); return CU.fc[h]; }
+function drawHalf(c, i, p, f, sq = 0) { // a cut half at any turn: phi > 0 turns the cut face down (rind dome on top), phi < 0 face up (dome below)
+  const r = p.r, up = p.phi > 0, cf = Math.max(.02, Math.abs(Math.cos(p.phi))), k = r / f.r, low = p.y + (up ? r * cf : r);
+  c.save();
+  if (sq) { c.translate(p.x, low); c.scale(1 + .1 * sq, 1 - .15 * sq); c.translate(-p.x, -low); }
+  if (!up) shadow(c, p.x, p.y, r, .8);
+  c.save(); c.beginPath(); if (up) c.rect(p.x - r * 1.3, p.y - r * 2.4, r * 2.6, r * 2.4); else c.rect(p.x - r * 1.3, p.y, r * 2.6, r * 1.4); c.clip();
+  drawFruit(c, i, p.x, p.y, r * .99, 1, 1, 0); c.restore();
+  c.save(); c.translate(p.x, p.y); c.scale(1, cf);
+  const d = (f.r + 2) * k; c.drawImage(f.c, -d, -d, d * 2, d * 2);
+  if (up) { c.fillStyle = `rgba(40,4,10,${.42 * Math.min(1, p.phi)})`; c.beginPath(); c.arc(0, 0, r, 0, TAU); c.fill(); } // turned down, the face falls into its own shade
+  c.restore(); c.restore();
+}
+function drawPlate(c, x, y, r, a) {
+  c.save(); c.globalAlpha = a;
+  c.save(); c.translate(x + r * .35, y + r * .2); c.scale(1, .26); soft(c, 0, 0, r * 1.9, 'rgba(42,14,8,.36)'); c.restore(); c.save(); c.translate(x + r * .06, y + r * .12); c.scale(1, .24); soft(c, 0, 0, r * 1.5, 'rgba(26,6,3,.4)'); c.restore();
+  c.fillStyle = '#efe3cc'; c.beginPath(); c.ellipse(x, y, r * 1.42, r * .34, 0, 0, TAU); c.fill();
+  c.fillStyle = '#e0cfae'; c.beginPath(); c.ellipse(x, y - r * .02, r * 1.02, r * .23, 0, 0, TAU); c.fill();
+  c.strokeStyle = '#2f4a6e'; c.lineWidth = Math.max(1.2, r * .035); c.beginPath(); c.ellipse(x, y, r * 1.22, r * .29, 0, 0, TAU); c.stroke();
+  c.fillStyle = 'rgba(255,252,240,.6)'; c.beginPath(); c.ellipse(x - r * .7, y - r * .14, r * .35, r * .05, -.08, 0, TAU); c.fill();
+  c.restore();
+}
+function drawSpoon(c, x, y, a, r, load = false, sc = 1, alpha = 1) {
+  if (alpha <= 0) return;
+  c.save(); c.globalAlpha = alpha; c.translate(x, y); c.rotate(a); c.scale(sc, sc);
+  const L = r * 2.4, w = r * .07, hr = r * .3, hy = r * .21;
+  c.fillStyle = 'rgba(30,8,5,.16)'; c.beginPath(); c.ellipse(r * .1, r * .14, hr, hy, 0, 0, TAU); c.fill();
+  const hg = c.createLinearGradient(0, -w * 1.5, 0, w * 1.5); hg.addColorStop(0, '#f0c48a'); hg.addColorStop(.45, '#bf8446'); hg.addColorStop(1, '#6d401f');
+  c.fillStyle = hg; c.beginPath(); c.moveTo(hr * .7, -w * .8); c.quadraticCurveTo(L * .5, -w * 1.05, L, -w * 1.5); c.arc(L, 0, w * 1.5, -Math.PI / 2, Math.PI / 2); c.quadraticCurveTo(L * .5, w * 1.05, hr * .7, w * .8); c.closePath(); c.fill();
+  c.strokeStyle = 'rgba(96,52,22,.35)'; c.lineWidth = Math.max(.6, r * .008);
+  for (let q = -1; q <= 1; q++) { c.beginPath(); c.moveTo(hr * .95, q * w * .45); c.quadraticCurveTo(L * .55, q * w * .6 + w * .2, L * .97, q * w * .75); c.stroke(); }
+  const g = c.createRadialGradient(-hr * .35, -hy * .4, hr * .1, 0, 0, hr * 1.1);
+  if (load) { g.addColorStop(0, '#b47038'); g.addColorStop(.7, '#8a4e24'); g.addColorStop(1, '#e8b47a'); } else { g.addColorStop(0, '#f6d29e'); g.addColorStop(.55, '#c8894a'); g.addColorStop(1, '#7a4822'); }
+  c.fillStyle = g; c.beginPath(); c.ellipse(0, 0, hr, hy, 0, 0, TAU); c.fill();
+  if (load) { // a heaped spoonful, glistening
+    const sp = SPR.aril[CU.i], k = CU.sp ? CU.sp.k : .6, rr = mulberry(31);
+    c.fillStyle = rgba(STALLS[CU.i].arilC.deep, .9); c.beginPath(); c.ellipse(0, 0, hr * .86, hy * .8, 0, 0, TAU); c.fill();
+    c.save(); c.rotate(-a); // the heap stands up in the spoon whichever way it points
+    for (let q = 0; q < 16; q++) { const row = q < 7 ? 0 : q < 12 ? 1 : 2, s = sp[(rr() * 4) | 0], d = s.size * k, ax = (rr() - .5) * hr * (1.45 - row * .45), ay = hy * (.25 - row * .5) + (rr() - .5) * hy * .4; c.drawImage(arilBin(s, rr() * TAU), ax - d / 2, ay - d / 2, d, d); }
+    c.restore();
+  }
+  c.fillStyle = 'rgba(255,248,230,.5)'; c.beginPath(); c.ellipse(-hr * .3, -hy * .45, hr * .36, hy * .15, -.2, 0, TAU); c.fill();
+  c.restore();
+}
+function drawBowl(c, x, y, s, b, mid, jig = 0) { // a Lahıc-style engraved copper bowl; b holds the heap in bowl-local pixels (B = rim half-width)
+  const B = b.B, bh = B * .38, jx = 1 + .02 * jig, jy = 1 - .03 * jig;
+  c.save(); c.translate(x, y + jig * B * .012 * s); c.scale(s * jx, s * jy);
+  c.save(); c.translate(B * .3, B * .9); c.scale(1, .18); soft(c, 0, 0, B * 1.05, 'rgba(42,14,8,.38)'); c.restore(); c.save(); c.translate(B * .06, B * .87); c.scale(1, .14); soft(c, 0, 0, B * .7, 'rgba(26,6,3,.6)'); c.restore();
+  const ig = c.createLinearGradient(0, -bh, 0, bh); ig.addColorStop(0, '#d98a4e'); ig.addColorStop(.5, '#8a3f1c'); ig.addColorStop(1, '#3a1408');
+  c.fillStyle = ig; c.beginPath(); c.ellipse(0, 0, B, bh, 0, 0, TAU); c.fill();
+  c.strokeStyle = '#f2b981'; c.lineWidth = B * .05; c.beginPath(); c.ellipse(0, 0, B * .975, bh * .95, 0, Math.PI, TAU); c.stroke();
+  const bi = b.i !== undefined ? b.i : CU.i, st = STALLS[bi], C = st.arilC, j = b.juice, ks = b.arl / SPR.face[bi].Ar;
+  let py = 0, prx = 0, pry = 0;
+  if (j > .015) { // the juice pool the heap sits in
+    py = lerp(.53, .03, j) * B; const v = Math.pow(clamp((py / B - .08) / .45, 0, 1), 1.25); prx = Math.sqrt(1 - v) * B * .96; pry = prx * .38;
+    const pg = c.createLinearGradient(0, py - pry, 0, py + pry); pg.addColorStop(0, rgba(C.deep, .96)); pg.addColorStop(.55, rgba(C.base, .94)); pg.addColorStop(1, rgba(C.deep, .96));
+    c.fillStyle = pg; c.beginPath(); c.ellipse(0, py, prx, pry, 0, 0, TAU); c.fill();
+  }
+  if (b.h) { // the body of the pile, shadowed between the arils
+    c.beginPath(); const n = b.cols; c.moveTo(-U0 * B, b.fl[0]);
+    for (let q = 0; q < n; q++) c.lineTo(U0 * (2 * (q + .5) / n - 1) * B, b.fl[q] - b.h[q] + b.arl * .3);
+    c.lineTo(U0 * B, b.fl[n - 1]); for (let q = n - 1; q >= 0; q--) c.lineTo(U0 * (2 * (q + .5) / n - 1) * B, b.fl[q]); c.closePath();
+    const hg = c.createLinearGradient(0, -B * .45, 0, B * .5); hg.addColorStop(0, rgba(C.base, .9)); hg.addColorStop(1, rgba(C.deep, .95)); c.fillStyle = hg; c.fill();
+  }
+  c.drawImage(b.heap, -B, -B * .8, B * 2, B * 1.6);
+  if (b.gold) { const gs = goldSprite(bi), d = gs.size * ks * 1.1; c.drawImage(arilBin(gs, b.gold.rot), b.gold.x - d / 2, b.gold.y - d / 2, d, d); }
+  if (b.live) for (const o of b.live) {
+    if (o.delay > 0) continue;
+    if (o.gold) { const gs = goldSprite(bi), d = gs.size * ks * 1.1; c.drawImage(arilBin(gs, o.rot), o.x - d / 2, o.y - d / 2, d, d); continue; }
+    for (const a of arilsOf(o)) { const sp = SPR.aril[bi][a.k], d = sp.size * ks; c.drawImage(arilBin(sp, a.rot), a.x - d / 2, a.y - d / 2, d, d); }
+  }
+  if (j > .015) { // gloss and a little tint where the heap dips into the pool
+    c.save(); c.beginPath(); c.ellipse(0, py, prx, pry, 0, 0, TAU); c.clip();
+    c.fillStyle = rgba(C.base, .16); c.fillRect(-prx, py - pry, prx * 2, pry * 2);
+    c.fillStyle = 'rgba(255,236,230,.32)'; c.beginPath(); c.ellipse(-prx * .45, py - pry * .62, prx * .3, pry * .09, -.05, 0, TAU); c.fill(); // the lamp, reflected
+    c.strokeStyle = 'rgba(255,226,226,.55)'; c.lineWidth = Math.max(1, B * .012); c.beginPath(); c.ellipse(0, py + pry * .08, prx * .97, pry * .95, 0, Math.PI * 1.08, Math.PI * 1.92); c.stroke();
+    if (b.rip) for (const r of b.rip) { const k = r.t / .55, rr = B * (.02 + .12 * k); c.strokeStyle = `rgba(255,230,230,${.5 * (1 - k)})`; c.lineWidth = 1; c.beginPath(); c.ellipse(r.x, r.y, rr, rr * .38, 0, 0, TAU); c.stroke(); }
+    c.restore();
+  }
+  if (b.drips) { c.fillStyle = C.base; for (const d of b.drips) { const l = Math.min(4, 1 + d.vy * .006); c.beginPath(); c.ellipse(d.x, d.y, B * .012 * d.l, B * .012 * d.l * l, 0, 0, TAU); c.fill(); } }
+  if (mid) { c.save(); c.scale(1 / (s * jx), 1 / (s * jy)); c.translate(-x, -y - jig * B * .012 * s); mid(c); c.restore(); }
+  // the body, its engraved band, the lip
+  c.beginPath(); c.ellipse(0, 0, B, bh, 0, 0, Math.PI);
+  c.bezierCurveTo(-B, B * .48, -B * .64, B * .76, -B * .3, B * .78); c.lineTo(B * .3, B * .78); c.bezierCurveTo(B * .64, B * .76, B, B * .48, B, 0); c.closePath();
+  const bg = c.createLinearGradient(-B, 0, B, 0); bg.addColorStop(0, '#6e3416'); bg.addColorStop(.16, '#d98e54'); bg.addColorStop(.3, '#f8cf9e'); bg.addColorStop(.46, '#c47234'); bg.addColorStop(.78, '#7c3616'); bg.addColorStop(1, '#4a1c0b');
+  c.fillStyle = bg; c.fill();
+  const vg = c.createLinearGradient(0, bh, 0, B * .8); vg.addColorStop(0, 'rgba(40,10,0,0)'); vg.addColorStop(1, 'rgba(40,10,0,.45)'); c.fillStyle = vg; c.fill();
+  c.fillStyle = '#7a3a18'; c.beginPath(); c.moveTo(-B * .3, B * .77); c.lineTo(B * .3, B * .77); c.lineTo(B * .34, B * .86); c.lineTo(-B * .34, B * .86); c.closePath(); c.fill();
+  for (const [oy, rx] of [[B * .17, .94], [B * .3, .86]]) { c.strokeStyle = 'rgba(72,24,8,.55)'; c.lineWidth = Math.max(.8, B * .01); c.beginPath(); c.ellipse(0, oy, B * rx, bh * .96, 0, Math.PI * .1, Math.PI * .9); c.stroke(); c.strokeStyle = 'rgba(255,214,160,.3)'; c.beginPath(); c.ellipse(0, oy + B * .008, B * rx, bh * .96, 0, Math.PI * .1, Math.PI * .9); c.stroke(); }
+  for (let q = 0; q < 11; q++) { // a row of engraved almond leaves
+    const an = Math.PI * (.16 + q * .068), ex = Math.cos(an) * B * .9, ey = B * .235 + Math.sin(an) * bh * .96;
+    c.save(); c.translate(ex, ey); c.rotate(an - Math.PI / 2); c.fillStyle = 'rgba(72,24,8,.5)'; c.beginPath(); c.ellipse(0, 0, B * .022, B * .042, 0, 0, TAU); c.fill(); c.fillStyle = 'rgba(255,214,160,.32)'; c.beginPath(); c.ellipse(B * .006, -B * .006, B * .01, B * .026, 0, 0, TAU); c.fill(); c.restore();
+  }
+  c.strokeStyle = '#f9cf9c'; c.lineWidth = B * .055; c.beginPath(); c.ellipse(0, 0, B * .975, bh * .95, 0, 0, Math.PI); c.stroke();
+  c.strokeStyle = 'rgba(90,30,10,.5)'; c.lineWidth = Math.max(1, B * .012); c.beginPath(); c.ellipse(0, B * .03, B * .985, bh * .97, 0, Math.PI * .04, Math.PI * .96); c.stroke();
+  c.fillStyle = 'rgba(255,244,222,.5)'; c.beginPath(); c.ellipse(-B * .52, B * .45, B * .05, B * .2, -.35, 0, TAU); c.fill();
+  c.restore();
+}
+function pudGeo() { // uneven edge and stray drops, one set per crack
+  const r = mulberry((Math.random() * 1e9) | 0), w = [], drops = [];
+  for (let k = 2; k <= 6; k++) w.push([k, .22 / k ** 1.2 * (.5 + r()), r() * TAU, (r() - .5) * 1.4]);
+  const lobes = []; for (let k = 0; k < 3; k++) lobes.push([r() * TAU, .1 + r() * .16, .22 + r() * .22]); // tongues where the juice ran further
+  for (let k = 0; k < 7; k++) drops.push({ a: r() * TAU, d: 1.08 + r() * .3, s: .018 + r() * .03, at: .2 + r() * .7 });
+  return { w, lobes, drops, amp: 1 };
+}
+function pudPath(c, x, y, rx, ry, P, t, sc = 1) {
+  c.beginPath();
+  for (let j = 0; j <= 64; j++) {
+    const th = j / 64 * TAU; let f = 1 + .012 * Math.sin(3 * th + t * 2.3);
+    for (const [k, a, ph, v] of P.w) f += a * P.amp * Math.sin(k * th + ph + v * t * .4);
+    for (const [l, a, wd] of P.lobes) { const d = Math.atan2(Math.sin(th - l), Math.cos(th - l)) / wd; f += a * P.amp * Math.exp(-d * d); }
+    const co = Math.cos(th), si = Math.sin(th), px = x + Math.sign(co) * Math.abs(co) ** .85 * rx * f * sc, py = y + Math.sign(si) * Math.abs(si) ** .85 * ry * f * sc; // blunt, puddle-like ends
+    j ? c.lineTo(px, py) : c.moveTo(px, py);
+  }
+  c.closePath();
+}
+function drawPuddle(c) { // juice that ran down the rind, pooled on the table
+  const a = CU.sp ? Math.max(0, 1 - CU.sp.age / .5) : 1; if (CU.puddle < .01 || a <= 0) return;
+  const C = STALLS[CU.i].arilC, R = CU.R, p = CU.puddle, x = CU.cx.v + R * .08, y = CU.cy.v + R * 1.08, rx = R * (.22 + .9 * p), ry = rx * .19;
+  const P = CU.pud || (CU.pud = pudGeo()), t = RM ? 0 : G.t; P.amp = .45 + .7 * p;
+  c.save(); c.globalAlpha = a;
+  pudPath(c, x, y + ry * .08, rx, ry, P, t, 1.12); c.fillStyle = 'rgba(40,10,4,.2)'; c.fill(); // soaked wood past the edge
+  for (const d of P.drops) { // drops that splashed past the edge
+    if (p < d.at) continue;
+    const s = R * d.s * Math.min(1, (p - d.at) * 6), dx = x + Math.cos(d.a) * rx * d.d * 1.04, dy = y + Math.sin(d.a) * ry * d.d * 1.25;
+    c.fillStyle = rgba(C.deep, .95); c.beginPath(); c.ellipse(dx, dy, s, s * .55, 0, 0, TAU); c.fill();
+    c.fillStyle = rgba(C.base, .9); c.beginPath(); c.ellipse(dx, dy + s * .08, s * .7, s * .36, 0, 0, TAU); c.fill();
+    c.fillStyle = 'rgba(255,246,240,.85)'; c.beginPath(); c.ellipse(dx - s * .3, dy - s * .2, s * .26, s * .12, 0, 0, TAU); c.fill();
+  }
+  pudPath(c, x, y, rx, ry, P, t); c.fillStyle = rgba(C.deep, .96); c.fill();
+  c.save(); c.clip();
+  const g = c.createLinearGradient(0, y - ry, 0, y + ry); // far side mirrors the warm light, near side shows the juice
+  g.addColorStop(0, rgba(C.hi, .75)); g.addColorStop(.25, rgba(C.base, .95)); g.addColorStop(.7, rgba(C.base, .85)); g.addColorStop(1, rgba(C.deep, .45));
+  pudPath(c, x, y + ry * .06, rx, ry, P, t, .94); c.fillStyle = g; c.fill();
+  for (const hx of CU.open ? [halfGeo(0).x, halfGeo(1).x] : [CU.cx.v]) { // the fruit mirrored in the wet surface
+    c.save(); c.translate(hx, y - ry * .7); c.scale(1, ry * .55 / (R * .4)); const m = c.createRadialGradient(0, 0, 0, 0, 0, R * .4); m.addColorStop(0, rgba(C.deep, .45)); m.addColorStop(1, rgba(C.deep, 0)); c.fillStyle = m; c.fillRect(-R * .4, -R * .4, R * .8, R * .8); c.restore();
+  }
+  c.save(); c.beginPath(); c.rect(x - rx * 2, y + ry * .25, rx * 4, ry * 2); c.clip(); // light caught in the near meniscus
+  pudPath(c, x, y - ry * .04, rx, ry, P, t, .93); c.strokeStyle = rgba(C.hi, .55); c.lineWidth = Math.max(1, ry * .07); c.stroke();
+  c.restore();
+  if (!RM && !CU.sp) for (const s of CU.streaks) { // juice still running in
+    if (s.len < .98) continue;
+    const xs = CU.cx.v + s.side * R * (.3 + .38 * s.out);
+    for (let q = 0; q < 2; q++) { const ph = (G.t * 1.1 + s.k * .37 + q * .5) % 1, rr = R * (.03 + .18 * ph); c.strokeStyle = rgba(C.hi, .4 * (1 - ph)); c.lineWidth = 1.2; c.beginPath(); c.ellipse(xs, y - ry * .3, rr, rr * .2, 0, 0, TAU); c.stroke(); }
+  }
+  const sh = RM ? 0 : Math.sin(G.t * 1.7) * rx * .012; // lamp reflection, a little shimmer
+  c.save(); c.translate(x - rx * .28 + sh, y - ry * .34); c.scale(1, .3);
+  const hs = rx * .42, h = c.createRadialGradient(0, 0, 0, 0, 0, hs); h.addColorStop(0, 'rgba(255,246,240,.8)'); h.addColorStop(.35, 'rgba(255,236,236,.3)'); h.addColorStop(1, 'rgba(255,236,236,0)');
+  c.fillStyle = h; c.fillRect(-hs, -hs, hs * 2, hs * 2); c.restore();
+  c.fillStyle = 'rgba(255,250,246,.9)'; c.beginPath(); c.ellipse(x - rx * .32 + sh, y - ry * .36, rx * .15, ry * .075, -.04, 0, TAU); c.fill();
+  c.beginPath(); c.ellipse(x - rx * .13 + sh, y - ry * .44, rx * .03, ry * .035, 0, 0, TAU); c.fill();
+  c.restore();
+  c.restore();
+}
+function drawStreaks(c, cx, cy, R) { // juice runs from the torn edge down over the rind: tapered, pulled by gravity, darker on the shadow side
+  const C = STALLS[CU.i].arilC, n = CU.seam.length - 1, top = cy - R * 1.2, bot = cy + R * 1.05;
+  c.save(); c.beginPath(); c.ellipse(cx, cy, R * 1.02 + CU.gap.v / 2, R * .97, 0, 0, TAU); c.clip();
+  for (const s of CU.streaks) {
+    if (s.len <= 0) continue;
+    c.save(); c.translate(cx, cy + R); c.rotate(s.side * CU.gap.v / R * .3); c.translate(-cx, -cy - R); // ride the half as it swings open
+    const x0 = cx + s.side * (CU.gap.v / 2 + R * .04) + CU.seam[s.k] * R, y0 = lerp(top, bot, s.k / n), y2 = cy + R * .93, dr = R * (.06 + .3 * s.out);
+    const pt = t => { const u = t * s.len; return [x0 + s.side * dr * u * u + Math.sin(u * 7 + s.k) * R * .007, lerp(y0, y2, u)]; };
+    const N = 18, Lp = [], Rp = [];
+    for (let q = 0; q <= N; q++) {
+      const t = q / N, [px, py] = pt(t), [ax, ay] = pt(Math.max(0, t - .03)), [bx, by] = pt(Math.min(1, t + .03)), tl = Math.hypot(bx - ax, by - ay) || 1;
+      const w = R * (.009 + .022 * t ** 1.4) * (1 + .2 * Math.sin(t * 11 + s.k)), nx = -(by - ay) / tl, ny = (bx - ax) / tl; Lp.push([px, py, nx, ny, w]);
+    }
+    const rib = (f, dx = 0) => { c.beginPath(); Lp.forEach(([px, py, nx, ny, w], q) => q ? c.lineTo(px + nx * w * f + dx, py + ny * w * f) : c.moveTo(px + nx * w * f + dx, py + ny * w * f)); for (let q = N; q >= 0; q--) { const [px, py, nx, ny, w] = Lp[q]; c.lineTo(px - nx * w * f + dx, py - ny * w * f); } c.closePath(); };
+    const [ex, ey] = pt(1), br = R * (.018 + .014 * s.len);
+    rib(1); c.fillStyle = rgba(C.deep, .92); c.fill(); c.beginPath(); c.ellipse(ex, ey + br * .3, br, br * 1.2, 0, 0, TAU); c.fill();
+    rib(.62, -R * .002); c.fillStyle = rgba(C.base, .95); c.fill(); c.beginPath(); c.ellipse(ex - br * .1, ey + br * .2, br * .72, br * .9, 0, 0, TAU); c.fill();
+    const dk = clamp(.1 + .4 * (ex - cx) / R + .25 * (ey - cy) / R, 0, .5); if (dk > .02) { rib(1); c.fillStyle = `rgba(40,0,8,${dk})`; c.fill(); } // the rind's own shading
+    c.strokeStyle = 'rgba(255,232,228,.5)'; c.lineCap = 'round'; c.lineWidth = Math.max(.8, R * .005); c.beginPath(); for (let q = 2; q < N - 1; q++) { const [px, py, nx, , w] = Lp[q]; const hx = px - Math.abs(nx) * w * .42; q > 2 ? c.lineTo(hx, py) : c.moveTo(hx, py); } c.stroke(); // the lit edge catches the lamp
+    c.fillStyle = 'rgba(255,240,240,.8)'; c.beginPath(); c.ellipse(ex - br * .38, ey - br * .15, br * .26, br * .34, -.4, 0, TAU); c.fill();
+    c.restore();
+  }
+  c.restore();
+}
+function stallBowlPose(i) { const fp = featPos(i), Bs = fp.r * 1.25, table = fp.y + fp.r * .97; return { x: sx(fp.x), y: table - Bs * .86, Bs, table, r: fp.r * .62 }; }
+
 function drawClose(c) {
   const i = CU.i, st = STALLS[i];
   const fade = CU.phase === 'lift' ? easeOut(CU.fly) : CU.phase === 'leave' ? CU.fly : 1;
   // shallow depth of field: the fair melts into warm dark, lit from behind the fruit, with fairy-light bokeh
+  if (CU.tab.v) { c.globalAlpha = fade; c.drawImage(L.table, 0, CU.tab.v - H * .02, W, H); c.globalAlpha = 1; }
   const dim = c.createRadialGradient(CU.cx.v, CU.cy.v, Math.min(W, H) * .15, CU.cx.v, CU.cy.v, Math.hypot(W, H) * .62);
   dim.addColorStop(0, `rgba(58,22,14,${.28 * fade})`); dim.addColorStop(1, `rgba(26,8,6,${.78 * fade})`); c.fillStyle = dim; c.fillRect(0, 0, W, H);
-  c.save(); c.globalCompositeOperation = 'lighter';
-  for (const b of BOKEH) {
-    const bx = (b.x * W + G.t * b.v * 9) % (W + 200) - 100, by = b.y * H + Math.sin(G.t * .3 + b.ph) * 8, br = b.r * Math.max(.8, S);
-    c.globalAlpha = b.a * fade * (.75 + .25 * Math.sin(G.t * 1.3 + b.ph));
-    c.drawImage(L.bokeh[b.k], bx - br, by - br, br * 2, br * 2);
+  if (!G.lowQ) {
+    c.save(); c.globalCompositeOperation = 'lighter'; if (CU.tab.v) { c.beginPath(); c.rect(0, 0, W, CU.tab.v + H * .04); c.clip(); }
+    for (const b of BOKEH) {
+      const bx = (b.x * W + G.t * b.v * 9) % (W + 200) - 100, by = b.y * H + Math.sin(G.t * .3 + b.ph) * 8, br = b.r * Math.max(.8, S);
+      c.globalAlpha = b.a * fade * (.75 + .25 * Math.sin(G.t * 1.3 + b.ph));
+      c.drawImage(L.bokeh[b.k], bx - br, by - br, br * 2, br * 2);
+    }
+    c.restore();
   }
-  c.restore();
-  soft(c, CU.cx.v, CU.cy.v - CU.R * .2, Math.max(W, H) * .42 * (.6 + .4 * fade), `rgba(255,200,140,${.26 * fade})`);
-  soft(c, CU.cx.v, CU.cy.v + CU.R * 1.08, CU.R * 1.6, `rgba(255,190,130,${.18 * fade})`);
+  const lp = CU.lp || focusPt();
+  soft(c, lp.x, lp.y - CU.R * 1.3, Math.max(W, H) * .42 * (.6 + .4 * fade), `rgba(255,200,140,${.22 * fade})`); // warm air behind the subject
+  c.save(); c.translate(lp.x, lp.y); c.scale(1, .36); soft(c, 0, 0, CU.R * 2.6, `rgba(255,186,116,${.42 * fade})`); soft(c, 0, 0, CU.R * 1.2, `rgba(255,222,164,${.22 * fade})`); c.restore(); // the light pool
   if (CU.phase === 'lift' || (CU.phase === 'leave' && !CU.open)) {
     const t = CU.phase === 'lift' ? easeOutBack(CU.fly) : easeInOut(CU.fly), tp = CU.phase === 'lift' ? easeOut(CU.fly) : easeInOut(CU.fly);
     const fx = sx(featPos(i).x), x = lerp(fx, CU.cx.v, tp), y = lerp(CU.from.y, CU.cy.v, tp) - Math.sin(tp * Math.PI) * 80 * S, r = lerp(CU.from.r, CU.R, t);
@@ -1660,23 +2138,30 @@ function drawClose(c) {
   }
   if (CU.phase === 'leave') {
     const tp = easeInOut(CU.fly), fp = featPos(i), fx = sx(fp.x);
+    if (CU.sp) { // the bowl and the empty halves go back to the stall
+      const q = stallBowlPose(i), b = bowlNow();
+      for (let h = 0; h < 2; h++) { const p = poseNow(h); drawHalf(c, i, { x: lerp(q.x + (h ? 1 : -1) * q.Bs * 1.3, p.x, tp), y: lerp(q.table - q.r, p.y, tp), r: lerp(q.r, p.r, tp), phi: lerp(-.85, p.phi, tp) }, faceImg(h)); }
+      drawBowl(c, lerp(q.x, b.x, tp), lerp(q.y, b.y, tp), lerp(q.Bs / CU.sp.B, b.s, tp), Object.assign({}, CU.sp, { i }));
+      return;
+    }
     for (let h = 0; h < 2; h++) { const g = halfGeo(h); const x = lerp(fx + (h ? fp.r * .9 : -fp.r * .9), g.x, tp), y = lerp(fp.y + fp.r * .3, g.y, tp), r = lerp(fp.r * .85, g.r, tp); drawFace(c, i, x, y, r, lerp(.55, g.s, tp), CU.arils[h], g.m); }
     return;
   }
   const jit = CU.phase === 'squeeze' && CU.press > .8 ? (CU.press - .8) * 12 : CU.phase === 'crack' ? Math.min(CU.pull, 1) * 3.5 : 0;
   const jx = rnd(-jit, jit), jy = rnd(-jit, jit);
+  if (CU.open) drawPuddle(c);
   if (!CU.open) {
     const cx = CU.cx.v + jx, cy = CU.cy.v + jy, R = CU.R;
-    shadow(c, cx, cy, R * CU.sx.v, 1);
+    shadow(c, cx, cy, R * CU.sx.v, 1); drawPuddle(c);
     if (CU.phase === 'squeeze' || CU.phase === 'lift') {
       drawFruit(c, i, cx, cy, R, CU.sx.v, CU.sy.v, 0);
       if (CU.pressing) { // fingertips pressing in
         const top = cy + R * .97 - R * 1.94 * CU.sy.v; c.fillStyle = 'rgba(40,10,5,.18)'; c.beginPath(); c.ellipse(cx, top + R * .1, R * .35 * CU.sx.v, R * .06, 0, 0, TAU); c.fill();
       }
-    } else drawCracking(c, i, cx, cy, R, CU.gap.v);
+    } else { drawCracking(c, i, cx, cy, R, CU.gap.v); drawStreaks(c, cx, cy, R); }
     if (CU.phase === 'crack' && !CU.pulling && !CU.auto) drawPullGuide(c, cx, cy, R);
     if (CU.phase === 'squeeze' && !CU.pressing && !CU.sqDone) drawPressGuide(c, cx, cy, R);
-  } else {
+  } else if (!CU.sp) {
     for (let h = 0; h < 2; h++) {
       const g = halfGeo(h), x = g.x + jx, y = g.y + jy;
       shadow(c, x, y, g.r, 1);
@@ -1684,10 +2169,27 @@ function drawClose(c) {
       c.save(); c.beginPath(); c.rect(side < 0 ? x + off - g.r * 3 : x + off, y - g.r * 3, g.r * 3, g.r * 6); c.clip(); // the skin cup behind the face
       drawFruit(c, i, x + off, y, g.r * .99, 1, 1, 0); c.restore();
       drawFace(c, i, x, y, g.r, g.s, CU.arils[h], g.m);
+      if (CU.surprise === 'heart') heartMark(c, i, x, y, g.r, g.s);
     }
+  } else {
+    const S_ = CU.sp, L = spoonLayout();
+    if (CU.plateA > .01) drawPlate(c, L.px, L.py + L.rP * .92, L.rP, CU.plateA);
+    for (const h of S_.act ? [0, 1] : [1, 0]) drawHalf(c, i, poseNow(h), faceImg(h), h === S_.act && CU.phase === 'spoon' ? CU.hsq.v : 0);
+    const b = bowlNow(), sc = CU.phase === 'scoop' ? scoopState() : null;
+    S_.i = i; drawBowl(c, b.x, b.y, b.s, S_, sc && sc.inside ? cc => drawSpoon(cc, sc.x, sc.y, sc.a, sc.r, sc.load, sc.sc) : null, CU.bj.v);
+    if (CU.phase === 'spoon') {
+      const L2 = spoonLayout(), r = L2.rA, w = CU.spoon.v, lift = S_.busy > 0 ? r * .4 : 0, bob = RM ? 0 : Math.sin(G.t * 2.2) * r * .03;
+      const pose = u => ({ x: lerp(L2.ax + r * 1.1, L2.ax + r * .58, u), y: lerp(L2.ay - r * 1.25 - lift + bob, L2.ay - r * .99, u), a: lerp(-.9, -.42, u) });
+      if (w > .5 && !RM) for (const u of [.35, .6]) { const g = pose(w * u); drawSpoon(c, g.x, g.y, g.a, r, false, 1, .18); } // a smear of the swing
+      const g = pose(w); drawSpoon(c, g.x, g.y, g.a, r);
+    }
+    if (sc && !sc.inside) drawSpoon(c, sc.x, sc.y, sc.a, sc.r, sc.load, sc.sc, sc.alpha);
   }
 }
-function shadow(c, x, y, r, a) { c.fillStyle = `rgba(30,8,5,${.32 * a})`; c.beginPath(); c.ellipse(x + r * .08, y + r * 1.08, r * .85, r * .14, 0, 0, TAU); c.fill(); }
+function shadow(c, x, y, r, a) { // a broad warm falloff down-right (light from the upper left), then a tight dark contact
+  c.save(); c.translate(x + r * .3, y + r * 1.1); c.scale(1, .2); soft(c, 0, 0, r * 1.35, `rgba(42,14,8,${.34 * a})`); c.restore();
+  c.save(); c.translate(x + r * .06, y + r * 1.07); c.scale(1, .15); soft(c, 0, 0, r * .9, `rgba(26,6,3,${.62 * a})`); c.restore();
+}
 function seamPath(c, cx, cy, R, side, off) {
   c.beginPath(); const top = cy - R * 1.2, bot = cy + R * 1.05, n = CU.seam.length - 1;
   for (let k = 0; k <= n; k++) { const y = lerp(top, bot, k / n), x = cx + off + CU.seam[k] * R; k ? c.lineTo(x, y) : c.moveTo(x, y); }
@@ -1695,29 +2197,50 @@ function seamPath(c, cx, cy, R, side, off) {
 }
 function drawCracking(c, i, cx, cy, R, gap) {
   const st = STALLS[i], n = CU.seam.length - 1, top = cy - R * 1.2, bot = cy + R * 1.05;
-  const ex = (k, side) => cx + side * (gap / 2 + 3) + CU.seam[k] * R, ey = k => lerp(top, bot, k / n);
+  const ey = k => lerp(top, bot, k / n), ex = (k, side) => { const an = side * gap / R * .3, dx = side * (gap / 2 + 3) + CU.seam[k] * R, dy = ey(k) - cy - R; return [cx + dx * Math.cos(an) - dy * Math.sin(an), cy + R + dx * Math.sin(an) + dy * Math.cos(an)]; }; // the torn edges, swung open like the halves
   if (gap > .5) { // the variety's real inside shows through the tear
     c.save(); c.beginPath(); c.ellipse(cx, cy, R * 1.03, R * .97, 0, 0, TAU); c.clip();
-    c.beginPath(); for (let k = 0; k <= n; k++) k ? c.lineTo(ex(k, -1), ey(k)) : c.moveTo(ex(k, -1), ey(k)); for (let k = n; k >= 0; k--) c.lineTo(ex(k, 1), ey(k)); c.clip();
-    c.fillStyle = st.inner.bed ? st.inner.bed[1] : '#3a030e'; c.fillRect(cx - gap - R * .2, top, gap * 2 + R * .4, bot - top);
+    c.beginPath(); for (let k = 0; k <= n; k++) c.lineTo(...ex(k, -1)); for (let k = n; k >= 0; k--) c.lineTo(...ex(k, 1)); c.clip();
+    c.fillStyle = st.inner.bed ? st.inner.bed[1] : '#3a030e'; c.fillRect(cx - gap * 1.5 - R * .5, top, gap * 3 + R, bot - top);
     drawFace(c, i, cx, cy, R * .98, 1, null);
-    const dg = c.createLinearGradient(cx - gap / 2 - R * .12, 0, cx + gap / 2 + R * .12, 0); dg.addColorStop(0, 'rgba(30,0,8,.6)'); dg.addColorStop(.4, 'rgba(30,0,8,0)'); dg.addColorStop(.6, 'rgba(30,0,8,0)'); dg.addColorStop(1, 'rgba(30,0,8,.6)');
-    c.fillStyle = dg; c.fillRect(cx - gap - R * .2, top, gap * 2 + R * .4, bot - top);
+    const dg = c.createLinearGradient(cx - gap / 2 - R * .12 - gap * .6, 0, cx + gap / 2 + R * .12 + gap * .6, 0); dg.addColorStop(0, 'rgba(30,0,8,.6)'); dg.addColorStop(.4, 'rgba(30,0,8,0)'); dg.addColorStop(.6, 'rgba(30,0,8,0)'); dg.addColorStop(1, 'rgba(30,0,8,.6)');
+    c.fillStyle = dg; c.fillRect(cx - gap * 1.5 - R * .5, top, gap * 3 + R, bot - top);
     c.restore();
   }
   const band = R * (st.rind + .035) * Math.min(1, gap / (R * .08));
+  const tf = side => { c.translate(cx, cy + R); c.rotate(side * gap / R * .3); c.translate(-cx, -cy - R); };
   for (const side of [-1, 1]) {
-    c.save(); c.translate(cx, cy + R); c.rotate(side * gap / R * .3); c.translate(-cx, -cy - R);
+    c.save(); tf(side);
     seamPath(c, cx, cy, R, side, side * gap / 2); c.clip();
     drawFruit(c, i, cx + side * gap / 2, cy, R, 1, 1, 0);
-    if (gap > .5) {
+    const rr = mulberry(31 + i * 7 + (side > 0 ? 1 : 0)), P = [], Q = [], f1 = rr() * TAU, f2 = rr() * TAU;
+    for (let k = 0; k <= n; k++) { const t = k / n, x = cx + side * gap / 2 + CU.seam[k] * R, w = band * (.4 + .8 * Math.sin(Math.PI * t)) * (1 + .2 * Math.sin(t * 9 + f1) + .09 * Math.sin(t * 26 + f2)); P.push([x, ey(k)]); Q.push([x + side * w, ey(k)]); } // the pith narrows and swells smoothly, like torn sponge
+    if (gap > .5) { // the torn rind: a pith strip, widest where it faces us, shaded across, ragged where it meets the skin
       c.save(); c.beginPath(); c.ellipse(cx + side * gap / 2, cy, R * 1.02, R * .96, 0, 0, TAU); c.clip();
-      const line = () => { c.beginPath(); for (let k = 0; k <= n; k++) { const x = cx + side * gap / 2 + CU.seam[k] * R; k ? c.lineTo(x, ey(k)) : c.moveTo(x, ey(k)); } };
-      line(); c.lineJoin = 'round'; c.strokeStyle = st.inner.ring[1]; c.lineWidth = band * 2; c.stroke();
-      line(); c.strokeStyle = 'rgba(255,245,225,.45)'; c.lineWidth = band * .5; c.stroke();
-      line(); c.strokeStyle = 'rgba(110,10,28,.75)'; c.lineWidth = 2.5; c.stroke();
+      c.beginPath(); P.forEach(([x, y], k) => k ? c.lineTo(x, y) : c.moveTo(x, y)); for (let k = n; k >= 0; k--) c.lineTo(Q[k][0], Q[k][1]); c.closePath();
+      const rg = st.inner.ring, g = c.createLinearGradient(cx + side * gap / 2, 0, cx + side * (gap / 2 + band * 1.2), 0);
+      g.addColorStop(0, side > 0 ? tone(rg[1], 1.1) : rg[0]); g.addColorStop(.5, rg[1]); g.addColorStop(1, rg[2]); c.fillStyle = g; c.fill();
+      if (side < 0) { c.fillStyle = 'rgba(70,20,12,.2)'; c.fill(); } // this face turns away from the light
+      const vg = c.createLinearGradient(0, cy - R, 0, cy + R); vg.addColorStop(0, 'rgba(255,244,228,.18)'); vg.addColorStop(.45, 'rgba(255,244,228,0)'); vg.addColorStop(1, 'rgba(60,14,8,.42)'); c.fillStyle = vg; c.fill(); // lit at the shoulder, dark where it curves under
+      c.save(); c.clip(); for (let q = 0; q < 7; q++) { const k = 4 + ((rr() * (n - 8)) | 0), [x, y] = P[k]; soft(c, x + side * band * (.25 + rr() * .5), y, band * (.35 + rr() * .4), rgba(rg[2], .3)); } c.restore(); // spongy, uneven pith
+      c.strokeStyle = 'rgba(100,16,22,.3)'; c.lineWidth = 1; c.beginPath(); Q.forEach(([x, y], k) => k ? c.lineTo(x, y) : c.moveTo(x, y)); c.stroke();
       c.restore();
     }
+    c.restore();
+    if (gap > .5) { // torn fibres poke out over the edge
+      c.save(); tf(side); c.lineCap = 'round'; c.strokeStyle = rgba(st.inner.ring[1], .8); c.lineWidth = Math.max(.7, R * .005);
+      c.globalAlpha = .65; c.lineWidth = Math.max(.6, R * .0035);
+      for (let q = 0; q < 6; q++) { const k = 5 + ((rr() * (n - 10)) | 0), [x, y] = P[k], L = band * (.25 + rr() * .7) * Math.min(1, gap / (R * .06)); c.beginPath(); c.moveTo(x + side * band * .1, y); c.quadraticCurveTo(x - side * L * .5, y + (rr() - .5) * L, x - side * L, y + (rr() - .2) * L * .8); c.stroke(); } // a few torn fibres, not a row of stitches
+      c.restore();
+    }
+  }
+  if (gap > R * .01) for (const m of CU.strings) { // membrane threads stretch across the tear until they snap
+    const a = 1 - (gap / R - .01) / m.br; if (a <= 0) continue;
+    const y = ey(m.k), rot = (x, side) => { const an = side * gap / R * .3, dx = x - cx, dy = y - cy - R; return [cx + dx * Math.cos(an) - dy * Math.sin(an), cy + R + dx * Math.sin(an) + dy * Math.cos(an)]; };
+    const [x1, y1] = rot(cx - gap / 2 + CU.seam[m.k] * R, -1), [x2, y2] = rot(cx + gap / 2 + CU.seam[m.k] * R, 1), sg = gap * m.sag;
+    c.save(); c.globalAlpha = Math.min(1, a * 1.5); c.lineCap = 'round';
+    c.strokeStyle = rgba(st.inner.ring[2], .7); c.lineWidth = Math.max(.8, R * .011 * a); c.beginPath(); c.moveTo(x1, y1); c.quadraticCurveTo((x1 + x2) / 2, (y1 + y2) / 2 + sg, x2, y2); c.stroke();
+    c.strokeStyle = 'rgba(255,246,230,.75)'; c.lineWidth = Math.max(.5, R * .004 * a); c.beginPath(); c.moveTo(x1, y1 - .5); c.quadraticCurveTo((x1 + x2) / 2, (y1 + y2) / 2 + sg - .5, x2, y2 - .5); c.stroke();
     c.restore();
   }
 }
@@ -1774,8 +2297,13 @@ function drawStalls(c, t) {
     if (G.mode === 'close' && CU.i === i) continue;
     const fp = featPos(i);
     if (G.tasted[i]) {
-      if (!SPR.plate[i]) { const pw = fp.r * 4.2, ph = fp.r * 2.4, [pc, px] = spriteCanvas(pw, ph), pl = G.plate[i] || [null, null]; drawFace(px, i, pw / 2 - fp.r * .9, ph / 2, fp.r * .85, .55, pl[0]); drawFace(px, i, pw / 2 + fp.r * .9, ph / 2, fp.r * .85, .55, pl[1], -1); SPR.plate[i] = { c: pc, w: pw, h: ph }; }
-      const pt = SPR.plate[i]; c.drawImage(pt.c, X - pt.w / 2, fp.y + fp.r * .3 - pt.h / 2, pt.w, pt.h);
+      if (!SPR.plate[i]) { // the full bowl between its two empty halves
+        const bw = G.bowl[i], Bs = fp.r * 1.25, hr = fp.r * .62, pw = Bs * 2 + hr * 6, ph = Bs * 2.2, [pc, px] = spriteCanvas(pw, ph), table = ph * .9, pl = G.plate[i] || [null, null];
+        for (let h = 0; h < 2; h++) drawHalf(px, i, { x: pw / 2 + (h ? 1 : -1) * Bs * 1.3, y: table - hr, r: hr, phi: -.85 }, faceSprite(i, hr, pl[h], h ? -1 : 1));
+        if (bw) drawBowl(px, pw / 2, table - Bs * .86, Bs / bw.B, bw);
+        SPR.plate[i] = { c: pc, w: pw, h: ph, oy: table };
+      }
+      const pt = SPR.plate[i]; c.drawImage(pt.c, X - pt.w / 2, fp.y + fp.r * .97 - pt.oy, pt.w, pt.h);
     }
     else {
       const hop = (i === G.focus && G.mode === 'fair') ? Math.max(0, Math.sin((t % 2.6) / 2.6 * Math.PI * 6)) * ((t % 2.6) < .5 ? 1 : 0) : 0;
@@ -1896,7 +2424,7 @@ async function copyLine() {
 }
 function postX() { const u = 'https://x.com/intent/post?text=' + encodeURIComponent(ui.shareLine.textContent) + (shareURL() ? '&url=' + encodeURIComponent(shareURL()) : ''); window.open(u, '_blank', 'noopener'); }
 function resetAll() {
-  G.tasted.fill(false); G.plate = []; SPR.plate = []; G.winner = -1; G.mode = 'fair'; G.focus = 0; G.greeted = -1; cam.x.t = 0; CU.i = -1; CU.phase = '';
+  G.tasted.fill(false); G.plate = []; G.bowl = []; SPR.plate = []; G.winner = -1; G.mode = 'fair'; G.focus = 0; G.greeted = -1; cam.x.t = 0; CU.i = -1; CU.phase = '';
   GROWER.forEach(g => { g.mood = 'idle'; g.moodT = 0; });
   P.drops.length = P.bits.length = P.splats.length = P.rockets.length = P.sparks.length = 0;
   [ui.verdict, ui.vote, ui.share].forEach(s => s.hidden = true); ui.back.hidden = true; ui.verbs.hidden = true; hideBubble();
@@ -1937,6 +2465,7 @@ function update(dt) {
   if (G.mode === 'end') { G.fwT -= dt; if (G.fwT <= 0) { firework(); G.fwN++; G.fwT = G.fwN < 12 ? rnd(.35, .75) : rnd(1.4, 2.6); if (G.fwN % 3 === 1) firework(); } }
   A.update();
 }
+function leanIn(c) { if (G.mode !== 'close' || G.zoomV < .002) return; const z = 1 + .1 * G.zoomV; c.translate(CU.cx.v, CU.cy.v); c.scale(z, z); c.translate(-CU.cx.v, -CU.cy.v); }
 function render() {
   const c = ctx; c.setTransform(DPR, 0, 0, DPR, 0, 0);
   const tr = RM ? 0 : G.trauma * G.trauma, pk = G.pucker.v;
@@ -1955,10 +2484,11 @@ function render() {
     if (HAS_FILTER) { ba.filter = 'blur(' + Math.round(5 * DPR) + 'px)'; ba.drawImage(cv, 0, 0, blurA.width, blurA.height); ba.filter = 'none'; c.globalAlpha = fade; c.drawImage(blurA, 0, 0, cv.width, cv.height); }
     else { ba.drawImage(cv, 0, 0, blurA.width, blurA.height); const bb = blurB.getContext('2d'); bb.drawImage(blurA, 0, 0, blurB.width, blurB.height); ba.drawImage(blurB, 0, 0, blurA.width, blurA.height); c.globalAlpha = fade; c.drawImage(blurA, 0, 0, cv.width, cv.height); }
     c.restore();
-    drawClose(c);
+    c.save(); leanIn(c); drawClose(c); c.restore();
+    c.save(); c.globalAlpha = .5 * fade; c.globalCompositeOperation = 'soft-light'; c.drawImage(L.grade, 0, 0, W, H); c.globalCompositeOperation = 'source-over'; c.globalAlpha = .6 * fade; c.drawImage(L.vig, 0, 0, W, H); c.restore(); // the close-up shares the fair's light
     const m = medallionGeo(); drawMedallion(c, CU.i, m.x, m.y, m.r * easeOutBack(clamp(fade, 0, 1)), G.t);
   }
-  drawDrops(c); drawFlakes(c); drawGlints(c);
+  c.save(); leanIn(c); drawDrops(c); drawFlakes(c); drawGlints(c); c.restore();
   c.restore();
   drawSplats(c);
   if (G.flash > 0) { c.fillStyle = `rgba(${G.flashC},${G.flash * .7})`; c.fillRect(0, 0, W, H); }
@@ -1967,6 +2497,10 @@ function render() {
 function frame(now) {
   const raw = Math.min(.05, (now - last) / 1000 || 0); last = now; let dt = raw;
   if (G.hitstop > 0) { G.hitstop -= raw; dt = raw * .04; }
+  if (G.slow > 0) { G.slow -= raw; dt *= .3; }
+  G.zoomV += ((G.slow > 0 && !RM ? 1 : 0) - G.zoomV) * Math.min(1, raw * (G.slow > 0 ? 9 : 3));
+  G.ft += (raw - G.ft) * .05; // if frames run long for a while, spend fewer particles
+  if (!G.lowQ && G.t > 3) { if (G.ft > .022) { G.slowAcc += raw; if (G.slowAcc > 1.5) G.lowQ = true; } else G.slowAcc = 0; }
   G.t += dt; update(dt); render(); requestAnimationFrame(frame);
 }
 
@@ -1988,14 +2522,14 @@ cv.addEventListener('pointerdown', e => {
   if (G.mode === 'close') {
     if (CU.phase === 'squeeze' && fruitHit(x, y)) pressStart();
     else if (CU.phase === 'crack') pullStart(x, y);
-    else if (CU.phase === 'eat' || CU.phase === 'opening') tryEat(x, y);
+    else if (CU.phase === 'spoon') whack();
   } else if (G.mode === 'fair' || G.mode === 'end') { cam.drag = true; cv.classList.add('grabbing'); }
 });
 cv.addEventListener('pointermove', e => {
   const x = e.clientX, y = e.clientY;
   if (!ptr) {
     if (G.mode === 'fair') { const i = hitStall(x, y), gi = hitGrower(x, y); hoverI = i; cv.classList.toggle('point', i >= 0 || gi >= 0); }
-    else cv.classList.toggle('point', G.mode === 'close' && (CU.phase === 'squeeze' ? fruitHit(x, y) : CU.phase === 'eat'));
+    else cv.classList.toggle('point', G.mode === 'close' && (CU.phase === 'squeeze' ? fruitHit(x, y) : CU.phase === 'spoon'));
     return;
   }
   ptr.x = x; ptr.y = y;
@@ -2043,7 +2577,7 @@ addEventListener('keydown', e => {
     if (k === 'Escape') { leaveClose(); return; }
     if (k === ' ' || k === 'Enter') {
       e.preventDefault(); if (e.repeat) return;
-      if (CU.phase === 'squeeze') pressStart(); else if (CU.phase === 'crack') CU.auto = true; else if (CU.phase === 'eat' || CU.phase === 'opening') eatRandom();
+      if (CU.phase === 'squeeze') pressStart(); else if (CU.phase === 'crack') CU.auto = true; else if (CU.phase === 'spoon') whack();
     }
   } else if (G.mode === 'vote' && k === 'Escape') { /* stay: voting has no way back but reset */ }
 });
@@ -2064,7 +2598,7 @@ ui.again.addEventListener('click', () => { A.tick(); resetAll(); });
 let rsT = 0; addEventListener('resize', () => { clearTimeout(rsT); rsT = setTimeout(layout, 120); });
 document.addEventListener('visibilitychange', () => { if (A.ac) document.hidden ? A.ac.suspend() : A.ac.resume(); });
 
-window.__nar = { G, CU, cam, step: (n = 1) => { for (let k = 0; k < n; k++) { const dt = G.hitstop > 0 ? (G.hitstop -= 1 / 60, 1 / 60 * .04) : 1 / 60; G.t += dt; update(dt); } render(); }, open: openStall, press: pressStart, release: pressEnd, crack: () => { CU.auto = true; }, eat: n => { for (let k = 0; k < n; k++) eatRandom(); }, leave: leaveClose, pick, reset: resetAll, vote: () => { G.tasted.fill(true); updateProgress(); showVote(); } };
+window.__nar = { G, CU, cam, step: (n = 1) => { for (let k = 0; k < n; k++) { let dt = G.hitstop > 0 ? (G.hitstop -= 1 / 60, 1 / 60 * .04) : 1 / 60; if (G.slow > 0) { G.slow -= 1 / 60; dt *= .3; } G.t += dt; update(dt); } render(); }, open: openStall, press: pressStart, release: pressEnd, crack: () => { CU.auto = true; }, whack: (n = 1) => { for (let k = 0; k < n; k++) whack(); }, surprise: v => { G.forceSurprise = v; }, leave: leaveClose, pick, reset: resetAll, vote: () => { G.tasted.fill(true); updateProgress(); showVote(); } };
 
 (async function boot() {
   try { await Promise.race([Promise.all([document.fonts.load('400 30px Calistoga'), document.fonts.load('800 14px Nunito'), document.fonts.load('400 30px Calistoga', 'əƏğışçöü'), document.fonts.load('800 14px Nunito', 'əƏğşı')]), new Promise(r => setTimeout(r, 2500))]); } catch (e) {}
